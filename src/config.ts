@@ -2,7 +2,7 @@
  * Single renter-handoff file. Every piece of business identity on the site
  * reads from here. To swap in a tenant's details: edit, rebuild, redeploy.
  *
- * PENDING INPUTS: phone, address, email, form endpoint and analytics ID were
+ * PENDING INPUTS: phone, address, email, hours and analytics ID were
  * not supplied at build time. The values marked PLACEHOLDER below must be
  * replaced before the site is pointed at the live domain.
  */
@@ -43,10 +43,10 @@ export const site = {
   // Launch gate. Each entry is an input that was not supplied at build time and is still a
   // placeholder. `npm run check -- --launch` fails while this list is not empty. Remove an
   // entry only when the real value has been entered above.
-  pending: ['phone', 'address', 'email', 'hours', 'formEndpoint', 'analytics', 'license'],
+  pending: ['phone', 'address', 'email', 'hours', 'analytics', 'license'],
 
-  // PLACEHOLDER — LocusPilot submit URL or Formspree form URL. Forms render only when set.
-  formEndpoint: '',
+  // Formspree form URL (supplied). Forms render only when set.
+  formEndpoint: 'https://formspree.io/f/xvkrddkq',
 
   // PLACEHOLDER — 'ga4' | 'plausible' and the measurement ID / domain. Tag renders only when set.
   analytics: { provider: '' as '' | 'ga4' | 'plausible', id: '' },

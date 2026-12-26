@@ -37,7 +37,7 @@ const parentTrail = parent ? [{ href: `/services/${parent.id}/`, label: parent.d
 {d.author && <p class="cap">Reviewed by {d.author}.</p>}
 </article>
 <aside class="side" data-sidebar>
-{parent && <div class="box tone"><p class="box-title">Related service</p><p style="margin:0 0 .5rem"><a href={`/services/${parent.id}/`}><strong>{parent.data.name}</strong></a></p><p style="margin:0;font-size:1rem;color:var(--muted)">{parent.data.blurb}</p></div>}
+{parent && <div class="box tone"><p class="box-title">Related service</p><p style="margin:0 0 .5rem"><a href={`/services/${parent.id}/`}>{parent.data.name}</a></p><p style="margin:0;font-size:1rem;color:var(--muted)">{parent.data.blurb}</p></div>}
 <div class="box"><p class="box-title">Phone</p><a class="tel-lg" href={telHref}>{site.phone.display}</a><p class="tel-note">{site.hours.display}</p></div>
 </aside>
 </div>

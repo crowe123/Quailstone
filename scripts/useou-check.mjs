@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { parse } from 'node-html-parser';
 
-const DIST = 'dist';
+const DIST = process.env.DIST || 'dist';
 const BRAND = 'Quailstone';
 const verbose = process.argv.includes('--verbose');
 const only = process.argv.find((a) => a.startsWith('--only='))?.slice(7);
