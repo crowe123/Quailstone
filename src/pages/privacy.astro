@@ -1,0 +1,27 @@
+---
+import Simple from '../layouts/Simple.astro';
+import { site, telHref } from '../config';
+const analytics = site.analytics.provider === 'ga4' ? 'Google Analytics 4' : site.analytics.provider === 'plausible' ? 'Plausible Analytics' : '';
+---
+<Simple title={`Privacy Policy | ${site.brand}`} description={`How ${site.brand} handles the information sent through this website's forms, what is collected automatically, and how to ask for it to be removed. {phone}`} path="/privacy/" h1="Privacy Policy" trail={[{ label: 'Privacy' }]} showTel={false}>
+<section class="section" style="padding-top:1rem"><div class="wrap"><div class="prose">
+<h2>What this site collects</h2>
+<p>This website collects information in two ways: what a visitor types into a form, and basic technical data about a visit.</p>
+<h3>Information sent through forms</h3>
+<p>The contact, calculator, quiz, checklist and feedback forms ask for a name, phone number, email address, ZIP code and a message. That information is used to reply to the enquiry and to prepare for a site visit. It is not sold.</p>
+<h3>Form processing</h3>
+<p>Form submissions are transmitted through a third-party form service, Formspree, which delivers them to {site.brand} by email and stores a copy under its own privacy policy.</p>
+<h3>Technical data</h3>
+<p>The hosting provider records standard server logs, such as IP address, browser type and the pages requested, to keep the site secure and working.{analytics && ` The site also uses ${analytics} to count visits and see which pages are read.`}</p>
+<h3>Embedded maps</h3>
+<p>Some pages embed a Google map. The map loads from Google when it scrolls into view, and Google may set cookies or collect data under its own policy.</p>
+<h2>Calls and messages</h2>
+<p>Phone calls may be answered through a call-handling or tracking service. Giving a phone number in a form is consent to be called or texted back about that enquiry only.</p>
+<h2>Published feedback</h2>
+<p>Feedback sent through the review page is published only when the permission box is ticked, and then only with a first name, last initial and city.</p>
+<h2>Your choices</h2>
+<p>California residents may ask what personal information is held about them and ask for it to be deleted. Send the request {site.email ? <>to <a href={`mailto:${site.email}`}>{site.email}</a> or </> : ''}by phone at <a href={telHref}>{site.phone.display}</a>.</p>
+<h2>Changes</h2>
+<p>This policy is revised when the way the site handles information changes.</p>
+</div></div></section>
+</Simple>

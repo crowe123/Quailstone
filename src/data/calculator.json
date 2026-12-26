@@ -1,0 +1,29 @@
+{
+  "locale": { "currency": "USD", "currencySymbol": "$", "areaUnit": "square feet", "areaUnitShort": "sq ft" },
+  "inputs": [
+    { "id": "job", "label": "What is being installed?" },
+    { "id": "area", "label": "Area", "min": 50, "max": 10000, "default": 500, "presets": [250, 500, 1000, 2000] },
+    { "id": "site", "label": "What is there now?" }
+  ],
+  "jobs": [
+    { "id": "planting", "name": "Planting and mulch", "low": 8, "high": 20, "source": "Staples Landscaping cost calculator", "sourceUrl": "https://stapleslandscaping.com/cost-calculator/", "includes": "soil preparation, plants and mulch", "rebateEligible": true },
+    { "id": "pavers", "name": "Interlocking pavers", "low": 20, "high": 35, "source": "Install-It-Direct contract data", "sourceUrl": "https://www.installitdirect.com/pavers-cost/", "includes": "base, sand, borders and labor", "rebateEligible": false },
+    { "id": "concrete", "name": "Concrete flatwork", "low": 12, "high": 26, "source": "Staples Landscaping cost calculator", "sourceUrl": "https://stapleslandscaping.com/cost-calculator/", "includes": "broom finish at the low end, stamped or colored at the high end", "rebateEligible": false },
+    { "id": "turf", "name": "Artificial turf", "low": 12, "high": 22, "source": "Staples Landscaping cost calculator", "sourceUrl": "https://stapleslandscaping.com/cost-calculator/", "includes": "demolition, permeable base, seaming and infill", "rebateEligible": false },
+    { "id": "drip", "name": "New drip irrigation", "low": 3, "high": 6, "source": "Staples Landscaping cost calculator", "sourceUrl": "https://stapleslandscaping.com/cost-calculator/", "includes": "valves, mainline, drip line and a smart controller", "rebateEligible": false }
+  ],
+  "sites": [
+    { "id": "bare", "name": "Bare soil, nothing to remove", "demoLow": 0, "demoHigh": 0, "lawn": false },
+    { "id": "lawn", "name": "Living lawn to remove", "demoLow": 3, "demoHigh": 9, "lawn": true },
+    { "id": "hard", "name": "Old concrete or paving to remove", "demoLow": 3, "demoHigh": 9, "lawn": false }
+  ],
+  "demolition": { "source": "Staples Landscaping cost calculator", "sourceUrl": "https://stapleslandscaping.com/cost-calculator/", "note": "$3 to $9 per square foot removed; reinforced slabs and poor access sit at the top" },
+  "rebate": { "perSqFt": 2, "capSqFt": 5000, "source": "SoCal Water$mart turf replacement program", "sourceUrl": "https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/", "note": "Starts at $2.00 per square foot for replacing living grass with low-water planting, up to 5,000 square feet a year. Funds must be reserved before the project starts. Artificial turf and paving do not qualify." },
+  "formula": [
+    "Installed price = area × the published low and high price per square foot for the job type",
+    "Demolition = area × $3 to $9 per square foot when an existing surface is removed",
+    "Rebate = area (up to 5,000 sq ft) × $2.00, only when living lawn is replaced with planting",
+    "Estimate = installed price + demolition − rebate"
+  ],
+  "disclaimer": "This is arithmetic on published San Diego County price ranges, not a bid. Access, slope, soil, permits and finish level change a real price."
+}

@@ -1,0 +1,15 @@
+---
+import Simple from '../../layouts/Simple.astro';
+import { site } from '../../config';
+---
+<Simple title={`Landscaping Cost Tools for San Diego Yards | ${site.brand}`} description={`Two tools from ${site.brand}: a landscaping cost calculator built on published San Diego prices, and a nine-question yard assessment quiz. {phone}`} path="/tools/" h1="Landscaping Tools" eyebrow="Calculator · Quiz · Checklist" trail={[{ label: 'Free Tools' }]} prompt={`Landscaping in ${site.city}: call ${site.brand}.`}>
+<p slot="lead" class="lead"><a href="/">{site.brand}</a> offers two landscaping tools for {site.county}: a cost calculator that multiplies yard area by published local prices, and a nine-question quiz that sorts a yard into repair, conversion, construction or full design.</p>
+<section class="section sand"><div class="wrap">
+<h2>Tools</h2>
+<div class="grid g3" style="margin-top:2rem">
+<div class="card"><div class="body"><h3 class="card-title"><a href="/tools/cost-calculator/">Landscaping cost calculator</a></h3><p>Pick a job type, enter the area and say what is there now. The result is a price range from published San Diego County figures, with the turf rebate subtracted where it applies.</p></div></div>
+<div class="card"><div class="body"><h3 class="card-title"><a href="/tools/yard-quiz/">Yard assessment quiz</a></h3><p>Nine plain questions about the yard. The result names the kind of project it is and lists the permit, rebate and fire-zone rules the answers touch.</p></div></div>
+<div class="card"><div class="body"><h3 class="card-title"><a href="/resources/">Landscaper hiring checklist</a></h3><p>A one-page printable checklist for comparing bids: license lookup, deposit limit, written quantities and what to ask about permits.</p></div></div>
+</div>
+</div></section>
+</Simple>

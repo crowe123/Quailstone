@@ -1,0 +1,20 @@
+---
+// Layout for non-collection pages: breadcrumbs, eyebrow, H1, opening sentence, then the slot.
+import Base from './Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import SalesPrompt from '../components/SalesPrompt.astro';
+import { site, telHref } from '../config';
+interface Props { title: string; description: string; path: string; h1: string; eyebrow?: string; trail: { href?: string; label: string }[]; prompt?: string; localBusiness?: boolean; showTel?: boolean }
+const { title, description, path, h1, eyebrow, trail, prompt, localBusiness = false, showTel = true } = Astro.props;
+---
+<Base title={title} description={description} path={path} localBusiness={localBusiness}>
+<div class="wrap page-head">
+<Breadcrumbs trail={trail} />
+{eyebrow && <p class="eyebrow" style="margin-top:1.75rem">{eyebrow}</p>}
+<h1 style={eyebrow ? '' : 'margin-top:1.75rem'}>{h1}</h1>
+<slot name="lead" />
+{showTel && <><a class="tel-lg" href={telHref}>{site.phone.display}</a><p class="tel-note">{site.hours.display}</p></>}
+</div>
+<slot />
+{prompt && <SalesPrompt line={prompt} />}
+</Base>

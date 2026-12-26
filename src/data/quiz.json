@@ -1,0 +1,28 @@
+{
+  "questions": [
+    { "id": "goal", "q": "What is the main thing you want to change?", "a": [["Fix something that is failing (dead areas, leaks, pooling water)", {"fix": 2}], ["Replace the lawn with something that uses less water", {"convert": 3}], ["Add a patio, path, wall or other hard surface", {"build": 3}], ["Rework the whole yard", {"build": 2, "convert": 1, "full": 3}]] },
+    { "id": "size", "q": "How much of the yard is involved?", "a": [["One small area or one problem", {"fix": 2}], ["The front yard or the back yard", {"build": 1, "convert": 1}], ["Front and back", {"full": 3}]] },
+    { "id": "lawn", "q": "Is there living lawn in the area?", "a": [["Yes, and I want to keep it", {"fix": 1}], ["Yes, and I want it gone", {"convert": 2, "rebate": 1}], ["No lawn, or it has already died", {}]] },
+    { "id": "water", "q": "How is the area watered now?", "a": [["Overhead sprinklers", {"irrigation": 1}], ["Drip irrigation", {}], ["By hand, or not at all", {"irrigation": 1}], ["I am not sure the system works", {"fix": 1, "irrigation": 2}]] },
+    { "id": "slope", "q": "Is any of the area sloped?", "a": [["Flat or nearly flat", {}], ["A gentle slope", {}], ["A steep bank or a canyon edge", {"slope": 2, "build": 1}]] },
+    { "id": "drain", "q": "Does water pool or run toward the house when it rains?", "a": [["No", {}], ["Sometimes, in one spot", {"drain": 1, "fix": 1}], ["Yes, regularly", {"drain": 2}]] },
+    { "id": "fire", "q": "Is the home beside a canyon, open space or native brush?", "a": [["No", {}], ["Yes", {"fire": 2}], ["Not sure", {"fire": 1}]] },
+    { "id": "hoa", "q": "Is the home in a homeowner association?", "a": [["No", {}], ["Yes", {"hoa": 1}]] },
+    { "id": "walls", "q": "Would the project need a wall taller than about three feet, or deep cut and fill?", "a": [["No", {}], ["Possibly", {"permit": 1}], ["Yes", {"permit": 2, "build": 1}]] }
+  ],
+  "results": {
+    "fix": { "title": "A repair or tune-up", "what": "The answers point to one or two specific problems, not a redesign. Start with a zone-by-zone irrigation test and a look at where water goes when it rains.", "next": { "label": "Sprinkler repair", "href": "/services/sprinkler-repair/" } },
+    "convert": { "title": "A lawn conversion", "what": "The answers point to replacing lawn with low-water planting. The order matters: the rebate has to be reserved before any grass is removed.", "next": { "label": "Turf removal and the rebate", "href": "/services/turf-removal/" } },
+    "build": { "title": "A construction project", "what": "The answers point to hardscape: paving, walls or steps. Price depends on area, access and what is removed, and some of this work needs a permit.", "next": { "label": "Landscaping cost calculator", "href": "/tools/cost-calculator/" } },
+    "full": { "title": "A whole-yard design", "what": "The answers point to a project large enough to need a plan before any work starts, so that drainage, hardscape, irrigation and planting are built in the right order.", "next": { "label": "Landscape design", "href": "/services/landscape-design/" } }
+  },
+  "flags": {
+    "rebate": "Living lawn replaced with low-water planting can earn the regional turf rebate, which starts at $2.00 per square foot. Reserve the funds before the project starts.",
+    "irrigation": "Overhead spray on planting beds is the usual source of a high water bill. In the City of San Diego, watering is allowed only before 10 a.m. or after 6 p.m.",
+    "slope": "Steep banks need erosion control and drainage at the top of the slope. In the City of San Diego, deep cut or fill can trigger a grading permit.",
+    "drain": "Water that pools or runs toward the house is a drainage job first. It should be fixed before any new paving or planting goes in.",
+    "fire": "Homes beside native brush in the City of San Diego fall under brush management rules: Zone One is the first 35 feet and Zone Two the next 65 feet. Zone Zero rules cover the first 5 feet around buildings in Very High Fire Hazard Severity Zones.",
+    "hoa": "A homeowner association may require design approval, although California Civil Code section 4735 prevents it from banning low-water plants or artificial turf.",
+    "permit": "In the City of San Diego a retaining wall more than 3 feet above its footing needs a permit, and so does a wall that supports a slope or driveway."
+  }
+}

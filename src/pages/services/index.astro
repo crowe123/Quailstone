@@ -1,0 +1,30 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import SalesPrompt from '../../components/SalesPrompt.astro';
+import { site, telHref } from '../../config';
+import images from '../../data/images.json';
+const services = (await getCollection('services')).filter((e) => e.id).sort((a, b) => a.data.order - b.data.order);
+const core = services.filter((s) => s.data.tier === 'core');
+const more = services.filter((s) => s.data.tier === 'longtail');
+const card = (s: any) => (images as any)[`services/${s.id}`]?.card;
+---
+<Base title={`Landscaping Services in San Diego County | ${site.brand}`} description={`Every ${site.brand} service in one place: design, hardscape, turf, irrigation, lawns, garden care and fire-zone work across San Diego County. {phone}`} path="/services/">
+<div class="wrap page-head">
+<Breadcrumbs trail={[{ label: 'Services' }]} />
+<p class="eyebrow" style="margin-top:1.75rem">{site.county}</p>
+<h1>Landscaping Services</h1>
+<p class="lead"><a href="/">{site.brand}</a> offers {services.length} landscaping services across {site.county}, and each page below sets out the method, the rules that apply and published price ranges with their sources.</p>
+<a class="tel-lg" href={telHref}>{site.phone.display}</a>
+</div>
+<section class="section sand"><div class="wrap">
+<h2>Core services</h2>
+<div class="grid g3" style="margin-top:2rem">{core.map((s) => { const c = card(s); return <div class="card">{c && <img src={c.src} srcset={c.srcset} sizes="(min-width: 1000px) 400px, (min-width: 640px) 50vw, 100vw" alt="" width={c.width} height={c.height} loading="lazy" decoding="async" />}<div class="body"><h3 class="card-title"><a href={`/services/${s.id}/`}>{s.data.name}</a></h3><p>{s.data.blurb}</p></div></div>; })}</div>
+</div></section>
+{more.length > 0 && <section class="section"><div class="wrap">
+<h2>Specialist services</h2>
+<div class="grid g4" style="margin-top:2rem">{more.map((s) => { const c = card(s); return <div class="card">{c && <img src={c.src} srcset={c.srcset} sizes="(min-width: 1000px) 300px, (min-width: 640px) 50vw, 100vw" alt="" width={c.width} height={c.height} loading="lazy" decoding="async" />}<div class="body"><h3 class="card-title"><a href={`/services/${s.id}/`}>{s.data.name}</a></h3><p>{s.data.blurb}</p></div></div>; })}</div>
+</div></section>}
+<SalesPrompt line={`Landscaping services in ${site.city}: call ${site.brand}.`} />
+</Base>

@@ -1,0 +1,28 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import SalesPrompt from '../../components/SalesPrompt.astro';
+import LazyEmbed from '../../components/LazyEmbed.astro';
+import { site, telHref } from '../../config';
+import images from '../../data/images.json';
+const areas = (await getCollection('areas')).filter((e) => e.id).sort((a, b) => a.data.order - b.data.order);
+const groups = [['primary', 'City communities and larger cities'], ['secondary', 'More service areas'], ['town', 'Smaller towns']] as const;
+const card = (a: any) => (images as any)[`areas/${a.id}`]?.card;
+---
+<Base title={`Service Areas in San Diego County | ${site.brand}`} description={`Where ${site.brand} works in San Diego County, with what changes from the coast to the inland valleys: water demand, soil, slope and fire rules. {phone}`} path="/areas/">
+<div class="wrap page-head">
+<Breadcrumbs trail={[{ label: 'Service Areas' }]} />
+<p class="eyebrow" style="margin-top:1.75rem">{site.county}</p>
+<h1>Service Areas</h1>
+<p class="lead"><a href="/">{site.brand}</a> serves {site.serviceArea}, where the City's Landscape Standards put yearly water demand at 40 inches in coastal communities and 57 inches in Rancho Bernardo, so each area page covers what is different there.</p>
+<a class="tel-lg" href={telHref}>{site.phone.display}</a>
+</div>
+{groups.map(([tier, label], gi) => { const list = areas.filter((a) => a.data.tier === tier); return list.length > 0 && (
+<section class:list={['section', { sand: gi % 2 === 0 }]}><div class="wrap">
+<h2>{label}</h2>
+<div class="grid g3" style="margin-top:2rem">{list.map((a) => { const c = card(a); return <div class="card">{c && <img src={c.src} srcset={c.srcset} sizes="(min-width: 1000px) 400px, (min-width: 640px) 50vw, 100vw" alt="" width={c.width} height={c.height} loading="lazy" decoding="async" />}<div class="body"><h3 class="card-title"><a href={`/areas/${a.id}/`}>{a.data.place}</a></h3><p>{a.data.blurb}</p></div></div>; })}</div>
+</div></section>); })}
+<section class="section"><div class="wrap"><h2>Map</h2><LazyEmbed mapQuery="San Diego County, CA" title="Map of the San Diego County service area" /></div></section>
+<SalesPrompt line={`Landscaping across ${site.county}: call ${site.brand}.`} />
+</Base>

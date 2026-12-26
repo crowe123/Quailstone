@@ -1,0 +1,36 @@
+---
+// Lead capture form. Posts to the form endpoint in src/config.ts and renders nothing when
+// no endpoint is set (never a decorative form). Two steps without JavaScript: step 2 appears
+// once the service and ZIP in step 1 are valid (CSS :has); browsers without :has show both.
+import { site } from '../config';
+import { getCollection } from 'astro:content';
+interface Props { heading: string; source: string; submit?: string; requirePhone?: boolean; hidden?: Record<string, string>; id?: string }
+const { heading, source, submit = 'Send', requirePhone = true, hidden = {}, id = 'lead' } = Astro.props;
+const services = (await getCollection('services')).filter((e) => e.id).sort((a, b) => a.data.order - b.data.order);
+---
+{site.formEndpoint && (
+<form class="lead-form" id={id} action={site.formEndpoint} method="POST" data-lead-form>
+<p class="form-title">{heading}</p>
+<input type="hidden" name="_subject" value={`${site.brand} website: ${source}`} />
+<input type="hidden" name="source" value={source} />
+{Object.entries(hidden).map(([k, v]) => <input type="hidden" name={k} value={v} data-field={k} />)}
+<p class="hp" aria-hidden="true"><label>Website <input type="text" name="_website_url" tabindex="-1" autocomplete="off" /></label><label>Leave empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></label></p>
+<fieldset class="step step1"><legend>Step 1 of 2: the job</legend>
+<label for={`${id}-service`}>Service</label>
+<select id={`${id}-service`} name="service" required><option value="">Choose a service</option>{services.map((s) => <option value={s.data.name}>{s.data.name}</option>)}<option value="Other">Something else</option></select>
+<label for={`${id}-zip`}>ZIP code</label>
+<input id={`${id}-zip`} name="zip" type="text" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" autocomplete="postal-code" required placeholder="92103" />
+</fieldset>
+<fieldset class="step step2"><legend>Step 2 of 2: how to reach you</legend>
+<label for={`${id}-name`}>Name</label>
+<input id={`${id}-name`} name="name" type="text" autocomplete="name" required />
+<label for={`${id}-phone`}>Phone</label>
+<input id={`${id}-phone`} name="phone" type="tel" autocomplete="tel" required={requirePhone} />
+<label for={`${id}-email`}>Email</label>
+<input id={`${id}-email`} name="email" type="email" autocomplete="email" required />
+<label for={`${id}-message`}>What should we know about the yard?</label>
+<textarea id={`${id}-message`} name="message" rows="4"></textarea>
+<button type="submit">{submit}</button>
+</fieldset>
+</form>
+)}

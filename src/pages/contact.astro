@@ -1,0 +1,31 @@
+---
+import Simple from '../layouts/Simple.astro';
+import LeadForm from '../components/LeadForm.astro';
+import LazyEmbed from '../components/LazyEmbed.astro';
+import { site, telHref, fullAddress } from '../config';
+---
+<Simple title={`Contact ${site.brand} | San Diego County Landscaping`} description={`Contact ${site.brand}: phone, hours, service area and a short two-step form for landscaping work in San Diego County. {phone}`} path="/contact/" h1="Contact" eyebrow={site.county} trail={[{ label: 'Contact' }]} localBusiness showTel={false}>
+<p slot="lead" class="lead"><a href="/">{site.brand}</a> takes landscaping enquiries by phone during working hours and by the form below at any time, for homes across {site.serviceArea}.</p>
+<section class="section sand" style="padding-top:2.5rem"><div class="wrap two-col">
+<div>
+<p style="margin:0"><a class="tel-lg" style="font-size:clamp(2.2rem,7vw,3.4rem)" href={telHref}>{site.phone.display}</a></p>
+<address style="font-style:normal;margin:1.5rem 0;line-height:1.7">
+<strong>{site.brand}</strong><br />
+{fullAddress && <>{fullAddress}<br /></>}
+<a href={telHref}>{site.phone.display}</a><br />
+{site.email && <><a href={`mailto:${site.email}`}>{site.email}</a><br /></>}
+{site.hours.display}
+</address>
+<p>Service area: {site.serviceArea}, from the coastal communities to the inland valleys.</p>
+<h2 style="margin-top:2rem">What to have ready</h2>
+<ul class="checks">
+<li>The address, so the right city or County rules can be checked</li>
+<li>A rough size for the area, in square feet or paces</li>
+<li>What is there now: lawn, old paving or bare soil</li>
+<li>Whether the home is in a homeowner association</li>
+</ul>
+</div>
+<LeadForm heading="Tell us about the yard" source="Contact page" id="contact-lead" />
+</div></section>
+<section class="section"><div class="wrap"><h2>Service area map</h2><LazyEmbed mapQuery={fullAddress || 'San Diego County, CA'} title="Map of the San Diego County service area" /></div></section>
+</Simple>

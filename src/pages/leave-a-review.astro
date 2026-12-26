@@ -1,0 +1,26 @@
+---
+import Simple from '../layouts/Simple.astro';
+import LeadForm from '../components/LeadForm.astro';
+import { site } from '../config';
+---
+<Simple title={`Leave a Review for ${site.brand}`} description={`Had work done by ${site.brand}? Leave a review in one tap, or send written feedback with permission to publish it on this site. {phone}`} path="/leave-a-review/" h1="Leave a Review" trail={[{ label: 'Leave a Review' }]} showTel={false}>
+<p slot="lead" class="lead">Thank you for choosing {site.brand}. A few honest sentences about the work help the next homeowner decide.</p>
+<section class="section sand" style="padding-top:2.5rem"><div class="wrap narrow">
+{site.reviewUrl && <p><a class="btn-solid" href={site.reviewUrl}>Write a review</a></p>}
+<h2 style="margin-top:1.5rem">{site.reviewUrl ? 'Or send feedback directly' : 'Send your feedback'}</h2>
+<p>Write whatever is true about the work, good or bad. Reviews are never paid for or rewarded, and nothing is edited beyond shortening.</p>
+{site.formEndpoint && (
+<form class="lead-form" action={site.formEndpoint} method="POST" style="margin-top:1.5rem">
+<input type="hidden" name="_subject" value={`${site.brand} website: customer feedback`} />
+<p class="hp" aria-hidden="true"><label>Website <input type="text" name="_website_url" tabindex="-1" autocomplete="off" /></label><label>Leave empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></label></p>
+<fieldset>
+<label for="rv-name">Name</label><input id="rv-name" name="name" type="text" autocomplete="name" required />
+<label for="rv-city">City or neighborhood</label><input id="rv-city" name="city" type="text" />
+<label for="rv-email">Email</label><input id="rv-email" name="email" type="email" autocomplete="email" required />
+<label for="rv-text">Your feedback</label><textarea id="rv-text" name="feedback" rows="6" required></textarea>
+<label style="display:flex;gap:.6rem;align-items:flex-start;font-weight:400;margin-top:1rem"><input type="checkbox" name="permission_to_publish" value="yes" style="width:1.4rem;min-height:1.4rem;margin-top:.2rem" /> <span>{site.brand} may publish this feedback on its website with my first name, last initial and city.</span></label>
+<button type="submit">Send feedback</button>
+</fieldset>
+</form>)}
+</div></section>
+</Simple>

@@ -1,0 +1,25 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import SalesPrompt from '../../components/SalesPrompt.astro';
+import { site, telHref } from '../../config';
+const guides = (await getCollection('guides')).filter((e) => e.id).sort((a, b) => a.data.order - b.data.order);
+const services = (await getCollection('services')).filter((e) => e.id).sort((a, b) => a.data.order - b.data.order);
+const blocks = services.map((s) => ({ s, list: guides.filter((g) => g.data.parentService === s.id) })).filter((b) => b.list.length > 0);
+---
+<Base title={`San Diego Landscaping Guides: Costs, Permits, Rebates | ${site.brand}`} description={`${guides.length} San Diego landscaping guides on costs, permits, rebates, licensing and material choices, each with its sources named. {phone}`} path="/guide/">
+<div class="wrap page-head">
+<Breadcrumbs trail={[{ label: 'Guides' }]} />
+<p class="eyebrow" style="margin-top:1.75rem">Costs · Permits · Rebates · Hiring</p>
+<h1>Landscaping Guides</h1>
+<p class="lead"><a href="/">{site.brand}</a> publishes {guides.length} landscaping guides for {site.county}, covering published prices, City of San Diego permit thresholds, the regional turf rebate and California's contractor licensing rules, each with its sources.</p>
+<a class="tel-lg" href={telHref}>{site.phone.display}</a>
+</div>
+{blocks.map((b, i) => (
+<section class:list={['section', { sand: i % 2 === 0 }]} style="padding-block:3rem"><div class="wrap">
+<h2><a href={`/services/${b.s.id}/`} style="color:inherit">{b.s.data.name}</a></h2>
+<ul class="hub-list">{b.list.map((g) => <li><a href={`/guide/${g.id}/`}>{g.data.h1}</a><span>{g.data.badge}</span></li>)}</ul>
+</div></section>))}
+<SalesPrompt line={`Questions about a ${site.city} yard: call ${site.brand}.`} />
+</Base>

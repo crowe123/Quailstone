@@ -1,0 +1,10 @@
+{
+  "skills": [
+    {
+      "name": "agent-ready-webmcp",
+      "description": "Browser script that registers get_current_page_markdown and list_agent_ready_resources with navigator.modelContext when available.",
+      "url": "https://quailstonelandscaping.com/agent-ready-webmcp.js",
+      "sha256": "a6cf1287c9843df18ad466c5d8d42e1c9a8ad6450517225ff914e403f243a7ae"
+    }
+  ]
+}

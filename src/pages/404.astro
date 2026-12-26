@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import { site, telHref } from '../config';
+import { getNav } from '../lib/nav';
+const { serviceLinks } = await getNav();
+---
+<Base title={`Page Not Found | ${site.brand}`} description="This page could not be found." path="/404.html">
+<section class="section"><div class="wrap">
+<p class="eyebrow">Error 404</p>
+<h1>This path leads nowhere</h1>
+<p class="lead" style="margin-top:1rem">The page may have moved or the address may be mistyped. These will get you back on a paved one.</p>
+<div class="grid g3" style="margin-top:2rem">
+<div class="plain"><p class="card-title"><a href="/">Home</a></p><p>Start again from the front page.</p></div>
+<div class="plain"><p class="card-title"><a href="/services/">Services</a></p><p>Every landscaping service, with prices and rules.</p></div>
+<div class="plain"><p class="card-title"><a href="/guide/">Guides</a></p><p>Costs, permits, rebates and hiring.</p></div>
+<div class="plain"><p class="card-title"><a href="/areas/">Service areas</a></p><p>What changes from the coast to the inland valleys.</p></div>
+<div class="plain"><p class="card-title"><a href="/tools/cost-calculator/">Cost calculator</a></p><p>A price range from published local figures.</p></div>
+<div class="plain"><p class="card-title"><a href="/contact/">Contact</a></p><p>Phone, hours and a short form.</p></div>
+</div>
+{serviceLinks.length > 0 && <ul class="chips" style="margin-top:2rem">{serviceLinks.slice(0, 10).map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>}
+<p style="margin-top:2rem"><a class="tel-lg" href={telHref}>{site.phone.display}</a></p>
+</div></section>
+</Base>

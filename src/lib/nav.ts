@@ -21,10 +21,26 @@ export async function getNav() {
   return { serviceLinks, areaLinks, guideLinks, articleLinks, svc, ar, gd, art };
 }
 
-// Static pages that exist in src/pages. Hubs and tools are added here as they are built,
-// so the menu never links to a page that is not in the build.
+// Static pages that exist in src/pages. The menu, footer and breadcrumbs read from here,
+// so a page is only ever linked once it is in the build.
 export const staticPages: Record<string, Link[]> = {
-  hubs: [],
-  tools: [],
-  company: [],
+  hubs: [
+    { href: '/services/', label: 'All services' },
+    { href: '/areas/', label: 'All service areas' },
+    { href: '/guide/', label: 'All guides' },
+    { href: '/articles/', label: 'All articles' },
+  ],
+  tools: [
+    { href: '/tools/', label: 'All tools' },
+    { href: '/tools/cost-calculator/', label: 'Cost calculator' },
+    { href: '/tools/yard-quiz/', label: 'Yard assessment quiz' },
+    { href: '/resources/', label: 'Hiring checklist' },
+  ],
+  company: [
+    { href: '/about/', label: 'About' },
+    { href: '/contact/', label: 'Contact' },
+    { href: '/leave-a-review/', label: 'Leave a review' },
+    { href: '/privacy/', label: 'Privacy' },
+    { href: '/terms/', label: 'Terms' },
+  ],
 };

@@ -1,0 +1,33 @@
+---
+import Simple from '../../layouts/Simple.astro';
+import LeadForm from '../../components/LeadForm.astro';
+import SourcesList from '../../components/SourcesList.astro';
+import CostCalculator from '../../islands/CostCalculator.tsx';
+import cfg from '../../data/calculator.json';
+import { site } from '../../config';
+const sources = [
+  { name: 'Staples Landscaping cost calculator', url: 'https://stapleslandscaping.com/cost-calculator/', fact: 'installed price ranges per square foot for planting, concrete, artificial turf, drip irrigation and demolition in San Diego County' },
+  { name: 'Install-It-Direct paver cost page', url: 'https://www.installitdirect.com/pavers-cost/', fact: 'paver prices per square foot on one county contractor\u2019s own jobs' },
+  { name: 'SoCal Water$mart turf replacement program', url: 'https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/', fact: 'rebate amount, yearly area cap and conditions' },
+];
+---
+<Simple title={`Landscaping Cost Calculator for San Diego Yards | ${site.brand}`} description={`Landscaping cost calculator for San Diego: enter yard area and job type for a price range from published local figures, less the turf rebate. {phone}`} path="/tools/cost-calculator/" h1="Landscaping Cost Calculator" eyebrow="No email needed" trail={[{ href: '/tools/', label: 'Free Tools' }, { label: 'Cost Calculator' }]} showTel={false}>
+<p slot="lead" class="lead"><a href="/">{site.brand}</a> built this landscaping cost calculator on published San Diego County prices, such as $8 to $20 per square foot for planting from Staples Landscaping, and on the regional turf rebate of $2.00 per square foot.</p>
+<section class="section sand" style="padding-top:2.5rem"><div class="wrap two-col">
+<div><CostCalculator client:visible /></div>
+<div class="prose">
+<h2>How the number is worked out</h2>
+<p>The calculator does four pieces of arithmetic and shows each one, so the result can be checked by hand.</p>
+<ol>{cfg.formula.map((f) => <li>{f}</li>)}</ol>
+<h3>Where the prices come from</h3>
+<dl class="specs">{cfg.jobs.map((j) => <div><dt>{j.name}</dt><dd>${j.low} to ${j.high} per square foot, covering {j.includes}. Source: <a href={j.sourceUrl}>{j.source}</a>.</dd></div>)}</dl>
+<h3>What the result leaves out</h3>
+<p>{cfg.disclaimer} Install-It-Direct's paver figures come from projects with a high minimum size, so they describe larger jobs best. The rebate figure is the program's starting amount; funds must be reserved before the project starts, and artificial turf and paving do not qualify.</p>
+<p>The <a href="/guide/landscaping-cost/">landscaping cost guide</a> explains what moves a real bid, and the <a href="/guide/turf-rebate/">turf rebate guide</a> covers the application steps.</p>
+</div>
+</div></section>
+<section class="section"><div class="wrap two-col">
+<LeadForm heading={`Send these numbers to ${site.brand}`} source="Cost calculator" hidden={{ calculator_result: '' }} id="calc-lead" />
+<div class="prose"><h2>Sources</h2><SourcesList sources={sources} /></div>
+</div></section>
+</Simple>

@@ -1,0 +1,26 @@
+---
+import Simple from '../layouts/Simple.astro';
+import LeadForm from '../components/LeadForm.astro';
+import { site, abs } from '../config';
+---
+<Simple title={`Landscaper Hiring Checklist (Printable) | ${site.brand}`} description={`A one-page printable checklist for hiring a landscaper in San Diego: license lookup, the deposit limit, bid quantities and permit questions. {phone}`} path="/resources/" h1="Landscaper Hiring Checklist" eyebrow="One printable page" trail={[{ label: 'Resources' }]} showTel={false}>
+<p slot="lead" class="lead"><a href="/">{site.brand}</a> wrote this landscaper hiring checklist around California's rules, including the license required for jobs of $1,000 or more and the down payment cap of 10 percent or $1,000.</p>
+<section class="section sand" style="padding-top:2.5rem"><div class="wrap two-col">
+<div>
+<img src="/images/checklist-preview.webp" alt="Preview of the one-page landscaper hiring checklist, with tick boxes under headings for the license check, comparing bids, permits and payment" width="640" height="828" loading="eager" decoding="async" style="border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);max-width:26rem" />
+</div>
+<div>
+<h2>What is on the page</h2>
+<ul class="checks">
+<li>What to write down before anyone visits</li>
+<li>How to check a contractor license, bond and workers' compensation status</li>
+<li>The line items every bid should show, so bids can be compared</li>
+<li>City of San Diego permit and watering rules to ask about</li>
+<li>California's down payment limit and how progress payments should run</li>
+<li>A three-column space for comparing bidders</li>
+</ul>
+<p>Enter the details below and the checklist opens as a PDF to print or save.</p>
+<LeadForm heading="Get the checklist" source="Checklist download" submit="Send and open the checklist" hidden={{ _next: abs('/downloads/landscaper-hiring-checklist.pdf') }} id="checklist-lead" />
+</div>
+</div></section>
+</Simple>

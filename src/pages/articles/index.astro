@@ -1,0 +1,24 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import SalesPrompt from '../../components/SalesPrompt.astro';
+import { site } from '../../config';
+const articles = (await getCollection('articles')).filter((e) => e.id).sort((a, b) => a.data.order - b.data.order);
+const cats = ['Seasonal', 'Walkthrough', 'News', 'Events'] as const;
+// Listing is paginated in principle (guide: pagination, not infinite scroll); eight seed articles fit one page.
+---
+<Base title={`Articles on San Diego Landscaping | ${site.brand}`} description={`Articles from ${site.brand}: seasonal yard work, step-by-step job walkthroughs, rule changes and local garden events in San Diego County. {phone}`} path="/articles/">
+<div class="wrap page-head">
+<Breadcrumbs trail={[{ label: 'Articles' }]} />
+<p class="eyebrow" style="margin-top:1.75rem">Seasonal · Walkthroughs · News · Events</p>
+<h1>Articles</h1>
+<p class="lead"><a href="/">{site.brand}</a> publishes articles on landscaping in {site.county}, from seasonal yard work and illustrative job walkthroughs to rule changes such as Zone Zero and the City of San Diego's water rates.</p>
+</div>
+{cats.map((c, i) => { const list = articles.filter((a) => a.data.category === c); return list.length > 0 && (
+<section class:list={['section', { sand: i % 2 === 0 }]} style="padding-block:3rem"><div class="wrap">
+<h2>{c}</h2>
+<div class="grid g2" style="margin-top:1.5rem">{list.map((a) => <div class="card"><div class="body"><h3 class="card-title"><a href={`/articles/${a.id}/`}>{a.data.h1}</a></h3><p>{a.data.description.replace(' {phone}', '')}</p></div></div>)}</div>
+</div></section>); })}
+<SalesPrompt line={`Landscaping in ${site.city}: call ${site.brand}.`} />
+</Base>

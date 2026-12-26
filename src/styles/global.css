@@ -284,3 +284,43 @@ ul.checks li::before { content: ''; position: absolute; left: .1rem; top: .5em; 
 .sources a { display: inline-block; padding-block: .35rem; }
 
 .logo { min-height: 44px; }
+
+/* Lead form */
+.lead-form { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.5rem; max-width: 34rem; box-shadow: var(--shadow); }
+.lead-form .form-title { font-family: 'Bricolage Grotesque Variable', serif; font-weight: 700; font-size: 1.4rem; color: var(--primary); margin: 0 0 1rem; line-height: 1.2; }
+.lead-form fieldset { border: 0; padding: 0; margin: 0 0 1rem; display: grid; gap: .4rem; }
+.lead-form legend { font-family: 'IBM Plex Mono', monospace; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding: 0; margin-bottom: .5rem; }
+.lead-form label { font-weight: 600; font-size: 1rem; margin-top: .5rem; }
+.lead-form input, .lead-form select, .lead-form textarea { font: inherit; font-size: 1rem; padding: .7rem .8rem; border: 1px solid #b9b2a0; border-radius: var(--radius); width: 100%; min-height: 44px; background: #fff; color: var(--ink); }
+.lead-form button, .btn-solid { font-family: 'Bricolage Grotesque Variable', serif; font-weight: 700; font-size: 1.1rem; background: var(--accent); color: #fff; border: 0; border-radius: var(--radius); padding: .85rem 1.4rem; margin-top: 1rem; min-height: 48px; cursor: pointer; box-shadow: 0 2px 0 rgba(0,0,0,.2); text-decoration: none; display: inline-block; }
+.lead-form button:hover, .btn-solid:hover { background: var(--accent-dark); color: #fff; }
+.lead-form .hp { position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+@supports selector(:has(*)) { .lead-form:has(.step1 :invalid) .step2 { display: none; } }
+.two-col { display: grid; gap: 2.5rem; }
+@media (min-width: 1000px) { .two-col { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 4rem; } }
+.hub-list { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: .25rem; }
+@media (min-width: 800px) { .hub-list { grid-template-columns: 1fr 1fr; column-gap: 2.5rem; } }
+.hub-list a { display: inline-block; padding-block: .6rem; font-weight: 600; }
+.hub-list span { display: block; font-size: 1rem; color: var(--muted); margin-top: -.35rem; padding-bottom: .5rem; }
+.tool { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.5rem; box-shadow: var(--shadow); }
+.tool label { font-weight: 600; display: block; margin: 1rem 0 .35rem; }
+.tool select, .tool input[type=number] { font: inherit; font-size: 1rem; padding: .7rem .8rem; border: 1px solid #b9b2a0; border-radius: var(--radius); width: 100%; min-height: 44px; background: #fff; }
+.tool .presets { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .6rem; }
+.tool .presets button, .tool .opt { font: inherit; font-size: 1rem; background: #fff; border: 1px solid #b9b2a0; border-radius: 999px; padding: .5rem 1rem; min-height: 44px; cursor: pointer; }
+.tool .opt { border-radius: var(--radius); display: block; width: 100%; text-align: left; margin-top: .5rem; }
+.tool .opt[aria-pressed=true], .tool .presets button[aria-pressed=true] { background: var(--primary); color: #fff; border-color: var(--primary); }
+.tool .result { background: var(--primary); color: #fff; border-radius: var(--radius); padding: 1.5rem; margin-top: 1.5rem; }
+.tool .result .big { font-family: 'Bricolage Grotesque Variable', serif; font-weight: 750; font-size: clamp(1.8rem, 5vw, 2.6rem); line-height: 1.1; margin: .25rem 0 .5rem; }
+.tool .result p { margin: 0 0 .5rem; }
+.tool .result a { color: #f3c5ad; }
+.tool .result dl { margin: 1rem 0 0; display: grid; gap: .35rem; }
+.tool .result dl div { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid rgba(255,255,255,.18); padding-top: .35rem; }
+.tool .result dd { margin: 0; font-weight: 600; text-align: right; }
+.tool progress { width: 100%; height: .5rem; accent-color: var(--accent); }
+.narrow { max-width: var(--read); }
+
+/* Tailwind's base reset removes list markers; long-form prose needs them back. */
+.prose ul { list-style: disc; }
+.prose ol { list-style: decimal; }
+.prose ul.checks, .prose ul.chips, .prose ul.linklist, .prose ul.sources, .prose ol.steps { list-style: none; }
+.prose ul.sources { padding-left: 0; }
