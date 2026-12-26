@@ -282,3 +282,5 @@ ul.checks li::before { content: ''; position: absolute; left: .1rem; top: .5em; 
 .nav details ul a { padding-block: .7rem; }
 @media (min-width: 1100px) { .nav details ul a { padding-block: .5rem; } .crumbs a, .crumbs span { padding-block: .35rem; } }
 .sources a { display: inline-block; padding-block: .35rem; }
+
+.logo { min-height: 44px; }
