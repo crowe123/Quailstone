@@ -1,0 +1,8 @@
+---
+// One embed per page: the YouTube video when a real one is supplied, otherwise a map.
+interface Props { videoUrl?: string; mapQuery?: string; title: string }
+const { videoUrl, mapQuery = 'San Diego, CA', title } = Astro.props;
+const yt = videoUrl?.match(/(?:v=|youtu\.be\/|embed\/)([\w-]{11})/)?.[1];
+const src = yt ? `https://www.youtube-nocookie.com/embed/${yt}` : `https://www.google.com/maps?q=${encodeURIComponent(mapQuery)}&output=embed`;
+---
+<div class="embed"><iframe src={src} title={title} width="800" height="450" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>

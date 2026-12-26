@@ -274,7 +274,9 @@ Do not publish: Rancho Bernardo's population from Wikipedia (looks wrong); which
 | Landscape lighting | $1,350–$7,000 for 5–31 lights | same contractor, 34 jobs |
 | Mowing visit | $48.59 average | LawnStarter San Diego bookings |
 | Yard cleanup | $56–$176 | LawnStarter San Diego |
-| Whole projects | $5,000–$30,000 installs; $45,000–$150,000+ full remodels | Google AI Overview citing local contractors |
+| Planting and mulch | $8–$20/sq ft | Staples Landscaping published calculator (verified 2026-12-26) |
+| Backyard remodel | $39,000–$77,000 middle half of 44 jobs | Install-It-Direct contract data, all jobs $25,000+ |
+| Whole projects | $5,000–$30,000 installs; $45,000–$150,000+ full remodels | Google AI Overview only. The pages it cites could not be opened, so this range is **not used on the site** |
 
 The contractor figures come from projects of $25,000 and up, so they skew premium and will be labelled as such. **No reliable local figure exists** for sod, sprinkler repair, drip conversion, drought-tolerant conversion per sq ft or tree planting. Those pages will quote national bands labelled as national, with their source and date, until a tenant supplies local numbers.
 

@@ -1,0 +1,5 @@
+---
+// Square brand mark: a river stone with a quail's topknot plume. Shapes only, so it stays sharp at 32px.
+const { size = 36, plume = '#e8dfc9', stone = '#b0461f' } = Astro.props;
+---
+<svg width={size} height={size} viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path fill={stone} d="M8 43c0-11 9.500-19 23-19 14 0 25 7.500 25 18.500C56 52 46 58 31.500 58 17 58 8 52.500 8 43Z"/><path fill={plume} d="M30 25c-1.500-8 1-15.500 9-19.500 5.500-2.700 11-.8 12.500 3 1.300 3.400-1 6.300-4 6-2.400-.2-3.600-2.300-2.700-4-5 .7-9.600 5.300-10.300 14.500Z"/></svg>

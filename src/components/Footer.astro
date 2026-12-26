@@ -1,0 +1,24 @@
+---
+import Mark from './Mark.astro';
+import { site, telHref, fullAddress } from '../config';
+import { getNav, staticPages } from '../lib/nav';
+const { serviceLinks, areaLinks, guideLinks, articleLinks } = await getNav();
+---
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div>
+<a class="logo" href="/" aria-label={`${site.brand} home`}><Mark size={40} /><span class="wordmark"><b>{site.shortBrand}</b><i>Landscaping</i></span></a>
+<address>{site.brand}<br />{fullAddress && <>{fullAddress}<br /></>}<a href={telHref}>{site.phone.display}</a>{site.email && <><br /><a href={`mailto:${site.email}`}>{site.email}</a></>}<br />{site.hours.display}</address>
+<p>Serving {site.serviceArea}.</p>
+{site.license && <p>CSLB licence {site.license}</p>}
+</div>
+{serviceLinks.length > 0 && <div><p class="col-title">Services</p><ul>{serviceLinks.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul></div>}
+{areaLinks.length > 0 && <div><p class="col-title">Service areas</p><ul>{areaLinks.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul></div>}
+{guideLinks.length > 0 && <div><p class="col-title">Guides</p><ul>{guideLinks.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul></div>}
+<div>
+{articleLinks.length > 0 && <><p class="col-title">Articles</p><ul>{articleLinks.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul></>}
+{(staticPages.hubs.length + staticPages.tools.length + staticPages.company.length) > 0 && <><p class="col-title" style="margin-top:1.5rem">Company</p><ul>{[...staticPages.hubs, ...staticPages.tools, ...staticPages.company].map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul></>}
+</div>
+</div>
+<div class="fine"><p>Cost figures on this site are published ranges from the sources cited on each page and are not a bid. Gallery photographs are example images of the type of work described, not photographs of completed {site.brand} projects.</p><p>© {site.brand}</p></div>
+</div></footer>

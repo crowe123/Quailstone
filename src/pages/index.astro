@@ -1,0 +1,162 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import PhoneBand from '../components/PhoneBand.astro';
+import SalesPrompt from '../components/SalesPrompt.astro';
+import SourcesList from '../components/SourcesList.astro';
+import LazyEmbed from '../components/LazyEmbed.astro';
+import Testimonials from '../components/Testimonials.astro';
+import StatBand from '../components/StatBand.astro';
+import { site, telHref } from '../config';
+import { staticPages } from '../lib/nav';
+import images from '../data/images.json';
+
+const services = (await getCollection('services')).filter((e) => e.id).sort((a, b) => a.data.order - b.data.order);
+const areas = (await getCollection('areas')).filter((e) => e.id).sort((a, b) => a.data.order - b.data.order);
+const img: any = (images as any)['home'] ?? {};
+const hero = img.hero;
+const has = (href: string) => [...staticPages.hubs, ...staticPages.tools, ...staticPages.company].some((l) => l.href === href);
+
+const title = `Landscaping and Hardscape in San Diego County | ${site.brand}`;
+const description = `${site.brand} designs, builds and maintains San Diego County yards: pavers $20 to $35 per sq ft, turf $7 to $23, permit rules explained. {phone}`;
+
+const ticker = ['MWELO water budgets', 'CSLB C-27 scope of work', 'CMHA paver base standards', 'WUCOLS plant ratings', 'WaterSense controllers', 'Deposits capped at 10% or $1,000 by state law'];
+
+const pains = [
+  { t: 'A water bill in the top tier', p: 'City of San Diego water costs $11.89 per hundred cubic feet above the second tier, and overhead spray on a summer lawn is usually what pushes a household there.' },
+  { t: 'A lawn that is not worth keeping', p: 'The regional rebate starts at $2.00 per square foot for replacing living grass with low-water planting, but only when approval comes before removal.' },
+  { t: 'A slope that moves when it rains', p: 'Nearly all of the county’s rain falls between November and March, so bare banks and blocked drains show their faults in a few storms each winter.' },
+  { t: 'A fire-zone deadline', p: 'Homes in Very High Fire Hazard Severity Zones in the City now face Zone Zero rules for the first five feet around the structure.' },
+];
+
+const why = [
+  { t: 'Prices are published', p: 'Every service page carries price ranges with the source named, so the first question is answered before a phone call.' },
+  { t: 'Scopes are written as line items', p: 'Square feet, linear feet, zone counts and plant sizes are listed, which lets a homeowner compare bids on equal terms.' },
+  { t: 'The rules are checked for the address', p: 'Permit thresholds, watering hours and fire-zone duties differ between the City, other cities and unincorporated land.' },
+  { t: 'Rebates are designed in', p: 'A scope can be written to meet the turf replacement program’s plant, stormwater and irrigation conditions.' },
+];
+
+const steps = [
+  { t: 'First call', p: 'A short conversation about the yard, the goal and the address, so the right rules and the right visit are lined up.' },
+  { t: 'Site visit', p: 'Areas are measured, soil and slope are checked, water pressure is read and every irrigation valve is run.' },
+  { t: 'The work', p: 'Demolition, grading and drainage come first, then hardscape, irrigation, soil preparation, planting and mulch.' },
+  { t: 'Completion', p: 'The work is walked against the written scope, the controller is programmed and a watering schedule is handed over.' },
+];
+
+const prices = [
+  { name: 'Interlocking pavers', price: '$20 to $35', unit: 'per square foot installed', note: 'One San Diego County contractor’s published contract data; base, sand, borders and labor included.', href: 'https://www.installitdirect.com/pricing/' },
+  { name: 'Artificial turf', price: '$7 to $23', unit: 'per square foot installed', note: 'Same contract data. Pet systems and cooling infill sit at the top of the range.', href: 'https://www.installitdirect.com/pricing/' },
+  { name: 'Planting and mulch', price: '$8 to $20', unit: 'per square foot', note: 'A San Diego contractor’s published calculator; soil preparation, plants and mulch.', href: 'https://stapleslandscaping.com/cost-calculator/' },
+];
+
+const compare = [
+  { t: 'Doing it yourself', best: false, rows: [['Fits', 'Planting, mulch, simple drip lines and gravel paths on flat ground'], ['Cost', 'Materials and tool rental'], ['Risk', 'Base preparation and pressure regulation are the usual failure points'], ['Paperwork', 'Rebate and any permit are handled by the homeowner']] },
+  { t: 'A low-bid unlicensed operator', best: false, rows: [['Fits', 'Legally, only jobs under $1,000 that need no permit'], ['Cost', 'Lowest quote, usually a lump sum'], ['Risk', 'No bond, no workers’ compensation cover, no license board complaint route'], ['Paperwork', 'Left to the homeowner']] },
+  { t: 'A licensed landscape contractor', best: true, rows: [['Fits', 'Hardscape, walls, drainage, irrigation systems and permitted work'], ['Cost', 'Higher, with quantities listed and a deposit capped by state law'], ['Risk', 'License, bond and insurance can be checked before signing'], ['Paperwork', 'Scope written to meet permit and rebate conditions']] },
+];
+
+const faqs = [
+  { q: 'How much does landscaping cost in San Diego?', a: 'Published local figures run $20 to $35 per square foot for pavers, $7 to $23 for artificial turf and $8 to $20 for planting and mulch. Access, slope and demolition move the total most.' },
+  { q: 'Is there a rebate for removing a lawn in San Diego?', a: 'Yes. The regional turf replacement program starts at $2.00 per square foot for replacing living grass with low-water planting. Approval must come before any grass is removed, and artificial turf does not qualify.' },
+  { q: 'Do I need a permit for a retaining wall in San Diego?', a: 'In the City of San Diego a retaining wall more than 3 feet above its footing needs a permit, and so does any wall holding back a driveway or a slope. Other cities set their own limits.' },
+  { q: 'Does a landscaper need a license in California?', a: 'Any landscaping job of $1,000 or more in combined labor and materials needs a state contractor license. Routine garden upkeep generally does not.' },
+  { q: 'When can I water my yard in San Diego?', a: 'City of San Diego customers may water only before 10 a.m. or after 6 p.m., all year, and not within 48 hours of measurable rain.' },
+  { q: 'What is Zone Zero?', a: 'Zone Zero is an ember-resistant strip within 5 feet of a building, where gravel, pavers or concrete replace mulch and plants. The City applies it in Very High Fire Hazard Severity Zones.' },
+];
+
+const sources = [
+  { name: 'City of San Diego water rates', url: 'https://www.sandiego.gov/public-utilities/customer-service/water-and-sewer-rates/water', fact: 'tiered single-family water rates' },
+  { name: 'SoCal Water$mart turf replacement program', url: 'https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/', fact: 'rebate amount and conditions; synthetic turf not approved' },
+  { name: 'City of San Diego, When is a Permit Required?', url: 'https://www.sandiego.gov/sites/default/files/2025-02/when-is-a-permit-required.pdf', fact: 'retaining wall permit threshold' },
+  { name: 'CSLB Fast Facts: Landscaping', url: 'https://www.cslb.ca.gov/Resources/GuidesAndPublications/Fast_Facts-Landscaping_2025.pdf', fact: 'license threshold and down payment limit' },
+  { name: 'City of San Diego water-use restrictions', url: 'https://www.sandiego.gov/public-utilities/sustainability/water-conservation/water-use-restrictions', fact: 'watering hours and rain delay' },
+  { name: 'City of San Diego Zone Zero announcement', url: 'https://www.sandiego.gov/sites/default/files/2026-05/2026-2-12-state-mandated-zone-zero-requirements-set-to-go-into-effect-to-build-wildfire-resilience.pdf', fact: 'Zone Zero requirements in Very High Fire Hazard Severity Zones' },
+  { name: 'National Weather Service San Diego climate data', url: 'https://www.weather.gov/source/sgx/climate/LAXWRKPCP', fact: 'normal annual rainfall' },
+  { name: 'Install-It-Direct published project pricing', url: 'https://www.installitdirect.com/pricing/', fact: 'paver and artificial turf prices from signed contracts' },
+  { name: 'Staples Landscaping cost calculator', url: 'https://stapleslandscaping.com/cost-calculator/', fact: 'planting and mulch price range' },
+];
+---
+<Base title={title} description={description} path="/" localBusiness preloadImage={hero?.src}>
+<section class="hero"><div class="wrap cols">
+<div>
+<p class="eyebrow">{site.brand} · {site.county}</p>
+<h1>Landscaping, Hardscaping and Garden Care</h1>
+<p class="lead"><a href="/">{site.brand}</a> designs, builds and maintains landscaping across San Diego County, with paver work priced at $20 to $35 per square foot, artificial turf at $7 to $23, and planting plans matched to each community’s published water demand.</p>
+<a class="tel-lg" href={telHref}>{site.phone.display}</a>
+<p class="tel-note">{site.hours.display}</p>
+<ul class="tiles"><li>Serving {site.county}</li><li>Published price ranges</li><li>Line-item written scopes</li><li>Permit and rebate rules checked by address</li></ul>
+</div>
+{hero && <div class="hero-img"><img src={hero.src} srcset={hero.srcset} sizes="(min-width: 1000px) 600px, 100vw" alt={hero.alt} width={hero.width} height={hero.height} loading="eager" fetchpriority="high" decoding="async" /><p class="caption-tab">{hero.caption}</p></div>}
+</div></section>
+
+<div class="ticker"><div class="wrap"><ul>{ticker.map((t) => <li>{t}</li>)}</ul></div></div>
+
+<section class="section"><div class="wrap">
+<p class="eyebrow">Why people call</p>
+<h2>What is going wrong in the yard</h2>
+<p class="section-intro">Four situations account for most landscaping calls in San Diego County, and each one has a rule, a price or a deadline behind it.</p>
+<div class="grid g4">{pains.map((c, i) => <div class="plain"><p class="num">0{i + 1}</p><h3 class="card-title">{c.t}</h3><p>{c.p}</p></div>)}</div>
+</div></section>
+
+<section class="section sand"><div class="wrap">
+<p class="eyebrow">Services</p>
+<h2>Landscaping services</h2>
+<p class="section-intro">Each service has its own page with the method, the limits and published price ranges.</p>
+<div class="grid g3">{services.map((s, i) => { const c = (images as any)[`services/${s.id}`]?.card; return (
+<div class="card">{i < 4 && <span class="tag">Most requested</span>}{c && <img src={c.src} srcset={c.srcset} sizes="(min-width: 1000px) 400px, (min-width: 640px) 50vw, 100vw" alt="" width={c.width} height={c.height} loading="lazy" decoding="async" />}<div class="body"><h3 class="card-title"><a href={`/services/${s.id}/`}>{s.data.name}</a></h3><p>{s.data.blurb}</p>{s.data.priceNote && <p class="more">{s.data.priceNote}</p>}</div></div>); })}</div>
+</div></section>
+
+<section class="section"><div class="wrap">
+<p class="eyebrow">How Quailstone works</p>
+<h2>Four things that do not depend on reviews</h2>
+<div class="grid g4" style="margin-top:2rem">{why.map((c) => <div class="plain"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.500"/></svg><h3 class="card-title">{c.t}</h3><p>{c.p}</p></div>)}</div>
+</div></section>
+
+<section class="section dark"><div class="wrap">
+<p class="eyebrow" style="color:#e08a5f">Process</p>
+<h2>From first call to finished yard</h2>
+<ol class="steps row" style="margin-top:2.25rem">{steps.map((s, i) => <li><span class="step-label" style="color:#e08a5f">Step {i + 1}</span><span class="step-title">{s.t}</span><p style="color:rgba(255,255,255,.8)">{s.p}</p></li>)}</ol>
+</div></section>
+
+<PhoneBand />
+
+<section class="section"><div class="wrap">
+<p class="eyebrow">Published pricing</p>
+<h2>What San Diego landscaping costs</h2>
+<p class="section-intro">These are published San Diego County ranges with their sources, not a bid. Access, slope, demolition and the distance to the water meter change a price more than the plant list does.</p>
+<div class="price-row">{prices.map((p) => <div class="plain"><h3 class="card-title">{p.name}</h3><p class="price">{p.price}</p><p><strong>{p.unit}</strong></p><p style="margin-top:.6rem">{p.note} <a href={p.href}>Source</a></p></div>)}</div>
+{has('/tools/cost-calculator/') && <p style="margin-top:1.75rem">The <a href="/tools/cost-calculator/">landscaping cost calculator</a> gives a range for a specific yard size and job type.</p>}
+</div></section>
+<Testimonials />
+
+<section class="section sand"><div class="wrap">
+<p class="eyebrow">Compare</p>
+<h2>DIY, a low bid, or a licensed contractor</h2>
+<p class="section-intro">California requires a contractor license for any landscaping job of $1,000 or more, which is the line that separates the three options below.</p>
+<div class="compare">{compare.map((c) => <div class:list={['col', { best: c.best }]}><h3 class="col-title">{c.t}</h3><dl>{c.rows.map(([k, v]) => <><dt>{k}</dt><dd>{v}</dd></>)}</dl></div>)}</div>
+</div></section>
+<StatBand />
+
+{areas.length > 0 && <section class="section"><div class="wrap">
+<p class="eyebrow">Service areas</p>
+<h2>Landscaping across San Diego County</h2>
+<p class="section-intro">Water demand, soil, slope and fire rules change from the coast to the inland valleys, so each area page covers what is different there.</p>
+<div class="grid g3">{areas.slice(0, 5).map((a) => <div class="card"><div class="body"><h3 class="card-title"><a href={`/areas/${a.id}/`}>{a.data.place}</a></h3><p>{a.data.blurb}</p></div></div>)}</div>
+{has('/areas/') && <p style="margin-top:1.5rem"><a href="/areas/">All service areas</a></p>}
+</div></section>}
+
+<section class="section" style="padding-top:0"><div class="wrap"><LazyEmbed mapQuery="San Diego County, CA" title="Map of the San Diego County service area" /></div></section>
+
+<section class="section sand"><div class="wrap">
+<p class="eyebrow">Questions</p>
+<h2>Landscaping questions, answered with the numbers</h2>
+<div class="faq" style="margin-top:2rem">{faqs.map((f) => <div><h3>{f.q}</h3><p>{f.a}</p></div>)}</div>
+</div></section>
+
+<section class="section"><div class="wrap">
+<h2>Sources</h2>
+<div class="prose" style="margin-top:1.25rem"><SourcesList sources={sources} /></div>
+</div></section>
+
+<SalesPrompt line={`Landscaping in ${site.city}, priced by the job: call ${site.brand}.`} />
+</Base>

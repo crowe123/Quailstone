@@ -1,0 +1,5 @@
+---
+interface Props { sources: { name: string; url: string; fact: string }[] }
+const { sources } = Astro.props;
+---
+{sources.length > 0 && <ul class="sources">{sources.map((s) => <li><a href={s.url}>{s.name}</a>: {s.fact}</li>)}</ul>}

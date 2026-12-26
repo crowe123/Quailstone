@@ -1,0 +1,44 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import SourcesList from '../../components/SourcesList.astro';
+import SalesPrompt from '../../components/SalesPrompt.astro';
+import { site, telHref } from '../../config';
+import { staticPages } from '../../lib/nav';
+
+export async function getStaticPaths() {
+  const entries = (await getCollection('services')).filter((e) => e.id);
+  return entries.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const d = entry.data;
+const { Content } = await render(entry);
+const hub = staticPages.hubs.find((l) => l.href === '/services/');
+---
+<Base title={d.title} description={d.description} path={`/services/${entry.id}/`}>
+<div class="wrap page-head" data-phrase={d.searchPhrase} data-tier={d.tier}>
+<Breadcrumbs trail={[hub ? { href: '/services/', label: 'Services' } : { label: 'Services' }, { label: d.name }]} />
+<p class="eyebrow" style="margin-top:1.75rem">{site.county}</p>
+<h1>{d.h1}</h1>
+<p class="lead" set:html={d.lead} />
+<a class="tel-lg" href={telHref}>{site.phone.display}</a>
+<p class="tel-note">{site.hours.display}</p>
+</div>
+{d.standards.length > 0 && <div class="ticker"><div class="wrap"><ul>{d.standards.map((s) => <li>{s}</li>)}</ul></div></div>}
+<div class="wrap article-cols">
+<article class="prose" data-prose>
+<Content />
+<h2>Related resources and sources</h2>
+{d.related.length > 0 && <><h3>Related resources</h3><ul>{d.related.map((r) => <li><a href={r.href}>{r.label}</a></li>)}</ul></>}
+<h3>Sources</h3>
+<SourcesList sources={d.sources} />
+</article>
+<aside class="side" data-sidebar>
+<div class="box tone"><p class="box-title">Phone</p><a class="tel-lg" href={telHref}>{site.phone.display}</a><p class="tel-note">{site.hours.display}</p></div>
+{d.standards.length > 0 && <div class="box"><p class="box-title">Standards this work follows</p><ul>{d.standards.map((s) => <li>{s}</li>)}</ul></div>}
+{d.sidebar.length > 0 && <div class="box"><p class="box-title">Related</p><ul>{d.sidebar.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul></div>}
+</aside>
+</div>
+<SalesPrompt line={d.prompt} />
+</Base>

@@ -1,0 +1,60 @@
+/**
+ * Single renter-handoff file. Every piece of business identity on the site
+ * reads from here. To swap in a tenant's details: edit, rebuild, redeploy.
+ *
+ * PENDING INPUTS: phone, address, email, form endpoint and analytics ID were
+ * not supplied at build time. The values marked PLACEHOLDER below must be
+ * replaced before the site is pointed at the live domain.
+ */
+export const site = {
+  brand: 'Quailstone Landscaping',
+  shortBrand: 'Quailstone',
+  domain: 'quailstonelandscaping.com',
+  url: 'https://quailstonelandscaping.com',
+
+  // PLACEHOLDER — replace with the supplied number (display + E.164).
+  phone: { display: '(619) 555-0142', e164: '+16195550142' },
+
+  // PLACEHOLDER — replace with the supplied street address, used exactly as given.
+  address: {
+    street: '',
+    city: 'San Diego',
+    region: 'CA',
+    postalCode: '',
+    country: 'US',
+  },
+
+  // PLACEHOLDER — contact email.
+  email: '',
+
+  // PLACEHOLDER — confirm with the tenant.
+  hours: { display: 'Monday to Saturday, 7 a.m. to 6 p.m.', schema: 'Mo-Sa 07:00-18:00' },
+
+  city: 'San Diego',
+  county: 'San Diego County',
+  state: 'California',
+  stateAbbr: 'CA',
+  serviceArea: 'San Diego and San Diego County',
+  geo: { lat: 32.7157, lng: -117.1611 },
+
+  // Contractor licence number. Empty renders nothing; never invent one.
+  license: '',
+
+  // PLACEHOLDER — LocusPilot submit URL or Formspree form URL. Forms render only when set.
+  formEndpoint: '',
+
+  // PLACEHOLDER — 'ga4' | 'plausible' and the measurement ID / domain. Tag renders only when set.
+  analytics: { provider: '' as '' | 'ga4' | 'plausible', id: '' },
+
+  // Review destination for /leave-a-review/ (Google, Facebook or Trustpilot URL).
+  reviewUrl: '',
+
+  theme: { primary: '#22302a', accent: '#b0461f', sand: '#f5f1e8' },
+  schemaType: 'LandscapingBusiness',
+};
+
+export const telHref = `tel:${site.phone.e164}`;
+export const fullAddress = [site.address.street, `${site.address.city}, ${site.address.region} ${site.address.postalCode}`.trim()]
+  .filter(Boolean)
+  .join(', ');
+export const abs = (path: string) => new URL(path, site.url).href;

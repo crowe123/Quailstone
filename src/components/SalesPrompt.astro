@@ -1,0 +1,6 @@
+---
+// The page's single worded sales prompt (USEOU: one per page, maximum).
+import { site, telHref } from '../config';
+const { line } = Astro.props;
+---
+<section class="prompt" data-prompt><div class="wrap inner"><p class="line">{line}</p><a class="btn" href={telHref}>{site.phone.display}</a></div></section>

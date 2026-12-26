@@ -1,0 +1,45 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import SourcesList from '../../components/SourcesList.astro';
+import SalesPrompt from '../../components/SalesPrompt.astro';
+import { site, telHref } from '../../config';
+
+export async function getStaticPaths() {
+  const entries = (await getCollection('guides')).filter((e) => e.id);
+  const services = await getCollection('services');
+  return entries.map((entry) => ({ params: { slug: entry.id }, props: { entry, all: entries, parent: services.find((s) => s.id === entry.data.parentService) } }));
+}
+const { entry, all, parent } = Astro.props;
+const d = entry.data;
+const { Content } = await render(entry);
+const siblings = d.siblings.map((id) => all.find((g) => g.id === id)).filter(Boolean);
+const parentTrail = parent ? [{ href: `/services/${parent.id}/`, label: parent.data.name }] : [];
+---
+<Base title={d.title} description={d.description} path={`/guide/${entry.id}/`}>
+<div class="wrap page-head" data-phrase={d.searchPhrase}>
+<Breadcrumbs trail={[...parentTrail, { label: d.h1 }]} />
+<p class="badge" style="margin-top:1.75rem">{d.badge}</p>
+<h1>{d.h1}</h1>
+<p class="lead" set:html={d.lead} />
+<a class="tel-lg" href={telHref}>{site.phone.display}</a>
+<p class="tel-note">{site.hours.display}</p>
+</div>
+<div class="wrap article-cols">
+<article class="prose" data-prose>
+<Content />
+<h2>More guides and sources</h2>
+{siblings.length > 0 && <><h3>Related guides</h3><ul>{siblings.map((g) => <li><a href={`/guide/${g.id}/`}>{g.data.h1}</a></li>)}</ul></>}
+{d.related.length > 0 && <><h3>Related resources</h3><ul>{d.related.map((r) => <li><a href={r.href}>{r.label}</a></li>)}</ul></>}
+<h3>Sources</h3>
+<SourcesList sources={d.sources} />
+{d.author && <p class="cap">Reviewed by {d.author}.</p>}
+</article>
+<aside class="side" data-sidebar>
+{parent && <div class="box tone"><p class="box-title">Related service</p><p style="margin:0 0 .5rem"><a href={`/services/${parent.id}/`}><strong>{parent.data.name}</strong></a></p><p style="margin:0;font-size:1rem;color:var(--muted)">{parent.data.blurb}</p></div>}
+<div class="box"><p class="box-title">Phone</p><a class="tel-lg" href={telHref}>{site.phone.display}</a><p class="tel-note">{site.hours.display}</p></div>
+</aside>
+</div>
+<SalesPrompt line={d.prompt} />
+</Base>

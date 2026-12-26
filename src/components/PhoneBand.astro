@@ -1,0 +1,5 @@
+---
+// Number and hours as plain facts. No sales wording.
+import { site, telHref } from '../config';
+---
+<div class="phone-band"><div class="wrap inner"><div><p class="label">Phone</p><p><a class="tel-lg" href={telHref}>{site.phone.display}</a></p></div><div><p class="label">Hours</p><p>{site.hours.display}</p></div><div><p class="label">Service area</p><p>{site.serviceArea}</p></div></div></div>
