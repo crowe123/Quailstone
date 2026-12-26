@@ -42,7 +42,7 @@ export default function rehypeSlots() {
             if (kind === 'gallery') {
               const g = page.gallery ?? [];
               if (!g.length) return [];
-              return [el('div', { className: ['gallery'] }, g.map((i) => imgNode(i))), el('p', { className: ['cap'] }, [text('Example images of this type of work. They are not photographs of completed Quailstone Landscaping projects.')])];
+              return [el('h3', {}, [text('How the work looks')]), el('div', { className: ['gallery'] }, g.map((i) => imgNode(i))), el('p', { className: ['cap'] }, [text('Example images of this type of work. They are not photographs of completed Quailstone Landscaping projects.')])];
             }
             if (kind === 'img') {
               const i = (page.inline ?? {})[arg];

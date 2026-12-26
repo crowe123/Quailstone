@@ -17,7 +17,7 @@ const { Content } = await render(entry);
 const hub = staticPages.hubs.find((l) => l.href === '/services/');
 ---
 <Base title={d.title} description={d.description} path={`/services/${entry.id}/`}>
-<div class="wrap page-head" data-phrase={d.searchPhrase} data-tier={d.tier}>
+<div class="wrap page-head" data-phrase={d.searchPhrase} data-entity={d.entity} data-tier={d.tier}>
 <Breadcrumbs trail={[hub ? { href: '/services/', label: 'Services' } : { label: 'Services' }, { label: d.name }]} />
 <p class="eyebrow" style="margin-top:1.75rem">{site.county}</p>
 <h1>{d.h1}</h1>
@@ -30,7 +30,7 @@ const hub = staticPages.hubs.find((l) => l.href === '/services/');
 <article class="prose" data-prose>
 <Content />
 <h2>Related resources and sources</h2>
-{d.related.length > 0 && <><h3>Related resources</h3><ul>{d.related.map((r) => <li><a href={r.href}>{r.label}</a></li>)}</ul></>}
+{d.related.length > 0 && <><h3>Related resources</h3><ul class="linklist">{d.related.map((r) => <li><a href={r.href}>{r.label}</a></li>)}</ul></>}
 <h3>Sources</h3>
 <SourcesList sources={d.sources} />
 </article>

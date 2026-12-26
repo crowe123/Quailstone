@@ -69,6 +69,7 @@ const jsonLd = graph.length ? JSON.stringify({ '@context': 'https://schema.org',
 {site.analytics.provider === 'ga4' && site.analytics.id && <><script async src={`https://www.googletagmanager.com/gtag/js?id=${site.analytics.id}`}></script><script is:inline define:vars={{ id: site.analytics.id }}>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config',id);</script></>}
 {site.analytics.provider === 'plausible' && site.analytics.id && <script defer data-domain={site.analytics.id} src="https://plausible.io/js/script.js"></script>}
 <script defer src="/agent-ready-webmcp.js"></script>
+<noscript><style>.nav{display:block;position:static;max-height:none}.nav-toggle{display:none}.site-header .bar{flex-wrap:wrap}</style></noscript>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -80,7 +81,10 @@ const jsonLd = graph.length ? JSON.stringify({ '@context': 'https://schema.org',
 const h=document.querySelector('.site-header'),n=document.getElementById('nav'),b=document.querySelector('.nav-toggle');
 addEventListener('scroll',()=>h.classList.toggle('scrolled',scrollY>8),{passive:true});
 b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
-n.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)n.querySelectorAll('details').forEach(x=>x!==d&&(x.open=false))}));
+const ds=[...n.querySelectorAll('details')],wide=matchMedia('(min-width:1100px)'),shut=()=>ds.forEach(d=>d.open=false);
+ds.forEach(d=>{d.addEventListener('toggle',()=>{if(d.open)ds.forEach(x=>x!==d&&(x.open=false))});const li=d.parentElement;li.addEventListener('pointerenter',e=>{if(wide.matches&&e.pointerType==='mouse')d.open=true});li.addEventListener('pointerleave',e=>{if(wide.matches&&e.pointerType==='mouse')d.open=false})});
+addEventListener('keydown',e=>{if(e.key==='Escape'){shut();if(n.classList.contains('open')){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.focus()}}});
+addEventListener('click',e=>{if(!h.contains(e.target)){shut();n.classList.remove('open');b.setAttribute('aria-expanded','false')}});
 </script>
 </body>
 </html>

@@ -40,6 +40,11 @@ export const site = {
   // Contractor licence number. Empty renders nothing; never invent one.
   license: '',
 
+  // Launch gate. Each entry is an input that was not supplied at build time and is still a
+  // placeholder. `npm run check -- --launch` fails while this list is not empty. Remove an
+  // entry only when the real value has been entered above.
+  pending: ['phone', 'address', 'email', 'hours', 'formEndpoint', 'analytics', 'license'],
+
   // PLACEHOLDER — LocusPilot submit URL or Formspree form URL. Forms render only when set.
   formEndpoint: '',
 
@@ -50,7 +55,8 @@ export const site = {
   reviewUrl: '',
 
   theme: { primary: '#22302a', accent: '#b0461f', sand: '#f5f1e8' },
-  schemaType: 'LandscapingBusiness',
+  // schema.org type for the LocalBusiness block (home and contact only).
+  schemaType: 'HomeAndConstructionBusiness',
 };
 
 export const telHref = `tel:${site.phone.e164}`;

@@ -31,7 +31,7 @@ sources:
   - { name: "City of San Diego Landscape Standards", url: "https://www.sandiego.gov/sites/default/files/dsdldc_landscapestandards_2016-04-05.pdf", fact: "reference evapotranspiration of 40 inches a year for La Jolla" }
   - { name: "City of San Diego Coastal Overlay Zone map", url: "https://www.sandiego.gov/sites/default/files/2023-01-03_coastal_overly_zone.pdf", fact: "extent of the Coastal Overlay Zone" }
   - { name: "City of San Diego, When is a Permit Required?", url: "https://www.sandiego.gov/sites/default/files/2025-02/when-is-a-permit-required.pdf", fact: "retaining wall threshold, and patio cover exemption that does not apply inside the Coastal Overlay Zone" }
-  - { name: "San Diego Municipal Code, Landscape Regulations", url: "https://docs.sandiego.gov/municode/MuniCodeChapter14/Ch14Art02Division04.pdf", fact: "brush management Zone One and Zone Two depths" }
+  - { name: "San Diego Municipal Code, Landscape Regulations", url: "https://docs.sandiego.gov/municode/MuniCodeChapter14/Ch14Art02Division04.pdf", fact: "brush management Zone One and Zone Two widths" }
   - { name: "City of San Diego water-use restrictions", url: "https://www.sandiego.gov/public-utilities/sustainability/water-conservation/water-use-restrictions", fact: "permanent watering hours" }
   - { name: "Wikipedia, La Jolla", url: "https://en.wikipedia.org/wiki/La_Jolla", fact: "seven miles of coastline, the height of Mount Soledad, the Rose Canyon Fault escarpment and the 2021 trolley extension" }
   - { name: "USDA Plant Hardiness Zone Map", url: "https://planthardiness.ars.usda.gov/", fact: "hardiness zone lookup by ZIP code" }
@@ -50,11 +50,11 @@ San Diego's [Environmentally Sensitive Lands Regulations](https://docs.sandiego.
 
 ### The Coastal Overlay Zone changes permit rules
 
-Much of La Jolla lies inside the City's [Coastal Overlay Zone](https://www.sandiego.gov/sites/default/files/2023-01-03_coastal_overly_zone.pdf), where coastal development can require a Coastal Development Permit in addition to any building permit. Several ordinary permit exemptions are narrower inside the zone, and the the City's [permit summary](https://www.sandiego.gov/sites/default/files/2025-02/when-is-a-permit-required.pdf) shows how: it exempts small patio covers from a building permit only outside the Coastal Overlay Zone, so a pergola that needs no permit in Clairemont may need one in Bird Rock.
+La Jolla lies largely inside the City's [Coastal Overlay Zone](https://www.sandiego.gov/sites/default/files/2023-01-03_coastal_overly_zone.pdf), where coastal development can require a Coastal Development Permit in addition to any building permit. Several ordinary permit exemptions are narrower inside the zone, and the the City's [permit summary](https://www.sandiego.gov/sites/default/files/2025-02/when-is-a-permit-required.pdf) shows how: it exempts small patio covers from a building permit only outside the Coastal Overlay Zone, so a pergola that needs no permit in Clairemont may need one in Bird Rock.
 
 ### Mount Soledad means slopes and brush zones
 
-At 822 feet, Mount Soledad is the high point on the eastern edge of the community, and its northern and eastern slopes form an escarpment along the Rose Canyon Fault. Muirlands and La Jolla Heights lots on those slopes often need terraces or retaining walls, and the City requires a permit for any retaining wall more than three feet above its footing. Lots that border native vegetation also fall under the City's [brush management rules](https://docs.sandiego.gov/municode/MuniCodeChapter14/Ch14Art02Division04.pdf), which set a Zone One of 35 feet and a Zone Two of 65 feet from the structure.
+At 822 feet, Mount Soledad is the high point on the eastern edge of the community, and its northern and eastern slopes form an escarpment along the Rose Canyon Fault. Muirlands and La Jolla Heights lots on those slopes often need terraces or retaining walls, and the City requires a permit for any retaining wall more than three feet above its footing. Lots that border native vegetation also fall under the City's [brush management rules](https://docs.sandiego.gov/municode/MuniCodeChapter14/Ch14Art02Division04.pdf), which make Zone One the first 35 feet from the structure and Zone Two the next 65 feet beyond it.
 
 ### Water demand is the lowest in the city
 
@@ -73,11 +73,11 @@ Quailstone Landscaping begins a La Jolla project by placing the lot in one of th
 
 ### Access on hillside and bluff lots
 
-Site access is often the largest cost difference between a La Jolla project and the same project on a flat inland lot. One San Diego contractor's [published cost calculator](https://stapleslandscaping.com/cost-calculator/) lists a separate price tier for sites where materials must be carried by hand or up stairs, and it notes that this is common in La Jolla and Point Loma. Soil, base rock and pavers that a machine would place in an hour on a flat inland lot can take a crew most of a day by wheelbarrow, and the written scope should state the access assumption.
+La Jolla projects often differ from the same work on a flat inland lot mainly in site access. One San Diego contractor's [published cost calculator](https://stapleslandscaping.com/cost-calculator/) lists a separate price tier for sites where materials must be carried by hand or up stairs, and it notes that this is common in La Jolla and Point Loma. Soil, base rock and pavers that a machine would place in an hour on a flat inland lot can take a crew most of a day by wheelbarrow, and the written scope should state the access assumption.
 
 ### Plants for salt air and cool summers
 
-La Jolla sits in the mildest of the county's hardiness zones on the [USDA map](https://planthardiness.ars.usda.gov/), so frost is rarely the limit on plant choice. Within a few blocks of the water, salt spray and wind decide what survives. Lemonade berry, coyote brush, Shaw's agave and dudleya are native to coastal bluffs like these and satisfy the City's bluff planting rule. Torrey pine, the rare native that gives Torrey Pines State Natural Reserve its name, is a fitting specimen tree where space allows. Quailstone checks every ornamental grass and groundcover against the [Cal-IPC inventory](https://www.cal-ipc.org/plants/inventory/) before planting, because iceplant and similar invasive species spread from gardens onto the bluffs.
+La Jolla sits in the mildest of the county's hardiness zones on the [USDA map](https://planthardiness.ars.usda.gov/), so frost is rarely the limit on plant choice. Within a few blocks of the water, salt spray and wind decide what survives. Lemonade berry, coyote brush, Shaw's agave and dudleya are native to coastal bluffs like these and satisfy the City's bluff planting rule. Torrey pine, the rare native that gives Torrey Pines State Natural Reserve its name, is a fitting specimen tree where space allows. Ornamental grasses and groundcovers are checked against the [Cal-IPC inventory](https://www.cal-ipc.org/plants/inventory/) before planting, because iceplant and similar invasive species spread from gardens onto the bluffs.
 
 ### Small lots in the Village and the Shores
 

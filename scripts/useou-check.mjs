@@ -7,13 +7,23 @@ const DIST = 'dist';
 const BRAND = 'Quailstone';
 const verbose = process.argv.includes('--verbose');
 const only = process.argv.find((a) => a.startsWith('--only='))?.slice(7);
+// --allow-unbuilt: mid-build runs. Skips checks that depend on pages and images not built yet
+// (links to unbuilt pages, image counts, header/footer link counts). Never use it for the final gate.
+const allowUnbuilt = process.argv.includes('--allow-unbuilt');
+// --launch: also fail while src/config.ts still lists placeholder inputs.
+const launch = process.argv.includes('--launch');
 
 // Names: brand, places, agencies, standards, materials, plants, product types.
-const NAMES = ['Quailstone','San Diego','California','City','County','State','La Jolla','Pacific Beach','Ocean Beach','Clairemont','Mira Mesa','Carmel Valley','North Park','Rancho Bernardo','Rancho Santa Fe','Poway','Escondido','Carlsbad','Oceanside','Encinitas','Chula Vista','Ramona','Fallbrook','El Cajon','Mount Soledad','Bird Rock','Muirlands','Torrey Pines','Miramar','Coastal','MWELO','CSLB','WUCOLS','UC','USDA','EPA','SDCWA','SoCal','Civil Code','Zone','AB','LawnStarter','Install-It-Direct','Cal-IPC','CMHA','Diablo','Vista','Google','Pavers','Paver','Concrete','Flagstone','Decomposed granite','Gravel','Mulch','Compost','Sod','Drip','Irrigation','Artificial turf','Turf','Tall fescue','Kikuyugrass','Marathon','Soil','Clay','Slope','Access','Demolition','Retaining walls','Retaining wall','Walls','Landscaping','Landscape','Planting','Plant','Plants','Hardscape','Lawns','Lawn','Low-voltage','Static','Property','Pocket gophers','Homeowner associations','Marine','Mesa','Inland','Rain','Rainfall','Water','Brush','Permits','Permit','Grading','Fences','National','Local','Rebates','Rebate','Design','Drainage','French','Lighting','Labor','Labour','Materials','Native','Drought-tolerant','Low-water','Maintenance','Mowing','Gardeners','Gardener','Homeowners','Contractors','Contractor','Licensed','Unlicensed','Prices','Price','Costs','Cost'];
+// A sentence "starts with a name" when it opens with the brand, a place, an agency or standard,
+// a named source, or a material or plant (the guide: "brand, place, material, standard").
+// Abstract nouns such as Cost, Access, Design or Slope are deliberately NOT in this list.
+const NAMES = ['Quailstone','San Diego','California','City of San Diego','City code','City','County','La Jolla','Pacific Beach','Ocean Beach','Point Loma','Clairemont','Mira Mesa','Carmel Valley','North Park','Rancho Bernardo','Rancho Santa Fe','Poway','Escondido','Carlsbad','Oceanside','Encinitas','Chula Vista','Ramona','Fallbrook','El Cajon','Mount Soledad','Bird Rock','Muirlands','Village','Torrey pine','Torrey Pines','Miramar','Interstate','Coastal Overlay','MWELO','CSLB','WUCOLS','UC','USDA','EPA','SDCWA','SoCal','Civil Code','Zone','AB','LawnStarter','Install-It-Direct','Staples','Fixr','Cal-IPC','CMHA','Diablo','Vista','Google','Pavers','Paver','Concrete','Flagstone','Decomposed granite','Gravel','Mulch','Compost','Sod','Drip','Artificial turf','Turf','Tall fescue','Kikuyugrass','Clay','Lemonade berry','Toyon','Cleveland sage','Deer grass','Pocket gophers','WaterSense','Blue Line','Soil','Sand','Base rock','Drain pipe','Spray heads','Valves','Controllers','Compost','Iceplant','Shaw','Coyote brush','Manzanita','Palo verde','Bermudagrass','Fire Hazard','Environmentally Sensitive','Landscape Standards','Water Code','Contractors State License Board','National Weather Service','Miramar Greenery','Water Conservation Garden'];
 const PRON = ['it','they','this','that','these','those','he','she'];
 const QWORDS = ['who','what','when','where','why','how'];
 const BANNED_TAGS = ['table','figure','pre','code'];
 const BANNED_SCHEMA = ['FAQPage','HowTo','Article','BreadcrumbList','Product','Review','AggregateRating','Person','ProfilePage','Service','WebApplication'];
+const DATE_RE = /\b(?:(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},?\s+20\d\d|(?:updated|published|posted|reviewed)\s*(?:on|:)|\d{1,2}\/\d{1,2}\/20\d\d)\b/i;
+const GENERIC_ANCHOR = /^(read more|learn more|see more|more|here|details|this page|full guide)$/i;
 const BANNED_WORDS = [/free (estimate|quote|consultation|assessment)/i, /family[- ](run|owned)/i, /award[- ]winning/i, /since (19|20)\d\d/i, /years (in business|of experience)/i, /\b(leverage|unlock|10x|game-changer|unparalleled|premier)\b/i, /\bwe (tested|measured)\b/i, /last updated/i, /\bblog\b/i];
 
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? walk(path.join(d, e.name)) : e.name.endsWith('.html') ? [path.join(d, e.name)] : []);
@@ -70,11 +80,15 @@ for (const f of files) {
   const ld = root.querySelectorAll('script[type="application/ld+json"]');
   if (ld.length > 1) fail(`${ld.length} JSON-LD blocks`);
   for (const b of ld) for (const s of BANNED_SCHEMA) if (new RegExp(`"@type":\\s*"${s}"`).test(b.text)) fail(`banned schema ${s}`);
-  if (ld.length && !['/', '/contact/'].includes(url) && /LandscapingBusiness|LocalBusiness/.test(ld.map((b) => b.text).join(''))) fail('LocalBusiness schema off home/contact');
+  if (ld.length && !['/', '/contact/'].includes(url) && /HomeAndConstructionBusiness|LocalBusiness/.test(ld.map((b) => b.text).join(''))) fail('LocalBusiness schema off home/contact');
   if (/itemscope|itemprop/.test(html)) fail('microdata');
   const main = root.querySelector('main');
   const mainText = main ? text(main) : '';
-  for (const r of BANNED_WORDS) { const m = mainText.match(r); if (m) fail(`banned wording "${m[0]}"`); }
+  const bodyAll = text(root.querySelector('body') ?? root);
+  for (const r of BANNED_WORDS) { const m = bodyAll.match(r); if (m) fail(`banned wording "${m[0]}"`); }
+  const dm = mainText.match(DATE_RE); if (dm) fail(`visible date or update wording "${dm[0]}"`);
+  const ent = root.querySelector('[data-entity]')?.getAttribute('data-entity');
+  if (ent && text(h1[0] ?? root).toLowerCase() !== ent.toLowerCase()) fail(`h1 "${text(h1[0])}" is not the main entity phrase "${ent}"`);
   const prompts = root.querySelectorAll('[data-prompt]').length;
   if (prompts > 1) fail(`${prompts} sales prompts`);
 
@@ -91,7 +105,9 @@ for (const f of files) {
   const norm = (h) => h.split('#')[0].split('?')[0];
   const links = (scope) => scope ? scope.querySelectorAll('a[href]').map((a) => ({ href: a.getAttribute('href'), rel: a.getAttribute('rel') ?? '', t: text(a) })) : [];
   const allLinks = links(root);
-  for (const l of allLinks) if (isInt(l.href) && !all.has(norm(l.href)) && !fs.existsSync(path.join(DIST, norm(l.href)))) { brokenTotal++; if (verbose) fail(`broken internal link ${l.href}`); }
+  for (const l of allLinks) if (isInt(l.href) && !all.has(norm(l.href)) && !fs.existsSync(path.join(DIST, norm(l.href)))) { brokenTotal++; if (!allowUnbuilt) fail(`broken internal link ${l.href}`); }
+  for (const l of allLinks) if (/^https?:/.test(l.href) && /nofollow/.test(l.rel)) fail(`nofollow external link ${l.href}`);
+  for (const l of allLinks) if (l.href.startsWith('http://')) fail(`non-https link ${l.href}`);
   const brokenHere = allLinks.filter((l) => isInt(l.href) && !all.has(norm(l.href)) && !fs.existsSync(path.join(DIST, norm(l.href)))).length;
   if (brokenHere) info.broken = brokenHere;
   if (allLinks.some((l) => isInt(l.href) && /nofollow/.test(l.rel))) fail('nofollow internal link');
@@ -100,7 +116,7 @@ for (const f of files) {
   const prose = root.querySelector('[data-prose]');
   const srcList = prose?.querySelector('ul.sources');
   const ext = (ls) => ls.filter((l) => /^https?:\/\//.test(l.href) && !l.href.includes('quailstonelandscaping.com'));
-  const social = /(facebook|instagram|twitter|x|youtube|tiktok|linkedin|pinterest|reddit|nextdoor)\.com/;
+  const social = /(^|\.)(facebook|instagram|twitter|x|youtube|tiktok|linkedin|pinterest|reddit|nextdoor)\.com$/;
   const dom = (h) => new URL(h).hostname.replace(/^www\./, '');
   info.intAll = uniq(allLinks).size; info.intHeader = uniq(links(root.querySelector('header'))).size; info.intFooter = uniq(links(root.querySelector('footer'))).size;
   info.sidebar = uniq(links(root.querySelector('[data-sidebar]'))).size;
@@ -131,12 +147,16 @@ for (const f of files) {
     const wc = words(bodyText).length + words(lead).length;
     info.words = wc;
     // Chip lists hold place names, not sentences, so they are left out of sentence statistics.
-    const paraText = clone.querySelectorAll('p,li,dd').filter((n) => !n.querySelector('p,li,dd') && !n.closest('ul.chips')).map((n) => text(n)).filter(Boolean);
+    // Only text written as sentences (ending in a full stop) is measured; labels, list fragments and
+    // comparison cells are not sentences.
+    const paraText = clone.querySelectorAll('p,li,dd').filter((n) => !n.querySelector('p,li,dd') && !n.closest('ul.chips') && !n.closest('ul.linklist') && /[.!?]$/.test(text(n))).map((n) => text(n)).filter(Boolean);
     const sents = paraText.flatMap(sentences);
     const lens = sents.map((s) => words(s).length);
     info.sentences = sents.length;
     info.avgSentence = +(lens.reduce((a, b) => a + b, 0) / Math.max(1, lens.length)).toFixed(1);
-    const startsName = (s) => NAMES.some((n) => s.replace(/^["“]/, '').startsWith(n + ' ') || s.startsWith(n + "'") || s.startsWith(n + '’') || s.startsWith(n + ','));
+    // A leading article does not stop a name from opening the sentence ("The City requires…").
+    const startsName = (s0) => { const s = s0.replace(/^["“]/, '').replace(/^(The|A|An) /, ''); return NAMES.some((n) => s.startsWith(n + ' ') || s.startsWith(n + "'") || s.startsWith(n + '’') || s.startsWith(n + ',')); };
+    if (process.argv.includes('--dump-openings')) for (const x of sents) if (!startsName(x)) console.log('   ·', x.slice(0, 70));
     info.namePct = Math.round(100 * sents.filter(startsName).length / Math.max(1, sents.length));
     info.noPronPct = Math.round(100 * sents.filter((s) => !PRON.includes(words(s)[0].toLowerCase().replace(/[^a-z]/g, ''))).length / Math.max(1, sents.length));
     const standalone = sents.filter((s, i) => lens[i] >= 8 && lens[i] <= 30 && !PRON.includes(words(s)[0].toLowerCase().replace(/[^a-z]/g, '')));
@@ -184,6 +204,15 @@ for (const f of files) {
       if (info.extText < 29) fail(`in-text external links ${info.extText} (29+)`);
       if (info.extDomains < 10) fail(`external domains ${info.extDomains} (10+)`);
       if (info.intText < 8) fail(`in-text internal links ${info.intText} (8+)`);
+      const generic = textLinks.filter((l) => isInt(l.href) && GENERIC_ANCHOR.test(l.t)).length;
+      info.genericAnchors = generic;
+      if (generic < 2) fail(`generic-wording internal links ${generic} (2+)`);
+      if (!allowUnbuilt) {
+        if (info.images < 10) fail(`images ${info.images} (10+)`);
+        if (info.intAll < 69 && info.intAll < all.size - 1) fail(`internal links ${info.intAll} (69+, or every page on the site)`);
+        if (info.intHeader < 35) fail(`header links ${info.intHeader} (35+)`);
+        if (info.intFooter < 21) fail(`footer links ${info.intFooter} (21+)`);
+      }
       if (info.sentences < 130) fail(`sentences ${info.sentences} (130+)`);
       if (info.standalone < 96) fail(`standalone sentences ${info.standalone} (96+)`);
     } else {
@@ -228,4 +257,8 @@ for (const r of report.sort((a, b) => a.url.localeCompare(b.url))) {
   console.log(`${r.fails.length ? 'FAIL' : 'ok  '} ${r.url} [${r.type}]`);
   if (verbose || r.fails.length) { if (Object.keys(r.info).length) console.log('     ', JSON.stringify(r.info)); for (const m of r.fails) console.log('      -', m); }
 }
-console.log(`\n${report.length} pages checked, ${failed} with failures, ${brokenTotal} broken internal links`);
+console.log(`\n${report.length} pages checked, ${failed} with failures, ${brokenTotal} broken internal links${allowUnbuilt ? ' (links to unbuilt pages tolerated: --allow-unbuilt)' : ''}`);
+const cfg = fs.readFileSync('src/config.ts', 'utf8');
+const pending = (cfg.match(/pending: \[([^\]]*)\]/)?.[1] ?? '').split(',').map((x) => x.trim().replace(/'/g, '')).filter(Boolean);
+if (pending.length) console.log(`LAUNCH BLOCKERS: placeholder inputs still in src/config.ts: ${pending.join(', ')}`);
+if (failed || (launch && pending.length)) process.exitCode = 1;

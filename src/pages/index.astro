@@ -18,15 +18,15 @@ const hero = img.hero;
 const has = (href: string) => [...staticPages.hubs, ...staticPages.tools, ...staticPages.company].some((l) => l.href === href);
 
 const title = `Landscaping and Hardscape in San Diego County | ${site.brand}`;
-const description = `${site.brand} designs, builds and maintains San Diego County yards: pavers $20 to $35 per sq ft, turf $7 to $23, permit rules explained. {phone}`;
+const description = `${site.brand} designs, builds and maintains San Diego County yards, with published local price ranges and permit rules explained. {phone}`;
 
-const ticker = ['MWELO water budgets', 'CSLB C-27 scope of work', 'CMHA paver base standards', 'WUCOLS plant ratings', 'WaterSense controllers', 'Deposits capped at 10% or $1,000 by state law'];
+const ticker = ['MWELO water budgets', 'City of San Diego Landscape Standards', 'CMHA paver base guidance', 'WaterSense controllers', 'Deposits capped at 10% or $1,000 by state law'];
 
 const pains = [
   { t: 'A water bill in the top tier', p: 'City of San Diego water costs $11.89 per hundred cubic feet above the second tier, and overhead spray on a summer lawn is usually what pushes a household there.' },
   { t: 'A lawn that is not worth keeping', p: 'The regional rebate starts at $2.00 per square foot for replacing living grass with low-water planting, but only when approval comes before removal.' },
-  { t: 'A slope that moves when it rains', p: 'Nearly all of the county’s rain falls between November and March, so bare banks and blocked drains show their faults in a few storms each winter.' },
-  { t: 'A fire-zone deadline', p: 'Homes in Very High Fire Hazard Severity Zones in the City now face Zone Zero rules for the first five feet around the structure.' },
+  { t: 'A slope that moves when it rains', p: 'San Diego averages under ten inches of rain a year and summers are dry, so bare banks and blocked drains show their faults in a few storms each winter.' },
+  { t: 'A fire-zone deadline', p: 'The City is applying state-mandated Zone Zero rules to the first five feet around buildings in Very High Fire Hazard Severity Zones.' },
 ];
 
 const why = [
@@ -52,7 +52,7 @@ const prices = [
 const compare = [
   { t: 'Doing it yourself', best: false, rows: [['Fits', 'Planting, mulch, simple drip lines and gravel paths on flat ground'], ['Cost', 'Materials and tool rental'], ['Risk', 'Base preparation and pressure regulation are the usual failure points'], ['Paperwork', 'Rebate and any permit are handled by the homeowner']] },
   { t: 'A low-bid unlicensed operator', best: false, rows: [['Fits', 'Legally, only jobs under $1,000 that need no permit'], ['Cost', 'Lowest quote, usually a lump sum'], ['Risk', 'No bond, no workers’ compensation cover, no license board complaint route'], ['Paperwork', 'Left to the homeowner']] },
-  { t: 'A licensed landscape contractor', best: true, rows: [['Fits', 'Hardscape, walls, drainage, irrigation systems and permitted work'], ['Cost', 'Higher, with quantities listed and a deposit capped by state law'], ['Risk', 'License, bond and insurance can be checked before signing'], ['Paperwork', 'Scope written to meet permit and rebate conditions']] },
+  { t: 'A licensed landscape contractor', best: Boolean(site.license), rows: [['Fits', 'Hardscape, walls, drainage, irrigation systems and permitted work'], ['Cost', 'Higher, with quantities listed and a deposit capped by state law'], ['Risk', 'License, bond and insurance can be checked before signing'], ['Paperwork', 'Scope written to meet permit and rebate conditions']] },
 ];
 
 const faqs = [
@@ -61,16 +61,17 @@ const faqs = [
   { q: 'Do I need a permit for a retaining wall in San Diego?', a: 'In the City of San Diego a retaining wall more than 3 feet above its footing needs a permit, and so does any wall holding back a driveway or a slope. Other cities set their own limits.' },
   { q: 'Does a landscaper need a license in California?', a: 'Any landscaping job of $1,000 or more in combined labor and materials needs a state contractor license. Routine garden upkeep generally does not.' },
   { q: 'When can I water my yard in San Diego?', a: 'City of San Diego customers may water only before 10 a.m. or after 6 p.m., all year, and not within 48 hours of measurable rain.' },
-  { q: 'What is Zone Zero?', a: 'Zone Zero is an ember-resistant strip within 5 feet of a building, where gravel, pavers or concrete replace mulch and plants. The City applies it in Very High Fire Hazard Severity Zones.' },
+  { q: 'What is Zone Zero?', a: 'Zone Zero is the state-mandated ember-resistant strip within 5 feet of a building. Mulch, dead plants and other combustibles are removed and hard surfaces such as gravel or pavers are used. The City applies it in Very High Fire Hazard Severity Zones.' },
 ];
 
 const sources = [
-  { name: 'City of San Diego water rates', url: 'https://www.sandiego.gov/public-utilities/customer-service/water-and-sewer-rates/water', fact: 'tiered single-family water rates' },
+  { name: 'City of San Diego water rates', url: 'https://www.sandiego.gov/public-utilities/customer-support/water-billing-rates', fact: 'tiered single-family water rates' },
   { name: 'SoCal Water$mart turf replacement program', url: 'https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/', fact: 'rebate amount and conditions; synthetic turf not approved' },
   { name: 'City of San Diego, When is a Permit Required?', url: 'https://www.sandiego.gov/sites/default/files/2025-02/when-is-a-permit-required.pdf', fact: 'retaining wall permit threshold' },
   { name: 'CSLB Fast Facts: Landscaping', url: 'https://www.cslb.ca.gov/Resources/GuidesAndPublications/Fast_Facts-Landscaping_2025.pdf', fact: 'license threshold and down payment limit' },
   { name: 'City of San Diego water-use restrictions', url: 'https://www.sandiego.gov/public-utilities/sustainability/water-conservation/water-use-restrictions', fact: 'watering hours and rain delay' },
   { name: 'City of San Diego Zone Zero announcement', url: 'https://www.sandiego.gov/sites/default/files/2026-05/2026-2-12-state-mandated-zone-zero-requirements-set-to-go-into-effect-to-build-wildfire-resilience.pdf', fact: 'Zone Zero requirements in Very High Fire Hazard Severity Zones' },
+  { name: 'City of San Diego Landscape Standards', url: 'https://www.sandiego.gov/sites/default/files/dsdldc_landscapestandards_2016-04-05.pdf', fact: 'reference evapotranspiration by community' },
   { name: 'National Weather Service San Diego climate data', url: 'https://www.weather.gov/source/sgx/climate/LAXWRKPCP', fact: 'normal annual rainfall' },
   { name: 'Install-It-Direct published project pricing', url: 'https://www.installitdirect.com/pricing/', fact: 'paver and artificial turf prices from signed contracts' },
   { name: 'Staples Landscaping cost calculator', url: 'https://stapleslandscaping.com/cost-calculator/', fact: 'planting and mulch price range' },
@@ -81,7 +82,7 @@ const sources = [
 <div>
 <p class="eyebrow">{site.brand} · {site.county}</p>
 <h1>Landscaping, Hardscaping and Garden Care</h1>
-<p class="lead"><a href="/">{site.brand}</a> designs, builds and maintains landscaping across San Diego County, with paver work priced at $20 to $35 per square foot, artificial turf at $7 to $23, and planting plans matched to each community’s published water demand.</p>
+<p class="lead"><a href="/">{site.brand}</a> designs, builds and maintains landscaping across San Diego County, where City Landscape Standards put yearly water demand at 40 inches in coastal communities and 57 inches in Rancho Bernardo.</p>
 <a class="tel-lg" href={telHref}>{site.phone.display}</a>
 <p class="tel-note">{site.hours.display}</p>
 <ul class="tiles"><li>Serving {site.county}</li><li>Published price ranges</li><li>Line-item written scopes</li><li>Permit and rebate rules checked by address</li></ul>

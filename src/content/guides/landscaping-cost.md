@@ -15,7 +15,7 @@ related:
   - { href: /services/landscaping/, label: "Landscaping services in San Diego County" }
   - { href: /tools/cost-calculator/, label: "Landscaping cost calculator" }
   - { href: /guide/turf-rebate/, label: "Turf replacement rebate, step by step" }
-  - { href: /guide/landscaper-hourly-rate/, label: "What landscapers charge per hour" }
+  - { href: /guide/landscaper-rates/, label: "What landscapers charge per hour" }
   - { href: /guide/hiring-a-landscaper/, label: "Choosing a landscaper: a checklist" }
 sources:
   - { name: "Staples Landscaping cost calculator", url: "https://stapleslandscaping.com/cost-calculator/", fact: "published installed price ranges per unit for San Diego County, with access and soil adjustments" }
@@ -25,10 +25,10 @@ sources:
   - { name: "LawnStarter national landscaping prices", url: "https://www.lawnstarter.com/blog/cost/landscaping-price/", fact: "national average landscaping price per square foot" }
   - { name: "Fixr landscaping cost guide", url: "https://www.fixr.com/costs/landscaping", fact: "national hourly labor rates and per-square-foot range" }
   - { name: "SoCal Water$mart turf replacement program", url: "https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/", fact: "rebate amount, yearly area cap, project conditions and completion window" }
-  - { name: "San Diego County Water Authority rebate flyer", url: "https://www.sdcwa.org/wp-content/uploads/2026/04/Turf-Removal-Rebate-Process-Flyer-Spring-2026-1.pdf", fact: "local rebate process and the rule that grass must be living at application" }
+  - { name: "San Diego County Water Authority rebate flyer", url: "https://www.sdcwa.org/wp-content/uploads/2026/04/Turf-Removal-Rebate-Process-Flyer-Spring-2026-1.pdf", fact: "local rebate process and eligible project sizes" }
   - { name: "SoCal Water$mart irrigation controller rebate", url: "https://socalwatersmart.com/en/residential/rebates/available-rebates/irrigation-controllers/", fact: "rebate starting amount for weather-based controllers" }
   - { name: "City of San Diego water conservation rebates", url: "https://www.sandiego.gov/public-utilities/sustainability/water-conservation/rebates", fact: "free mulch for City residents and the paused rainwater rebate" }
-  - { name: "City of San Diego water rates", url: "https://www.sandiego.gov/public-utilities/customer-service/water-and-sewer-rates/water", fact: "tiered single-family water rates" }
+  - { name: "City of San Diego water rates", url: "https://www.sandiego.gov/public-utilities/customer-support/water-billing-rates", fact: "tiered single-family water rates" }
   - { name: "City of San Diego Landscape Standards", url: "https://www.sandiego.gov/sites/default/files/dsdldc_landscapestandards_2016-04-05.pdf", fact: "reference evapotranspiration by community" }
   - { name: "City of San Diego, When is a Permit Required?", url: "https://www.sandiego.gov/sites/default/files/2025-02/when-is-a-permit-required.pdf", fact: "retaining wall permit threshold" }
   - { name: "San Diego Municipal Code, Grading Regulations", url: "https://docs.sandiego.gov/municode/MuniCodeChapter12/Ch12Art09Division06.pdf", fact: "grading permit triggers" }
@@ -38,9 +38,9 @@ sources:
   - { name: "California Code of Regulations, Title 23, section 493.1", url: "https://www.law.cornell.edu/regulations/california/23-CCR-493.1", fact: "soil management report requirement" }
   - { name: "CSLB Fast Facts: Landscaping", url: "https://www.cslb.ca.gov/Resources/GuidesAndPublications/Fast_Facts-Landscaping_2025.pdf", fact: "license threshold and down payment limit" }
   - { name: "California Code of Regulations, Title 16, section 832.27", url: "https://www.law.cornell.edu/regulations/california/16-CCR-832.27", fact: "scope of the C-27 landscaping classification" }
-  - { name: "USDA Web Soil Survey", url: "https://websoilsurvey.nrcs.usda.gov/", fact: "address-level soil mapping" }
+  - { name: "USDA Web Soil Survey", url: "https://websoilsurvey.nrcs.usda.gov/app/", fact: "address-level soil mapping" }
   - { name: "USDA official soil series description, Diablo", url: "https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DIABLO.html", fact: "Diablo is a mapped clay soil series" }
-  - { name: "Concrete Masonry and Hardscapes Association", url: "https://www.masonryandhardscapes.org/", fact: "installation guidance for interlocking concrete pavers" }
+  - { name: "Concrete Masonry and Hardscapes Association", url: "https://www.cmha.org/", fact: "installation guidance for interlocking concrete pavers" }
   - { name: "EPA WaterSense labeled controllers", url: "https://www.epa.gov/watersense/watersense-labeled-controllers", fact: "certification for weather-based irrigation controllers" }
   - { name: "UC IPM, pocket gophers", url: "https://ipm.ucanr.edu/home-and-landscape/pocket-gophers/", fact: "wire baskets and mesh underlay as gopher protection" }
   - { name: "UC Master Gardeners of San Diego County", url: "https://ucanr.edu/site/uc-master-gardener-program-san-diego-county", fact: "free plant help desk" }
@@ -74,7 +74,7 @@ Paver prices only compare fairly when the base is the same, because the visible 
 
 ### A worked example
 
-Consider a front yard where a homeowner removes an old lawn and replaces it with low-water planting, drip irrigation and a short paver path. Planting and mulch form the largest line, because they cover most of the area. Drip irrigation is priced on the same area at a much lower rate, which Staples publishes alongside its other figures, and the paver path is a small area at the highest rate. Demolition and haul-off of the old lawn is a separate line, and the turf rebate is subtracted at the end. Quailstone Landscaping writes a scope in exactly this form, so that each quantity can be checked with a tape measure. The [cost calculator](/tools/cost-calculator/) runs the same arithmetic for any yard size.
+Consider a front yard where a homeowner removes an old lawn and replaces it with low-water planting, drip irrigation and a short paver path. Planting and mulch form the largest line, because they cover most of the area. Drip irrigation is priced on the same area at a much lower rate, which Staples publishes alongside its other figures, and the paver path is a small area at the highest rate. Demolition and haul-off of the old lawn is a separate line, and the turf rebate is subtracted at the end. Quailstone Landscaping writes a scope in exactly this form, so that each quantity can be checked with a tape measure. The [cost calculator](/tools/cost-calculator/) runs the same arithmetic for any yard size, and the landscaping page lists what a written scope includes; [read more](/services/landscaping/).
 
 ## What published whole-project totals show
 
@@ -94,7 +94,7 @@ Two yards of the same size can differ in price by half, and the reasons are near
 
 ### Access
 
-**Access is the largest hidden cost on San Diego lots.** Staples lists three access tiers in its calculator, from open sites that equipment can reach, through standard side gates, to sites where everything is carried by hand or up stairs. Soil, base rock and pavers that a machine places in an hour take a crew most of a day by wheelbarrow. Hillside lots in La Jolla and canyon-rim lots in Clairemont are the usual cases, and the [La Jolla page](/areas/la-jolla/) covers them in more detail.
+**Access is the largest hidden cost on San Diego lots.** Staples lists three access tiers in its calculator, from open sites that equipment can reach, through standard side gates, to sites where everything is carried by hand or up stairs. Soil, base rock and pavers that a machine places in an hour take a crew most of a day by wheelbarrow. Staples names La Jolla and Point Loma as places where hand-carry access is common, and the [La Jolla page](/areas/la-jolla/) covers that in more detail.
 
 ### Demolition and haul-off
 
@@ -102,7 +102,7 @@ Removing what is already there costs money before anything new is built. Staples
 
 ### Slope and soil
 
-Slope adds retaining, drainage and erosion control to a job that would otherwise be planting. Soil matters as well, and the [USDA Web Soil Survey](https://websoilsurvey.nrcs.usda.gov/) shows the mapped series for any address. Clay such as the [Diablo series](https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DIABLO.html) swells and drains slowly, so paving on clay needs a deeper base and planting on clay needs more amendment. Staples lists expansive clay as a separate soil condition in its calculator for that reason. Pocket gophers add a smaller cost, since [UC Integrated Pest Management](https://ipm.ucanr.edu/home-and-landscape/pocket-gophers/) recommends wire baskets and mesh under new plantings.
+Slope adds retaining, drainage and erosion control to a job that would otherwise be planting. Soil matters as well, and the [USDA Web Soil Survey](https://websoilsurvey.nrcs.usda.gov/app/) shows the mapped series for any address. Clay such as the [Diablo series](https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DIABLO.html) swells and drains slowly, so paving on clay needs a deeper base and planting on clay needs more amendment. Staples lists expansive clay as a separate soil condition in its calculator for that reason. Pocket gophers add a smaller cost, since [UC Integrated Pest Management](https://ipm.ucanr.edu/home-and-landscape/pocket-gophers/) recommends wire baskets and mesh under new plantings.
 
 ### Distance to water and power
 
@@ -110,7 +110,7 @@ Irrigation mainline, drain pipe and lighting cable are all priced by length. Yar
 
 ### Finish level
 
-Finish level is the one factor a homeowner controls completely. Broom-finished concrete and stamped concrete share a base and differ mainly in labor. Paver prices rise with thicker units, tumbled finishes and intricate patterns that need more cuts. The [Concrete Masonry and Hardscapes Association](https://www.masonryandhardscapes.org/) publishes the installation guidance that governs the base and edge restraint whichever paver is chosen. Plants priced by container size follow the same logic, because a large specimen tree costs many times what a young one does and takes years off the wait.
+Finish level is the one factor a homeowner controls completely. Broom-finished concrete and stamped concrete share a base and differ mainly in labor. Paver prices rise with thicker units, tumbled finishes and intricate patterns that need more cuts. The [Concrete Masonry and Hardscapes Association](https://www.cmha.org/) publishes the installation guidance that governs the base and edge restraint whichever paver is chosen. Plants priced by container size follow the same logic, because a large specimen tree costs many times what a young one does and takes years off the wait.
 
 ### The condition of the existing irrigation
 
@@ -146,7 +146,7 @@ Rebates and operating savings change the real cost of a landscape, and they favo
 
 ### The turf replacement rebate
 
-SoCal Water$mart's [turf replacement program](https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/) pays a rebate that starts at $2.00 per square foot for replacing living grass with low-water planting, up to a yearly cap on area. The [San Diego County Water Authority](https://www.sdcwa.org/wp-content/uploads/2026/04/Turf-Removal-Rebate-Process-Flyer-Spring-2026-1.pdf) explains the local process and stresses that **approval must come before removal**. **Synthetic turf is not an approved conversion**, so the rebate cannot be combined with an artificial lawn on the same area. Read more in the [turf rebate guide](/guide/turf-rebate/).
+SoCal Water$mart's [turf replacement program](https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/) pays a rebate that starts at $2.00 per square foot for replacing living grass with low-water planting, up to a yearly cap on area. SoCal Water$mart requires applicants to reserve rebate funds before the project starts, so **the application must come before removal**. The [San Diego County Water Authority](https://www.sdcwa.org/wp-content/uploads/2026/04/Turf-Removal-Rebate-Process-Flyer-Spring-2026-1.pdf) explains the local process. **Synthetic turf is not an approved conversion**, so the rebate cannot be combined with an artificial lawn on the same area. [Read more](/guide/turf-rebate/) in the turf rebate guide.
 
 ### Equipment rebates and free mulch
 
@@ -154,7 +154,7 @@ The same program offers a [rebate on weather-based irrigation controllers](https
 
 ### The water bill
 
-Water is the running cost of a landscape. The City of San Diego charges [tiered rates](https://www.sandiego.gov/public-utilities/customer-service/water-and-sewer-rates/water), and the highest residential tier costs well over a third more than the lowest. Demand also varies by community, since the City's [Landscape Standards](https://www.sandiego.gov/sites/default/files/dsdldc_landscapestandards_2016-04-05.pdf) assign inland communities a far higher evapotranspiration figure than coastal ones. San Diego receives [under ten inches of rain](https://www.weather.gov/source/sgx/climate/LAXWRKPCP) in a normal year, so every lawn here is irrigated through the summer. Converting spray-irrigated lawn to drip-irrigated planting therefore saves the most on large inland lots.
+Water is the running cost of a landscape. The City of San Diego charges [tiered rates](https://www.sandiego.gov/public-utilities/customer-support/water-billing-rates), and the highest residential tier costs well over a third more than the lowest. Demand also varies by community, since the City's [Landscape Standards](https://www.sandiego.gov/sites/default/files/dsdldc_landscapestandards_2016-04-05.pdf) assign inland communities a far higher evapotranspiration figure than coastal ones. San Diego receives [under ten inches of rain](https://www.weather.gov/source/sgx/climate/LAXWRKPCP) in a normal year, so every lawn here is irrigated through the summer. Converting spray-irrigated lawn to drip-irrigated planting therefore saves the most on large inland lots.
 
 ### Phasing
 

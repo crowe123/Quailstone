@@ -18,7 +18,7 @@ const siblings = d.siblings.map((id) => all.find((g) => g.id === id)).filter(Boo
 const parentTrail = parent ? [{ href: `/services/${parent.id}/`, label: parent.data.name }] : [];
 ---
 <Base title={d.title} description={d.description} path={`/guide/${entry.id}/`}>
-<div class="wrap page-head" data-phrase={d.searchPhrase}>
+<div class="wrap page-head" data-phrase={d.searchPhrase} data-entity={d.entity}>
 <Breadcrumbs trail={[...parentTrail, { label: d.h1 }]} />
 <p class="badge" style="margin-top:1.75rem">{d.badge}</p>
 <h1>{d.h1}</h1>
@@ -30,8 +30,8 @@ const parentTrail = parent ? [{ href: `/services/${parent.id}/`, label: parent.d
 <article class="prose" data-prose>
 <Content />
 <h2>More guides and sources</h2>
-{siblings.length > 0 && <><h3>Related guides</h3><ul>{siblings.map((g) => <li><a href={`/guide/${g.id}/`}>{g.data.h1}</a></li>)}</ul></>}
-{d.related.length > 0 && <><h3>Related resources</h3><ul>{d.related.map((r) => <li><a href={r.href}>{r.label}</a></li>)}</ul></>}
+{siblings.length > 0 && <><h3>Related guides</h3><ul class="linklist">{siblings.map((g) => <li><a href={`/guide/${g.id}/`}>{g.data.h1}</a></li>)}</ul></>}
+{d.related.length > 0 && <><h3>Related resources</h3><ul class="linklist">{d.related.map((r) => <li><a href={r.href}>{r.label}</a></li>)}</ul></>}
 <h3>Sources</h3>
 <SourcesList sources={d.sources} />
 {d.author && <p class="cap">Reviewed by {d.author}.</p>}

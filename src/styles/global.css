@@ -81,8 +81,6 @@ p { margin: 0 0 1.15em; }
   .nav details.wide ul { grid-template-columns: 1fr 1fr; min-width: 33rem; column-gap: .5rem; }
   .nav details ul a { color: var(--ink); padding: .4rem .6rem; border-radius: 4px; font-size: .95rem; }
   .nav details ul a:hover { background: var(--sand); color: var(--accent-dark); text-decoration: none; }
-  .nav details:not([open]) > ul { display: none; }
-  .nav li:hover > details > ul, .nav details:focus-within > ul { display: grid; }
 }
 
 /* Breadcrumbs */
@@ -267,3 +265,20 @@ ul.checks li::before { content: ''; position: absolute; left: .1rem; top: .5em; 
 .wordmark b { font-family: 'Bricolage Grotesque Variable', serif; font-weight: 750; font-size: 1.3rem; letter-spacing: -.02em; }
 .wordmark i { font-family: 'IBM Plex Mono', monospace; font-style: normal; font-size: .62rem; letter-spacing: .22em; text-transform: uppercase; opacity: .85; margin-top: .2rem; }
 @media (max-width: 420px) { .site-header .tel { font-size: 1rem; padding: .5rem .6rem; } .site-header .tel svg { display: none; } .wordmark i { display: none; } }
+
+/* Focus rings on dark surfaces need a light outline to stay visible */
+.site-header :focus-visible, .site-footer :focus-visible, .prompt :focus-visible, .callbar :focus-visible, .section.dark :focus-visible, .ticker :focus-visible { outline-color: #fff; }
+.callbar a:focus-visible, .prompt a.btn:focus-visible { outline-offset: -4px; }
+
+/* Tap targets: stand-alone links (not links inside sentences) are at least 44px tall */
+.nav-toggle { width: 48px; height: 48px; }
+.crumbs a, .crumbs span { display: inline-block; padding-block: .7rem; }
+.crumbs li + li::before { display: inline-block; }
+.linklist { list-style: none; padding-left: 0 !important; }
+.linklist li { margin: 0 !important; }
+.linklist a, .side ul a, .site-footer ul a, .site-footer address a { display: inline-block; padding-block: .6rem; }
+.site-footer ul { gap: 0; }
+.side ul { gap: 0; }
+.nav details ul a { padding-block: .7rem; }
+@media (min-width: 1100px) { .nav details ul a { padding-block: .5rem; } .crumbs a, .crumbs span { padding-block: .35rem; } }
+.sources a { display: inline-block; padding-block: .35rem; }
