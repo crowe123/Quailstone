@@ -1,0 +1,745 @@
+{
+ "query": "landscaping san diego",
+ "n_terms": 80,
+ "cap": 5,
+ "pages_total": 11,
+ "max_possible_score": 270.92,
+ "baseline_avg_score": 119.71,
+ "corpus_scores": {
+  "02_nearmanlandscaping.html": 136.0,
+  "04_greendreams.html": 116.46,
+  "05_pacific-landscape.html": 94.46,
+  "06_houzz.html": 162.64,
+  "07_brightview.html": 65.37,
+  "08_sdcounty-los.html": 95.82,
+  "10_thumbtack.html": 186.01,
+  "11_grnway.html": 186.55,
+  "15_benchmark.html": 65.64,
+  "18_installitdirect.html": 146.73,
+  "20_sdlandscapesolutions.html": 61.18
+ },
+ "weights": {
+  "landscape": 1.0,
+  "san diego": 1.0,
+  "service": 1.0,
+  "landscaping": 1.0,
+  "design": 1.0,
+  "water": 1.0,
+  "project": 0.9091,
+  "installation": 0.9091,
+  "irrigation": 0.9091,
+  "team": 0.9091,
+  "feature": 0.9091,
+  "outdoor": 0.8182,
+  "maintenance": 0.8182,
+  "property": 0.8182,
+  "business": 0.8182,
+  "care": 0.8182,
+  "client": 0.8182,
+  "quality": 0.8182,
+  "turf": 0.7273,
+  "paver": 0.7273,
+  "space": 0.7273,
+  "yard": 0.7273,
+  "wall": 0.7273,
+  "contractor": 0.7273,
+  "estimate": 0.7273,
+  "professional": 0.7273,
+  "schedule": 0.7273,
+  "job": 0.7273,
+  "system": 0.7273,
+  "fire": 0.7273,
+  "expert": 0.7273,
+  "water feature": 0.7273,
+  "plant": 0.6364,
+  "patio": 0.6364,
+  "build": 0.6364,
+  "company": 0.6364,
+  "crew": 0.6364,
+  "artificial turf": 0.6364,
+  "customer": 0.6364,
+  "process": 0.6364,
+  "value": 0.6364,
+  "construction": 0.6364,
+  "hardscape": 0.6364,
+  "retaining wall": 0.6364,
+  "stone": 0.6364,
+  "question": 0.6364,
+  "concrete": 0.6364,
+  "material": 0.6364,
+  "walkway": 0.6364,
+  "landscape design": 0.5455,
+  "plan": 0.5455,
+  "commercial": 0.5455,
+  "diego county": 0.5455,
+  "kitchen": 0.5455,
+  "lawn": 0.5455,
+  "license": 0.5455,
+  "cost": 0.5455,
+  "detail": 0.5455,
+  "outdoor living": 0.5455,
+  "solution": 0.5455,
+  "built": 0.5455,
+  "homeowner": 0.5455,
+  "life": 0.5455,
+  "management": 0.5455,
+  "specialize": 0.5455,
+  "check": 0.5455,
+  "city": 0.5455,
+  "family": 0.5455,
+  "idea": 0.5455,
+  "manager": 0.5455,
+  "outdoor space": 0.5455,
+  "communication": 0.5455,
+  "front": 0.5455,
+  "local": 0.5455,
+  "valley": 0.5455,
+  "goal": 0.5455,
+  "beautiful": 0.5455,
+  "pergola": 0.5455,
+  "information": 0.5455,
+  "providing": 0.5455
+ },
+ "terms": [
+  {
+   "term": "landscape",
+   "pages_using": 11,
+   "pages_total": 11,
+   "weight": 1.0,
+   "avg_count_per_page": 26.0,
+   "avg_count_on_pages_using": 26.0
+  },
+  {
+   "term": "san diego",
+   "pages_using": 11,
+   "pages_total": 11,
+   "weight": 1.0,
+   "avg_count_per_page": 16.45,
+   "avg_count_on_pages_using": 16.45
+  },
+  {
+   "term": "service",
+   "pages_using": 11,
+   "pages_total": 11,
+   "weight": 1.0,
+   "avg_count_per_page": 10.91,
+   "avg_count_on_pages_using": 10.91
+  },
+  {
+   "term": "landscaping",
+   "pages_using": 11,
+   "pages_total": 11,
+   "weight": 1.0,
+   "avg_count_per_page": 13.91,
+   "avg_count_on_pages_using": 13.91
+  },
+  {
+   "term": "design",
+   "pages_using": 11,
+   "pages_total": 11,
+   "weight": 1.0,
+   "avg_count_per_page": 13.0,
+   "avg_count_on_pages_using": 13.0
+  },
+  {
+   "term": "water",
+   "pages_using": 11,
+   "pages_total": 11,
+   "weight": 1.0,
+   "avg_count_per_page": 4.91,
+   "avg_count_on_pages_using": 4.91
+  },
+  {
+   "term": "project",
+   "pages_using": 10,
+   "pages_total": 11,
+   "weight": 0.9091,
+   "avg_count_per_page": 15.27,
+   "avg_count_on_pages_using": 16.8
+  },
+  {
+   "term": "installation",
+   "pages_using": 10,
+   "pages_total": 11,
+   "weight": 0.9091,
+   "avg_count_per_page": 7.18,
+   "avg_count_on_pages_using": 7.9
+  },
+  {
+   "term": "irrigation",
+   "pages_using": 10,
+   "pages_total": 11,
+   "weight": 0.9091,
+   "avg_count_per_page": 3.82,
+   "avg_count_on_pages_using": 4.2
+  },
+  {
+   "term": "team",
+   "pages_using": 10,
+   "pages_total": 11,
+   "weight": 0.9091,
+   "avg_count_per_page": 4.27,
+   "avg_count_on_pages_using": 4.7
+  },
+  {
+   "term": "feature",
+   "pages_using": 10,
+   "pages_total": 11,
+   "weight": 0.9091,
+   "avg_count_per_page": 2.09,
+   "avg_count_on_pages_using": 2.3
+  },
+  {
+   "term": "outdoor",
+   "pages_using": 9,
+   "pages_total": 11,
+   "weight": 0.8182,
+   "avg_count_per_page": 9.18,
+   "avg_count_on_pages_using": 11.22
+  },
+  {
+   "term": "maintenance",
+   "pages_using": 9,
+   "pages_total": 11,
+   "weight": 0.8182,
+   "avg_count_per_page": 3.91,
+   "avg_count_on_pages_using": 4.78
+  },
+  {
+   "term": "property",
+   "pages_using": 9,
+   "pages_total": 11,
+   "weight": 0.8182,
+   "avg_count_per_page": 3.91,
+   "avg_count_on_pages_using": 4.78
+  },
+  {
+   "term": "business",
+   "pages_using": 9,
+   "pages_total": 11,
+   "weight": 0.8182,
+   "avg_count_per_page": 2.45,
+   "avg_count_on_pages_using": 3.0
+  },
+  {
+   "term": "care",
+   "pages_using": 9,
+   "pages_total": 11,
+   "weight": 0.8182,
+   "avg_count_per_page": 2.64,
+   "avg_count_on_pages_using": 3.22
+  },
+  {
+   "term": "client",
+   "pages_using": 9,
+   "pages_total": 11,
+   "weight": 0.8182,
+   "avg_count_per_page": 2.18,
+   "avg_count_on_pages_using": 2.67
+  },
+  {
+   "term": "quality",
+   "pages_using": 9,
+   "pages_total": 11,
+   "weight": 0.8182,
+   "avg_count_per_page": 2.0,
+   "avg_count_on_pages_using": 2.44
+  },
+  {
+   "term": "turf",
+   "pages_using": 8,
+   "pages_total": 11,
+   "weight": 0.7273,
+   "avg_count_per_page": 6.36,
+   "avg_count_on_pages_using": 8.75
+  },
+  {
+   "term": "paver",
+   "pages_using": 8,
+   "pages_total": 11,
+   "weight": 0.7273,
+   "avg_count_per_page": 5.64,
+   "avg_count_on_pages_using": 7.75
+  },
+  {
+   "term": "space",
+   "pages_using": 8,
+   "pages_total": 11,
+   "weight": 0.7273,
+   "avg_count_per_page": 3.73,
+   "avg_count_on_pages_using": 5.12
+  },
+  {
+   "term": "yard",
+   "pages_using": 8,
+   "pages_total": 11,
+   "weight": 0.7273,
+   "avg_count_per_page": 3.64,
+   "avg_count_on_pages_using": 5.0
+  },
+  {
+   "term": "wall",
+   "pages_using": 8,
+   "pages_total": 11,
+   "weight": 0.7273,
+   "avg_count_per_page": 3.73,
+   "avg_count_on_pages_using": 5.12
+  },
+  {
+   "term": "contractor",
+   "pages_using": 8,
+   "pages_total": 11,
+   "weight": 0.7273,
+   "avg_count_per_page": 4.73,
+   "avg_count_on_pages_using": 6.5
+  },
+  {
+   "term": "estimate",
+   "pages_using": 8,
+   "pages_total": 11,
+   "weight": 0.7273,
+   "avg_count_per_page": 2.27,
+   "avg_count_on_pages_using": 3.12
+  },
+  {
+   "term": "professional",
+   "pages_using": 8,
+   "pages_total": 11,
+   "weight": 0.7273,
+   "avg_count_per_page": 4.09,
+   "avg_count_on_pages_using": 5.62
+  },
+  {
+   "term": "schedule",
+   "pages_using": 8,
+   "pages_total": 11,
+   "weight": 0.7273,
+   "avg_count_per_page": 2.36,
+   "avg_count_on_pages_using": 3.25
+  },
+  {
+   "term": "job",
+   "pages_using": 8,
+   "pages_total": 11,
+   "weight": 0.7273,
+   "avg_count_per_page": 3.27,
+   "avg_count_on_pages_using": 4.5
+  },
+  {
+   "term": "system",
+   "pages_using": 8,
+   "pages_total": 11,
+   "weight": 0.7273,
+   "avg_count_per_page": 1.82,
+   "avg_count_on_pages_using": 2.5
+  },
+  {
+   "term": "fire",
+   "pages_using": 8,
+   "pages_total": 11,
+   "weight": 0.7273,
+   "avg_count_per_page": 2.36,
+   "avg_count_on_pages_using": 3.25
+  },
+  {
+   "term": "expert",
+   "pages_using": 8,
+   "pages_total": 11,
+   "weight": 0.7273,
+   "avg_count_per_page": 1.64,
+   "avg_count_on_pages_using": 2.25
+  },
+  {
+   "term": "water feature",
+   "pages_using": 8,
+   "pages_total": 11,
+   "weight": 0.7273,
+   "avg_count_per_page": 1.09,
+   "avg_count_on_pages_using": 1.5
+  },
+  {
+   "term": "plant",
+   "pages_using": 7,
+   "pages_total": 11,
+   "weight": 0.6364,
+   "avg_count_per_page": 3.64,
+   "avg_count_on_pages_using": 5.71
+  },
+  {
+   "term": "patio",
+   "pages_using": 7,
+   "pages_total": 11,
+   "weight": 0.6364,
+   "avg_count_per_page": 4.36,
+   "avg_count_on_pages_using": 6.86
+  },
+  {
+   "term": "build",
+   "pages_using": 7,
+   "pages_total": 11,
+   "weight": 0.6364,
+   "avg_count_per_page": 4.55,
+   "avg_count_on_pages_using": 7.14
+  },
+  {
+   "term": "company",
+   "pages_using": 7,
+   "pages_total": 11,
+   "weight": 0.6364,
+   "avg_count_per_page": 3.91,
+   "avg_count_on_pages_using": 6.14
+  },
+  {
+   "term": "crew",
+   "pages_using": 7,
+   "pages_total": 11,
+   "weight": 0.6364,
+   "avg_count_per_page": 2.45,
+   "avg_count_on_pages_using": 3.86
+  },
+  {
+   "term": "artificial turf",
+   "pages_using": 7,
+   "pages_total": 11,
+   "weight": 0.6364,
+   "avg_count_per_page": 3.18,
+   "avg_count_on_pages_using": 5.0
+  },
+  {
+   "term": "customer",
+   "pages_using": 7,
+   "pages_total": 11,
+   "weight": 0.6364,
+   "avg_count_per_page": 2.27,
+   "avg_count_on_pages_using": 3.57
+  },
+  {
+   "term": "process",
+   "pages_using": 7,
+   "pages_total": 11,
+   "weight": 0.6364,
+   "avg_count_per_page": 2.27,
+   "avg_count_on_pages_using": 3.57
+  },
+  {
+   "term": "value",
+   "pages_using": 7,
+   "pages_total": 11,
+   "weight": 0.6364,
+   "avg_count_per_page": 2.18,
+   "avg_count_on_pages_using": 3.43
+  },
+  {
+   "term": "construction",
+   "pages_using": 7,
+   "pages_total": 11,
+   "weight": 0.6364,
+   "avg_count_per_page": 3.45,
+   "avg_count_on_pages_using": 5.43
+  },
+  {
+   "term": "hardscape",
+   "pages_using": 7,
+   "pages_total": 11,
+   "weight": 0.6364,
+   "avg_count_per_page": 2.09,
+   "avg_count_on_pages_using": 3.29
+  },
+  {
+   "term": "retaining wall",
+   "pages_using": 7,
+   "pages_total": 11,
+   "weight": 0.6364,
+   "avg_count_per_page": 1.64,
+   "avg_count_on_pages_using": 2.57
+  },
+  {
+   "term": "stone",
+   "pages_using": 7,
+   "pages_total": 11,
+   "weight": 0.6364,
+   "avg_count_per_page": 1.73,
+   "avg_count_on_pages_using": 2.71
+  },
+  {
+   "term": "question",
+   "pages_using": 7,
+   "pages_total": 11,
+   "weight": 0.6364,
+   "avg_count_per_page": 1.55,
+   "avg_count_on_pages_using": 2.43
+  },
+  {
+   "term": "concrete",
+   "pages_using": 7,
+   "pages_total": 11,
+   "weight": 0.6364,
+   "avg_count_per_page": 1.82,
+   "avg_count_on_pages_using": 2.86
+  },
+  {
+   "term": "material",
+   "pages_using": 7,
+   "pages_total": 11,
+   "weight": 0.6364,
+   "avg_count_per_page": 1.27,
+   "avg_count_on_pages_using": 2.0
+  },
+  {
+   "term": "walkway",
+   "pages_using": 7,
+   "pages_total": 11,
+   "weight": 0.6364,
+   "avg_count_per_page": 1.45,
+   "avg_count_on_pages_using": 2.29
+  },
+  {
+   "term": "landscape design",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 3.64,
+   "avg_count_on_pages_using": 6.67
+  },
+  {
+   "term": "plan",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 2.27,
+   "avg_count_on_pages_using": 4.17
+  },
+  {
+   "term": "commercial",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 2.18,
+   "avg_count_on_pages_using": 4.0
+  },
+  {
+   "term": "diego county",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 1.91,
+   "avg_count_on_pages_using": 3.5
+  },
+  {
+   "term": "kitchen",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 2.82,
+   "avg_count_on_pages_using": 5.17
+  },
+  {
+   "term": "lawn",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 1.82,
+   "avg_count_on_pages_using": 3.33
+  },
+  {
+   "term": "license",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 3.0,
+   "avg_count_on_pages_using": 5.5
+  },
+  {
+   "term": "cost",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 3.36,
+   "avg_count_on_pages_using": 6.17
+  },
+  {
+   "term": "detail",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 2.09,
+   "avg_count_on_pages_using": 3.83
+  },
+  {
+   "term": "outdoor living",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 2.18,
+   "avg_count_on_pages_using": 4.0
+  },
+  {
+   "term": "solution",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 1.45,
+   "avg_count_on_pages_using": 2.67
+  },
+  {
+   "term": "built",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 1.73,
+   "avg_count_on_pages_using": 3.17
+  },
+  {
+   "term": "homeowner",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 1.64,
+   "avg_count_on_pages_using": 3.0
+  },
+  {
+   "term": "life",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 1.55,
+   "avg_count_on_pages_using": 2.83
+  },
+  {
+   "term": "management",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 1.82,
+   "avg_count_on_pages_using": 3.33
+  },
+  {
+   "term": "specialize",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 1.36,
+   "avg_count_on_pages_using": 2.5
+  },
+  {
+   "term": "check",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 1.27,
+   "avg_count_on_pages_using": 2.33
+  },
+  {
+   "term": "city",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 1.36,
+   "avg_count_on_pages_using": 2.5
+  },
+  {
+   "term": "family",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 1.27,
+   "avg_count_on_pages_using": 2.33
+  },
+  {
+   "term": "idea",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 1.27,
+   "avg_count_on_pages_using": 2.33
+  },
+  {
+   "term": "manager",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 1.36,
+   "avg_count_on_pages_using": 2.5
+  },
+  {
+   "term": "outdoor space",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 1.27,
+   "avg_count_on_pages_using": 2.33
+  },
+  {
+   "term": "communication",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 1.27,
+   "avg_count_on_pages_using": 2.33
+  },
+  {
+   "term": "front",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 1.18,
+   "avg_count_on_pages_using": 2.17
+  },
+  {
+   "term": "local",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 1.18,
+   "avg_count_on_pages_using": 2.17
+  },
+  {
+   "term": "valley",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 1.18,
+   "avg_count_on_pages_using": 2.17
+  },
+  {
+   "term": "goal",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 1.09,
+   "avg_count_on_pages_using": 2.0
+  },
+  {
+   "term": "beautiful",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 1.0,
+   "avg_count_on_pages_using": 1.83
+  },
+  {
+   "term": "pergola",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 1.0,
+   "avg_count_on_pages_using": 1.83
+  },
+  {
+   "term": "information",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 0.91,
+   "avg_count_on_pages_using": 1.67
+  },
+  {
+   "term": "providing",
+   "pages_using": 6,
+   "pages_total": 11,
+   "weight": 0.5455,
+   "avg_count_per_page": 0.91,
+   "avg_count_on_pages_using": 1.67
+  }
+ ]
+}

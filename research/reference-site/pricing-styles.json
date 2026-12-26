@@ -1,0 +1,1008 @@
+{
+ "375": {
+  "docH": 35468,
+  "body": {
+   "font": "\"Quattrocento Sans\", sans-serif",
+   "size": "16px",
+   "lh": "24px",
+   "color": "rgb(64, 64, 64)",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "fonts": [
+   "Quattrocento Sans 400",
+   "Quattrocento Sans 700",
+   "Oswald 400",
+   "Oswald 500",
+   "Oswald 700",
+   "iid-icon normal"
+  ],
+  "h1": [
+   {
+    "tag": "H1",
+    "text": "San Diego Outdoor Remodel Pricing and Investment Ranges (2026)",
+    "font": "Oswald",
+    "size": "32px",
+    "weight": "700",
+    "lh": "48px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(64, 64, 64)",
+    "mt": "0px",
+    "mb": "44px",
+    "w": 343,
+    "y": 706
+   }
+  ],
+  "h2": [
+   {
+    "tag": "H2",
+    "text": "What Finished Projects Cost (San Diego 2026)",
+    "font": "Oswald",
+    "size": "32px",
+    "weight": "700",
+    "lh": "51.2px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(15, 23, 42)",
+    "mt": "0px",
+    "mb": "24px",
+    "w": 343,
+    "y": 3500,
+    "n": 9
+   },
+   {
+    "tag": "H2",
+    "text": "See real San Diego projects and what they cost",
+    "font": "Montserrat",
+    "size": "32px",
+    "weight": "800",
+    "lh": "36.8px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(29, 29, 27)",
+    "mt": "0px",
+    "mb": "8px",
+    "w": 343,
+    "y": 25322,
+    "n": 1
+   },
+   {
+    "tag": "H2",
+    "text": "Related Articles",
+    "font": "Quattrocento Sans",
+    "size": "21px",
+    "weight": "700",
+    "lh": "31.5px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(64, 64, 64)",
+    "mt": "0px",
+    "mb": "20px",
+    "w": 343,
+    "y": 29927,
+    "n": 1
+   },
+   {
+    "tag": "H2",
+    "text": "Thank you for considering INSTALL-IT-DIRECT",
+    "font": "Oswald",
+    "size": "24px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(0, 0, 0)",
+    "mt": "0px",
+    "mb": "0px",
+    "w": 272,
+    "y": -2336,
+    "n": 1
+   },
+   {
+    "tag": "H2",
+    "text": "Tell us about your project",
+    "font": "Oswald",
+    "size": "36px",
+    "weight": "700",
+    "lh": "54px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(64, 64, 64)",
+    "mt": "0px",
+    "mb": "20px",
+    "w": 343,
+    "y": 16,
+    "n": 1
+   }
+  ],
+  "h3": [
+   {
+    "tag": "H3",
+    "text": "Ready for a Realistic Price on Your Project?",
+    "font": "Oswald",
+    "size": "22.4px",
+    "weight": "700",
+    "lh": "35.84px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(15, 23, 42)",
+    "mt": "0px",
+    "mb": "30px",
+    "w": 293,
+    "y": 23387,
+    "n": 1
+   },
+   {
+    "tag": "H3",
+    "text": "The Ultimate Guide to Removing Dog Urine Smell from Artificial Grass (",
+    "font": "Quattrocento Sans",
+    "size": "24px",
+    "weight": "400",
+    "lh": "36px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(64, 64, 64)",
+    "mt": "0px",
+    "mb": "16px",
+    "w": 343,
+    "y": 30198,
+    "n": 3
+   },
+   {
+    "tag": "H3",
+    "text": "What would you like to build?",
+    "font": "Oswald",
+    "size": "23.2px",
+    "weight": "500",
+    "lh": "27.84px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(21, 40, 38)",
+    "mt": "0px",
+    "mb": "4.8px",
+    "w": 343,
+    "y": 311,
+    "n": 1
+   }
+  ],
+  "h4": [
+   {
+    "tag": "H4",
+    "text": "Popular Artificial Grass articles",
+    "font": "Quattrocento Sans",
+    "size": "18px",
+    "weight": "700",
+    "lh": "27px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(64, 64, 64)",
+    "mt": "0px",
+    "mb": "0px",
+    "w": 343,
+    "y": 27742,
+    "n": 2
+   },
+   {
+    "tag": "H4",
+    "text": "Knowledge Center - Top Pages",
+    "font": "Oswald",
+    "size": "14px",
+    "weight": "700",
+    "lh": "21px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(64, 64, 64)",
+    "mt": "7px",
+    "mb": "7px",
+    "w": 343,
+    "y": 32780,
+    "n": 4
+   }
+  ],
+  "measure": [
+   {
+    "size": "20px",
+    "lh": "32px",
+    "font": "\"Helvetica Neue\"",
+    "color": "rgb(51, 65, 85)",
+    "widthPx": 343,
+    "chars": 247,
+    "lines": 8,
+    "cpl": 31
+   },
+   {
+    "size": "20px",
+    "lh": "32px",
+    "font": "\"Helvetica Neue\"",
+    "color": "rgb(51, 65, 85)",
+    "widthPx": 343,
+    "chars": 285,
+    "lines": 9,
+    "cpl": 32
+   },
+   {
+    "size": "20px",
+    "lh": "32px",
+    "font": "\"Helvetica Neue\"",
+    "color": "rgb(51, 65, 85)",
+    "widthPx": 343,
+    "chars": 193,
+    "lines": 6,
+    "cpl": 32
+   },
+   {
+    "size": "20px",
+    "lh": "32px",
+    "font": "\"Helvetica Neue\"",
+    "color": "rgb(51, 65, 85)",
+    "widthPx": 309,
+    "chars": 144,
+    "lines": 5,
+    "cpl": 29
+   },
+   {
+    "size": "20px",
+    "lh": "32px",
+    "font": "\"Helvetica Neue\"",
+    "color": "rgb(51, 65, 85)",
+    "widthPx": 343,
+    "chars": 247,
+    "lines": 8,
+    "cpl": 31
+   },
+   {
+    "size": "20px",
+    "lh": "32px",
+    "font": "\"Helvetica Neue\"",
+    "color": "rgb(51, 65, 85)",
+    "widthPx": 343,
+    "chars": 232,
+    "lines": 8,
+    "cpl": 29
+   },
+   {
+    "size": "20px",
+    "lh": "32px",
+    "font": "\"Helvetica Neue\"",
+    "color": "rgb(51, 65, 85)",
+    "widthPx": 343,
+    "chars": 268,
+    "lines": 9,
+    "cpl": 30
+   },
+   {
+    "size": "20px",
+    "lh": "32px",
+    "font": "\"Helvetica Neue\"",
+    "color": "rgb(51, 65, 85)",
+    "widthPx": 343,
+    "chars": 200,
+    "lines": 6,
+    "cpl": 33
+   }
+  ],
+  "sections": [
+   {
+    "y": 114,
+    "h": 29813,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pt": "0px",
+    "pb": "0px",
+    "cls": "row-container",
+    "head": "H1: San Diego Outdoor Remodel Pricing and Investment Ranges (2026)",
+    "imgs": 4,
+    "links": 106
+   },
+   {
+    "y": 29927,
+    "h": 1450,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pt": "0px",
+    "pb": "0px",
+    "cls": "row-container iid-related-posts",
+    "head": "H2: Related Articles",
+    "imgs": 0,
+    "links": 18
+   }
+  ],
+  "btns": [
+   {
+    "text": "View Detailed Costs Breakdown",
+    "bg": "rgb(202, 150, 69)",
+    "color": "rgb(0, 0, 0)",
+    "size": "19.2px",
+    "weight": "400",
+    "pad": "8px 32px",
+    "radius": "4px",
+    "h": 64,
+    "w": 343,
+    "y": 29146,
+    "font": "Oswald",
+    "n": 1
+   },
+   {
+    "text": "Continue",
+    "bg": "rgb(202, 150, 69)",
+    "color": "rgb(0, 0, 0)",
+    "size": "22.4px",
+    "weight": "400",
+    "pad": "0px 24px",
+    "radius": "4px",
+    "h": 60,
+    "w": 325,
+    "y": 1111,
+    "font": "Oswald",
+    "n": 1
+   }
+  ],
+  "cards": [
+   {
+    "cls": "",
+    "w": 343,
+    "h": 24332,
+    "bg": "rgb(255, 255, 255)",
+    "border": "0px none rgb(51, 65, 85)",
+    "radius": "0px",
+    "shadow": "none",
+    "pad": "0px",
+    "n": 1
+   },
+   {
+    "cls": "iidp-card",
+    "w": 343,
+    "h": 341,
+    "bg": "rgb(255, 255, 255)",
+    "border": "1px solid rgb(220, 216, 204)",
+    "radius": "0px",
+    "shadow": "none",
+    "pad": "0px",
+    "n": 4
+   },
+   {
+    "cls": "col-sm-12 col-md-4 post",
+    "w": 375,
+    "h": 478,
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "0px none rgb(64, 64, 64)",
+    "radius": "0px",
+    "shadow": "none",
+    "pad": "0px 16px",
+    "n": 3
+   }
+  ],
+  "fixed": [
+   {
+    "tag": "DIV",
+    "cls": "simple-banner",
+    "pos": "fixed",
+    "top": 0,
+    "h": 68,
+    "w": 375,
+    "text": "On-Time or You Get Paid. See Guarantee Terms →"
+   },
+   {
+    "tag": "HEADER",
+    "cls": "header-fixed",
+    "pos": "fixed",
+    "top": 44,
+    "h": 102,
+    "w": 375,
+    "text": "Search Get My Estimate"
+   },
+   {
+    "tag": "DIV",
+    "cls": "backdrop modal-overlay",
+    "pos": "fixed",
+    "top": 0,
+    "h": 812,
+    "w": 375,
+    "text": ""
+   }
+  ],
+  "header": {
+   "h": 102,
+   "bg": "rgb(0, 113, 138)",
+   "pos": "fixed",
+   "items": []
+  },
+  "navlinks": [
+   "What Projects Cost [16px/400]",
+   "Three Tiers [16px/400]",
+   "What Each Part Cost [16px/400]",
+   "Hidden Cost Adders [16px/400]",
+   "Permits & HOA [16px/400]",
+   "Timeline [16px/400]",
+   "Quote Checklist [16px/400]",
+   "FAQs [16px/400]",
+   "Outdoor Living Cost Guide [16px/400]",
+   "Concrete vs Pavers Cost [16px/400]",
+   "Stamped Concrete vs Pavers [16px/400]",
+   "Gravel vs Pavers [16px/400]",
+   "Hardscape Ideas [16px/400]",
+   "Pergola vs Patio Cover [16px/400]",
+   "Patio Shade Options [16px/400]",
+   "Fire Features Guide [16px/400]",
+   "Kitchen Countertops [16px/400]",
+   "Retaining Wall Ideas [16px/400]",
+   "Hillside Hardscape [16px/400]",
+   "Spanish Style Driveway [16px/400]",
+   "Geotextile Fabric [16px/400]",
+   "Hardscape Engineering [16px/400]",
+   "Contractor Vetting Playbook [16px/400]",
+   "Designer vs Architect vs Design-Build [16px/400]",
+   "Project Timeline [16px/400]"
+  ],
+  "tel": [
+   {
+    "t": "760-330-4463",
+    "href": "tel:760-330-4463",
+    "vis": true,
+    "y": 35029,
+    "inHeader": false,
+    "inFooter": true
+   },
+   {
+    "t": "866-640-1919",
+    "href": "tel:866-640-1919",
+    "vis": true,
+    "y": 35071,
+    "inHeader": false,
+    "inFooter": true
+   }
+  ],
+  "footer": {
+   "h": 48,
+   "bg": "rgba(0, 0, 0, 0)",
+   "cols": [],
+   "links": 4,
+   "text": "SHARE"
+  },
+  "maxw": [
+   [
+    "1456px",
+    2
+   ],
+   [
+    "900px",
+    1
+   ],
+   [
+    "850px",
+    1
+   ],
+   [
+    "800px",
+    1
+   ],
+   [
+    "707.824px",
+    1
+   ],
+   [
+    "240px",
+    1
+   ]
+  ],
+  "inputs": [
+   "number:area-size",
+   "number:zip-code",
+   "text:input_2",
+   "tel:input_3",
+   "text:input_5",
+   "text:input_6",
+   "email:input_7",
+   "textarea:input_10",
+   "submit:",
+   "checkbox:input_8.1",
+   "checkbox:input_8.2",
+   "checkbox:input_8.3",
+   "checkbox:input_8.4",
+   "checkbox:input_8.5",
+   "checkbox:input_8.6",
+   "checkbox:input_8.7",
+   "checkbox:input_8.8",
+   "checkbox:input_8.9",
+   "checkbox:input_8.11",
+   "checkbox:input_8.12"
+  ]
+ },
+ "1280": {
+  "docH": 13844,
+  "body": {
+   "font": "\"Quattrocento Sans\", sans-serif",
+   "size": "16px",
+   "lh": "24px",
+   "color": "rgb(64, 64, 64)",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "fonts": [
+   "Quattrocento Sans 400",
+   "Quattrocento Sans 700",
+   "Oswald 400",
+   "Oswald 500",
+   "Oswald 700",
+   "iid-icon normal"
+  ],
+  "h1": [
+   {
+    "tag": "H1",
+    "text": "San Diego Outdoor Remodel Pricing and Investment Ranges (2026)",
+    "font": "Oswald",
+    "size": "32px",
+    "weight": "700",
+    "lh": "48px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(64, 64, 64)",
+    "mt": "0px",
+    "mb": "44px",
+    "w": 918,
+    "y": 706
+   }
+  ],
+  "h2": [
+   {
+    "tag": "H2",
+    "text": "What Finished Projects Cost (San Diego 2026)",
+    "font": "Oswald",
+    "size": "32px",
+    "weight": "700",
+    "lh": "51.2px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(15, 23, 42)",
+    "mt": "0px",
+    "mb": "24px",
+    "w": 900,
+    "y": 2188,
+    "n": 9
+   },
+   {
+    "tag": "H2",
+    "text": "See real San Diego projects and what they cost",
+    "font": "Montserrat",
+    "size": "32px",
+    "weight": "800",
+    "lh": "36.8px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(29, 29, 27)",
+    "mt": "0px",
+    "mb": "8px",
+    "w": 918,
+    "y": 11997,
+    "n": 1
+   },
+   {
+    "tag": "H2",
+    "text": "Related Articles",
+    "font": "Quattrocento Sans",
+    "size": "21px",
+    "weight": "700",
+    "lh": "31.5px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(64, 64, 64)",
+    "mt": "0px",
+    "mb": "20px",
+    "w": 1280,
+    "y": 12551,
+    "n": 1
+   },
+   {
+    "tag": "H2",
+    "text": "Thank you for considering INSTALL-IT-DIRECT",
+    "font": "Oswald",
+    "size": "36px",
+    "weight": "500",
+    "lh": "54px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(0, 0, 0)",
+    "mt": "0px",
+    "mb": "0px",
+    "w": 631,
+    "y": -2332,
+    "n": 1
+   },
+   {
+    "tag": "H2",
+    "text": "Tell us about your project",
+    "font": "Oswald",
+    "size": "36px",
+    "weight": "700",
+    "lh": "54px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(64, 64, 64)",
+    "mt": "0px",
+    "mb": "20px",
+    "w": 832,
+    "y": -420,
+    "n": 1
+   }
+  ],
+  "h3": [
+   {
+    "tag": "H3",
+    "text": "Ready for a Realistic Price on Your Project?",
+    "font": "Oswald",
+    "size": "22.4px",
+    "weight": "700",
+    "lh": "35.84px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(15, 23, 42)",
+    "mt": "0px",
+    "mb": "30px",
+    "w": 750,
+    "y": 11164,
+    "n": 1
+   },
+   {
+    "tag": "H3",
+    "text": "The Ultimate Guide to Removing Dog Urine Smell from Artificial Grass (",
+    "font": "Quattrocento Sans",
+    "size": "24px",
+    "weight": "400",
+    "lh": "36px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(64, 64, 64)",
+    "mt": "0px",
+    "mb": "16px",
+    "w": 405,
+    "y": 12822,
+    "n": 3
+   },
+   {
+    "tag": "H3",
+    "text": "What would you like to build?",
+    "font": "Oswald",
+    "size": "23.2px",
+    "weight": "500",
+    "lh": "27.84px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(21, 40, 38)",
+    "mt": "0px",
+    "mb": "4.8px",
+    "w": 832,
+    "y": -202,
+    "n": 1
+   }
+  ],
+  "h4": [
+   {
+    "tag": "H4",
+    "text": "Popular Artificial Grass articles",
+    "font": "Quattrocento Sans",
+    "size": "18px",
+    "weight": "700",
+    "lh": "27px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(64, 64, 64)",
+    "mt": "0px",
+    "mb": "0px",
+    "w": 330,
+    "y": 1386,
+    "n": 2
+   },
+   {
+    "tag": "H4",
+    "text": "Knowledge Center - Top Pages",
+    "font": "Oswald",
+    "size": "14px",
+    "weight": "700",
+    "lh": "21px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(64, 64, 64)",
+    "mt": "7px",
+    "mb": "7px",
+    "w": 336,
+    "y": 13067,
+    "n": 4
+   }
+  ],
+  "measure": [
+   {
+    "size": "20px",
+    "lh": "32px",
+    "font": "\"Helvetica Neue\"",
+    "color": "rgb(51, 65, 85)",
+    "widthPx": 900,
+    "chars": 247,
+    "lines": 3,
+    "cpl": 82
+   },
+   {
+    "size": "20px",
+    "lh": "32px",
+    "font": "\"Helvetica Neue\"",
+    "color": "rgb(51, 65, 85)",
+    "widthPx": 900,
+    "chars": 285,
+    "lines": 4,
+    "cpl": 71
+   },
+   {
+    "size": "20px",
+    "lh": "32px",
+    "font": "\"Helvetica Neue\"",
+    "color": "rgb(51, 65, 85)",
+    "widthPx": 900,
+    "chars": 193,
+    "lines": 3,
+    "cpl": 64
+   },
+   {
+    "size": "20px",
+    "lh": "32px",
+    "font": "\"Helvetica Neue\"",
+    "color": "rgb(51, 65, 85)",
+    "widthPx": 866,
+    "chars": 144,
+    "lines": 2,
+    "cpl": 72
+   },
+   {
+    "size": "20px",
+    "lh": "32px",
+    "font": "\"Helvetica Neue\"",
+    "color": "rgb(51, 65, 85)",
+    "widthPx": 900,
+    "chars": 247,
+    "lines": 3,
+    "cpl": 82
+   },
+   {
+    "size": "20px",
+    "lh": "32px",
+    "font": "\"Helvetica Neue\"",
+    "color": "rgb(51, 65, 85)",
+    "widthPx": 900,
+    "chars": 232,
+    "lines": 3,
+    "cpl": 77
+   },
+   {
+    "size": "20px",
+    "lh": "32px",
+    "font": "\"Helvetica Neue\"",
+    "color": "rgb(51, 65, 85)",
+    "widthPx": 900,
+    "chars": 268,
+    "lines": 3,
+    "cpl": 89
+   },
+   {
+    "size": "20px",
+    "lh": "32px",
+    "font": "\"Helvetica Neue\"",
+    "color": "rgb(51, 65, 85)",
+    "widthPx": 900,
+    "chars": 200,
+    "lines": 3,
+    "cpl": 67
+   }
+  ],
+  "sections": [
+   {
+    "y": 114,
+    "h": 12437,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pt": "0px",
+    "pb": "0px",
+    "cls": "row-container",
+    "head": "H1: San Diego Outdoor Remodel Pricing and Investment Ranges (2026)",
+    "imgs": 4,
+    "links": 106
+   },
+   {
+    "y": 12551,
+    "h": 494,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pt": "0px",
+    "pb": "0px",
+    "cls": "row-container iid-related-posts",
+    "head": "H2: Related Articles",
+    "imgs": 0,
+    "links": 18
+   }
+  ],
+  "btns": [
+   {
+    "text": "View Detailed Costs Breakdown",
+    "bg": "rgb(202, 150, 69)",
+    "color": "rgb(0, 0, 0)",
+    "size": "19.2px",
+    "weight": "400",
+    "pad": "8px 32px",
+    "radius": "4px",
+    "h": 64,
+    "w": 330,
+    "y": 2866,
+    "font": "Oswald",
+    "n": 1
+   },
+   {
+    "text": "Continue",
+    "bg": "rgb(202, 150, 69)",
+    "color": "rgb(0, 0, 0)",
+    "size": "22.4px",
+    "weight": "400",
+    "pad": "0px 24px",
+    "radius": "4px",
+    "h": 60,
+    "w": 325,
+    "y": 263,
+    "font": "Oswald",
+    "n": 1
+   }
+  ],
+  "cards": [
+   {
+    "cls": "iidp-card",
+    "w": 216,
+    "h": 310,
+    "bg": "rgb(255, 255, 255)",
+    "border": "1px solid rgb(220, 216, 204)",
+    "radius": "0px",
+    "shadow": "none",
+    "pad": "0px",
+    "n": 4
+   },
+   {
+    "cls": "col-sm-12 col-md-4 post",
+    "w": 437,
+    "h": 442,
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "0px none rgb(64, 64, 64)",
+    "radius": "0px",
+    "shadow": "none",
+    "pad": "0px 16px",
+    "n": 3
+   }
+  ],
+  "fixed": [
+   {
+    "tag": "DIV",
+    "cls": "simple-banner",
+    "pos": "fixed",
+    "top": 0,
+    "h": 44,
+    "w": 1280,
+    "text": "On-Time or You Get Paid. See Guarantee Terms →"
+   },
+   {
+    "tag": "HEADER",
+    "cls": "header-fixed",
+    "pos": "fixed",
+    "top": 44,
+    "h": 70,
+    "w": 1280,
+    "text": "Hardscape Outdoor Living Landscape Projects & Pricing About "
+   },
+   {
+    "tag": "DIV",
+    "cls": "backdrop modal-overlay",
+    "pos": "fixed",
+    "top": 0,
+    "h": 900,
+    "w": 1280,
+    "text": ""
+   }
+  ],
+  "header": {
+   "h": 70,
+   "bg": "rgb(0, 113, 138)",
+   "pos": "fixed",
+   "items": [
+    "Hardscape",
+    "Outdoor Living",
+    "Landscape",
+    "Projects & Pricing",
+    "About",
+    "Resources"
+   ]
+  },
+  "navlinks": [
+   "Hardscape [14.4px/400]",
+   "Outdoor Living [14.4px/400]",
+   "Landscape [14.4px/400]",
+   "Projects & Pricing [14.4px/400]",
+   "About [14.4px/400]",
+   "Resources [14.4px/400]",
+   "What Projects Cost [16px/400]",
+   "Three Tiers [16px/400]",
+   "What Each Part Cost [16px/400]",
+   "Hidden Cost Adders [16px/400]",
+   "Permits & HOA [16px/400]",
+   "Timeline [16px/400]",
+   "Quote Checklist [16px/400]",
+   "FAQs [16px/400]",
+   "Outdoor Living Cost Guide [16px/400]",
+   "Concrete vs Pavers Cost [16px/400]",
+   "Stamped Concrete vs Pavers [16px/400]",
+   "Gravel vs Pavers [16px/400]",
+   "Hardscape Ideas [16px/400]",
+   "Pergola vs Patio Cover [16px/400]",
+   "Patio Shade Options [16px/400]",
+   "Fire Features Guide [16px/400]",
+   "Kitchen Countertops [16px/400]",
+   "Retaining Wall Ideas [16px/400]",
+   "Hillside Hardscape [16px/400]"
+  ],
+  "tel": [
+   {
+    "t": "760-330-4463",
+    "href": "tel:760-330-4463",
+    "vis": true,
+    "y": 13307,
+    "inHeader": false,
+    "inFooter": true
+   },
+   {
+    "t": "866-640-1919",
+    "href": "tel:866-640-1919",
+    "vis": true,
+    "y": 13348,
+    "inHeader": false,
+    "inFooter": true
+   }
+  ],
+  "footer": {
+   "h": 48,
+   "bg": "rgba(0, 0, 0, 0)",
+   "cols": [],
+   "links": 4,
+   "text": "SHARE"
+  },
+  "maxw": [
+   [
+    "1456px",
+    2
+   ],
+   [
+    "900px",
+    1
+   ],
+   [
+    "850px",
+    1
+   ],
+   [
+    "800px",
+    1
+   ],
+   [
+    "707.824px",
+    1
+   ]
+  ],
+  "inputs": [
+   "number:area-size",
+   "number:zip-code",
+   "text:input_2",
+   "tel:input_3",
+   "text:input_5",
+   "text:input_6",
+   "email:input_7",
+   "textarea:input_10",
+   "submit:",
+   "checkbox:input_8.1",
+   "checkbox:input_8.2",
+   "checkbox:input_8.3",
+   "checkbox:input_8.4",
+   "checkbox:input_8.5",
+   "checkbox:input_8.6",
+   "checkbox:input_8.7",
+   "checkbox:input_8.8",
+   "checkbox:input_8.9",
+   "checkbox:input_8.11",
+   "checkbox:input_8.12"
+  ]
+ }
+}

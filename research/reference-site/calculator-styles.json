@@ -1,0 +1,711 @@
+{
+ "375": {
+  "docH": 10770,
+  "body": {
+   "font": "\"Quattrocento Sans\", sans-serif",
+   "size": "16px",
+   "lh": "24px",
+   "color": "rgb(64, 64, 64)",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "fonts": [
+   "Quattrocento Sans 400",
+   "Quattrocento Sans 700",
+   "Oswald 400",
+   "Oswald 500",
+   "Oswald 700",
+   "iid-icon normal"
+  ],
+  "h1": [
+   {
+    "tag": "H1",
+    "text": "Paver Cost Calculator",
+    "font": "Oswald",
+    "size": "34px",
+    "weight": "500",
+    "lh": "38.76px",
+    "ls": "-0.6px",
+    "tt": "none",
+    "color": "rgb(22, 60, 72)",
+    "mt": "4px",
+    "mb": "16px",
+    "w": 343,
+    "y": 187
+   }
+  ],
+  "h2": [
+   {
+    "tag": "H2",
+    "text": "Real San Diego projects, real investment",
+    "font": "Oswald",
+    "size": "32px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(15, 23, 42)",
+    "mt": "0px",
+    "mb": "8px",
+    "w": 343,
+    "y": 931,
+    "n": 1
+   },
+   {
+    "tag": "H2",
+    "text": "How to Calculate the Number of Pavers Required",
+    "font": "Oswald",
+    "size": "32px",
+    "weight": "700",
+    "lh": "48px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(64, 64, 64)",
+    "mt": "0px",
+    "mb": "24px",
+    "w": 343,
+    "y": 2268,
+    "n": 3
+   },
+   {
+    "tag": "H2",
+    "text": "Tell us about your project",
+    "font": "Oswald",
+    "size": "36px",
+    "weight": "700",
+    "lh": "54px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(64, 64, 64)",
+    "mt": "0px",
+    "mb": "20px",
+    "w": 343,
+    "y": -1935,
+    "n": 1
+   }
+  ],
+  "h3": [
+   {
+    "tag": "H3",
+    "text": "Carmel Valley pool-deck transformation",
+    "font": "Oswald",
+    "size": "24px",
+    "weight": "700",
+    "lh": "31.2px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(15, 23, 42)",
+    "mt": "0px",
+    "mb": "24px",
+    "w": 305,
+    "y": 1261,
+    "n": 2
+   },
+   {
+    "tag": "H3",
+    "text": "Step 1: Determine the Patio Area",
+    "font": "Oswald",
+    "size": "24px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(64, 64, 64)",
+    "mt": "0px",
+    "mb": "24px",
+    "w": 343,
+    "y": 2484,
+    "n": 17
+   },
+   {
+    "tag": "H3",
+    "text": "What would you like to build?",
+    "font": "Oswald",
+    "size": "23.2px",
+    "weight": "500",
+    "lh": "27.84px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(21, 40, 38)",
+    "mt": "0px",
+    "mb": "4.8px",
+    "w": 343,
+    "y": -1640,
+    "n": 1
+   }
+  ],
+  "h4": [
+   {
+    "tag": "H4",
+    "text": "Knowledge Center - Top Pages",
+    "font": "Oswald",
+    "size": "14px",
+    "weight": "700",
+    "lh": "21px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(64, 64, 64)",
+    "mt": "7px",
+    "mb": "7px",
+    "w": 343,
+    "y": 8081,
+    "n": 4
+   }
+  ],
+  "measure": [
+   {
+    "size": "16.32px",
+    "lh": "24.48px",
+    "font": "\"Quattrocento Sans\"",
+    "color": "rgb(71, 85, 105)",
+    "widthPx": 343,
+    "chars": 122,
+    "lines": 3,
+    "cpl": 41
+   },
+   {
+    "size": "15.2px",
+    "lh": "22.8px",
+    "font": "\"Quattrocento Sans\"",
+    "color": "rgb(51, 65, 85)",
+    "widthPx": 305,
+    "chars": 126,
+    "lines": 3,
+    "cpl": 42
+   },
+   {
+    "size": "12.8px",
+    "lh": "17.92px",
+    "font": "\"Quattrocento Sans\"",
+    "color": "rgba(255, 255, 255, 0.45)",
+    "widthPx": 343,
+    "chars": 140,
+    "lines": 3,
+    "cpl": 47
+   }
+  ],
+  "sections": [
+   {
+    "y": 114,
+    "h": 6374,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pt": "21px",
+    "pb": "48px",
+    "cls": "row-container",
+    "head": "H1: Paver Cost Calculator",
+    "imgs": 7,
+    "links": 9
+   }
+  ],
+  "btns": [
+   {
+    "text": "Request a free consultation\n→",
+    "bg": "rgb(242, 187, 87)",
+    "color": "rgb(20, 45, 53)",
+    "size": "19px",
+    "weight": "500",
+    "pad": "12px",
+    "radius": "9px",
+    "h": 49,
+    "w": 317,
+    "y": 698,
+    "font": "Oswald",
+    "n": 1
+   },
+   {
+    "text": "Continue",
+    "bg": "rgb(202, 150, 69)",
+    "color": "rgb(0, 0, 0)",
+    "size": "22.4px",
+    "weight": "400",
+    "pad": "0px 24px",
+    "radius": "4px",
+    "h": 60,
+    "w": 325,
+    "y": -840,
+    "font": "Oswald",
+    "n": 1
+   }
+  ],
+  "cards": [
+   {
+    "cls": "col-md-12 post-94541 page type-page status-publish",
+    "w": 375,
+    "h": 6305,
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "0px none rgb(64, 64, 64)",
+    "radius": "0px",
+    "shadow": "none",
+    "pad": "0px 16px",
+    "n": 1
+   },
+   {
+    "cls": "iid-proof__card",
+    "w": 343,
+    "h": 490,
+    "bg": "rgb(255, 255, 255)",
+    "border": "1px solid rgb(226, 232, 240)",
+    "radius": "12px",
+    "shadow": "rgba(15, 23, 42, 0.06) 0px 1px 3px 0px",
+    "pad": "0px",
+    "n": 2
+   }
+  ],
+  "fixed": [
+   {
+    "tag": "DIV",
+    "cls": "simple-banner",
+    "pos": "fixed",
+    "top": 0,
+    "h": 44,
+    "w": 375,
+    "text": "On-Time or You Get Paid. See Guarantee Terms →"
+   },
+   {
+    "tag": "HEADER",
+    "cls": "header-fixed",
+    "pos": "fixed",
+    "top": 44,
+    "h": 102,
+    "w": 375,
+    "text": "Search Get My Estimate"
+   },
+   {
+    "tag": "DIV",
+    "cls": "backdrop modal-overlay",
+    "pos": "fixed",
+    "top": 0,
+    "h": 812,
+    "w": 375,
+    "text": ""
+   }
+  ],
+  "header": {
+   "h": 102,
+   "bg": "rgb(0, 113, 138)",
+   "pos": "fixed",
+   "items": []
+  },
+  "navlinks": [],
+  "tel": [
+   {
+    "t": "760-330-4463",
+    "href": "tel:760-330-4463",
+    "vis": true,
+    "y": 10330,
+    "inHeader": false,
+    "inFooter": true
+   },
+   {
+    "t": "866-640-1919",
+    "href": "tel:866-640-1919",
+    "vis": true,
+    "y": 10372,
+    "inHeader": false,
+    "inFooter": true
+   }
+  ],
+  "footer": {
+   "h": 4092,
+   "bg": "rgb(0, 113, 138)",
+   "cols": [
+    "Knowledge Center - Top Pages",
+    "Locations Hub",
+    "Pavers Information",
+    "Artificial Grass Information"
+   ],
+   "links": 91,
+   "text": "Home Case Studies Pavers (Driveways, Patios, Pool Decks) Artificial Grass & Putting Greens Outdoor Kitchens & BBQ Islands Pergolas & Patio Covers Fire Pits & Fireplaces Retaining & Freestanding Walls Outdoor Lighting Water Features Front Yard Landscaping Backyard Landscaping About Us Contact Us Reviews Share Install-It-Direct Finance Your Project Knowledge Center Inspiration FAQ *On-Time Guarantee Details Privacy Policy Sitemap What Projects Cost Knowledge Center - Top Pages Contractor Vetting Playbook Outdoor Kitchen Costs Pergola & Patio Cover Costs Louvered Pergola Costs Retaining Wall Costs Fire Pit & Fireplace Costs Outdoor Lighting Design Paver Patio Costs Porcelain Paver Costs Backyard Master Plan What Projects Cost: $25K to $185K Hardscape Engineering & Drainage Locations Hub Olivenhain Santaluz & The Crosby Del Sur Coronado 4S Ranch Rancho Penasquitos Leucadia Cardiff Fallbrook "
+  },
+  "maxw": [
+   [
+    "600px",
+    1
+   ],
+   [
+    "760px",
+    1
+   ],
+   [
+    "1180px",
+    1
+   ]
+  ],
+  "inputs": [
+   "text:Enter square feet",
+   "checkbox:input_8.1",
+   "checkbox:input_8.2",
+   "checkbox:input_8.3",
+   "checkbox:input_8.4",
+   "checkbox:input_8.5",
+   "checkbox:input_8.6",
+   "checkbox:input_8.7",
+   "checkbox:input_8.8",
+   "checkbox:input_8.9",
+   "checkbox:input_8.11",
+   "checkbox:input_8.12"
+  ]
+ },
+ "1280": {
+  "docH": 4716,
+  "body": {
+   "font": "\"Quattrocento Sans\", sans-serif",
+   "size": "16px",
+   "lh": "24px",
+   "color": "rgb(64, 64, 64)",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "fonts": [
+   "Quattrocento Sans 400",
+   "Quattrocento Sans 700",
+   "Oswald 400",
+   "Oswald 500",
+   "Oswald 700",
+   "iid-icon normal"
+  ],
+  "h1": [
+   {
+    "tag": "H1",
+    "text": "Paver Cost Calculator",
+    "font": "Oswald",
+    "size": "47.36px",
+    "weight": "500",
+    "lh": "53.9904px",
+    "ls": "-0.6px",
+    "tt": "none",
+    "color": "rgb(22, 60, 72)",
+    "mt": "7px",
+    "mb": "26px",
+    "w": 1120,
+    "y": 179
+   }
+  ],
+  "h2": [
+   {
+    "tag": "H2",
+    "text": "Real San Diego projects, real investment",
+    "font": "Oswald",
+    "size": "32px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(15, 23, 42)",
+    "mt": "0px",
+    "mb": "8px",
+    "w": 760,
+    "y": 796,
+    "n": 1
+   },
+   {
+    "tag": "H2",
+    "text": "How to Calculate the Number of Pavers Required",
+    "font": "Oswald",
+    "size": "32px",
+    "weight": "700",
+    "lh": "48px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(64, 64, 64)",
+    "mt": "0px",
+    "mb": "24px",
+    "w": 1248,
+    "y": 1620,
+    "n": 3
+   },
+   {
+    "tag": "H2",
+    "text": "Tell us about your project",
+    "font": "Oswald",
+    "size": "36px",
+    "weight": "700",
+    "lh": "54px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(64, 64, 64)",
+    "mt": "0px",
+    "mb": "20px",
+    "w": 832,
+    "y": -1899,
+    "n": 1
+   }
+  ],
+  "h3": [
+   {
+    "tag": "H3",
+    "text": "Carmel Valley pool-deck transformation",
+    "font": "Oswald",
+    "size": "24px",
+    "weight": "700",
+    "lh": "31.2px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(15, 23, 42)",
+    "mt": "0px",
+    "mb": "24px",
+    "w": 574,
+    "y": 1162,
+    "n": 2
+   },
+   {
+    "tag": "H3",
+    "text": "Step 1: Determine the Patio Area",
+    "font": "Oswald",
+    "size": "24px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(64, 64, 64)",
+    "mt": "0px",
+    "mb": "24px",
+    "w": 1248,
+    "y": 1716,
+    "n": 17
+   },
+   {
+    "tag": "H3",
+    "text": "What would you like to build?",
+    "font": "Oswald",
+    "size": "23.2px",
+    "weight": "500",
+    "lh": "27.84px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(21, 40, 38)",
+    "mt": "0px",
+    "mb": "4.8px",
+    "w": 832,
+    "y": -1680,
+    "n": 1
+   }
+  ],
+  "h4": [
+   {
+    "tag": "H4",
+    "text": "Knowledge Center - Top Pages",
+    "font": "Oswald",
+    "size": "14px",
+    "weight": "700",
+    "lh": "21px",
+    "ls": "normal",
+    "tt": "none",
+    "color": "rgb(64, 64, 64)",
+    "mt": "7px",
+    "mb": "7px",
+    "w": 336,
+    "y": 3939,
+    "n": 4
+   }
+  ],
+  "measure": [
+   {
+    "size": "16.32px",
+    "lh": "24.48px",
+    "font": "\"Quattrocento Sans\"",
+    "color": "rgb(71, 85, 105)",
+    "widthPx": 760,
+    "chars": 122,
+    "lines": 2,
+    "cpl": 61
+   },
+   {
+    "size": "15.2px",
+    "lh": "22.8px",
+    "font": "\"Quattrocento Sans\"",
+    "color": "rgb(51, 65, 85)",
+    "widthPx": 574,
+    "chars": 126,
+    "lines": 2,
+    "cpl": 63
+   },
+   {
+    "size": "12.8px",
+    "lh": "17.92px",
+    "font": "\"Quattrocento Sans\"",
+    "color": "rgba(255, 255, 255, 0.45)",
+    "widthPx": 224,
+    "chars": 140,
+    "lines": 4,
+    "cpl": 35
+   },
+   {
+    "size": "20px",
+    "lh": "30px",
+    "font": "\"Quattrocento Sans\"",
+    "color": "rgb(64, 64, 64)",
+    "widthPx": 832,
+    "chars": 121,
+    "lines": 2,
+    "cpl": 61
+   }
+  ],
+  "sections": [
+   {
+    "y": 114,
+    "h": 3602,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pt": "40.96px",
+    "pb": "48px",
+    "cls": "row-container",
+    "head": "H1: Paver Cost Calculator",
+    "imgs": 7,
+    "links": 9
+   }
+  ],
+  "btns": [
+   {
+    "text": "Request a free consultation\n→",
+    "bg": "rgb(242, 187, 87)",
+    "color": "rgb(20, 45, 53)",
+    "size": "21px",
+    "weight": "500",
+    "pad": "15px",
+    "radius": "9px",
+    "h": 56,
+    "w": 437,
+    "y": 543,
+    "font": "Oswald",
+    "n": 1
+   },
+   {
+    "text": "Continue",
+    "bg": "rgb(202, 150, 69)",
+    "color": "rgb(0, 0, 0)",
+    "size": "22.4px",
+    "weight": "400",
+    "pad": "0px 24px",
+    "radius": "4px",
+    "h": 60,
+    "w": 325,
+    "y": -1215,
+    "font": "Oswald",
+    "n": 1
+   }
+  ],
+  "cards": [
+   {
+    "cls": "iid-proof__card",
+    "w": 612,
+    "h": 537,
+    "bg": "rgb(255, 255, 255)",
+    "border": "1px solid rgb(226, 232, 240)",
+    "radius": "12px",
+    "shadow": "rgba(15, 23, 42, 0.06) 0px 1px 3px 0px",
+    "pad": "0px",
+    "n": 2
+   }
+  ],
+  "fixed": [
+   {
+    "tag": "DIV",
+    "cls": "simple-banner",
+    "pos": "fixed",
+    "top": 0,
+    "h": 44,
+    "w": 1280,
+    "text": "On-Time or You Get Paid. See Guarantee Terms →"
+   },
+   {
+    "tag": "HEADER",
+    "cls": "header-fixed",
+    "pos": "fixed",
+    "top": 44,
+    "h": 70,
+    "w": 1280,
+    "text": "Hardscape Outdoor Living Landscape Projects & Pricing About "
+   },
+   {
+    "tag": "DIV",
+    "cls": "backdrop modal-overlay",
+    "pos": "fixed",
+    "top": 0,
+    "h": 900,
+    "w": 1280,
+    "text": ""
+   }
+  ],
+  "header": {
+   "h": 70,
+   "bg": "rgb(0, 113, 138)",
+   "pos": "fixed",
+   "items": [
+    "Hardscape",
+    "Outdoor Living",
+    "Landscape",
+    "Projects & Pricing",
+    "About",
+    "Resources"
+   ]
+  },
+  "navlinks": [
+   "Hardscape [14.4px/400]",
+   "Outdoor Living [14.4px/400]",
+   "Landscape [14.4px/400]",
+   "Projects & Pricing [14.4px/400]",
+   "About [14.4px/400]",
+   "Resources [14.4px/400]"
+  ],
+  "tel": [
+   {
+    "t": "760-330-4463",
+    "href": "tel:760-330-4463",
+    "vis": true,
+    "y": 4178,
+    "inHeader": false,
+    "inFooter": true
+   },
+   {
+    "t": "866-640-1919",
+    "href": "tel:866-640-1919",
+    "vis": true,
+    "y": 4220,
+    "inHeader": false,
+    "inFooter": true
+   }
+  ],
+  "footer": {
+   "h": 800,
+   "bg": "rgb(0, 113, 138)",
+   "cols": [
+    "Knowledge Center - Top Pages",
+    "Locations Hub",
+    "Pavers Information",
+    "Artificial Grass Information"
+   ],
+   "links": 91,
+   "text": "Home Case Studies Pavers (Driveways, Patios, Pool Decks) Artificial Grass & Putting Greens Outdoor Kitchens & BBQ Islands Pergolas & Patio Covers Fire Pits & Fireplaces Retaining & Freestanding Walls Outdoor Lighting Water Features Front Yard Landscaping Backyard Landscaping About Us Contact Us Reviews Share Install-It-Direct Finance Your Project Knowledge Center Inspiration FAQ *On-Time Guarantee Details Privacy Policy Sitemap What Projects Cost Knowledge Center - Top Pages Contractor Vetting Playbook Outdoor Kitchen Costs Pergola & Patio Cover Costs Louvered Pergola Costs Retaining Wall Costs Fire Pit & Fireplace Costs Outdoor Lighting Design Paver Patio Costs Porcelain Paver Costs Backyard Master Plan What Projects Cost: $25K to $185K Hardscape Engineering & Drainage Locations Hub Olivenhain Santaluz & The Crosby Del Sur Coronado 4S Ranch Rancho Penasquitos Leucadia Cardiff Fallbrook "
+  },
+  "maxw": [
+   [
+    "1300px",
+    1
+   ],
+   [
+    "1120px",
+    1
+   ],
+   [
+    "760px",
+    1
+   ],
+   [
+    "1180px",
+    1
+   ]
+  ],
+  "inputs": [
+   "text:Enter square feet",
+   "checkbox:input_8.1",
+   "checkbox:input_8.2",
+   "checkbox:input_8.3",
+   "checkbox:input_8.4",
+   "checkbox:input_8.5",
+   "checkbox:input_8.6",
+   "checkbox:input_8.7",
+   "checkbox:input_8.8",
+   "checkbox:input_8.9",
+   "checkbox:input_8.11",
+   "checkbox:input_8.12"
+  ]
+ }
+}

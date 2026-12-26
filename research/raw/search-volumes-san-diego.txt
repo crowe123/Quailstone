@@ -1,0 +1,144 @@
+Ok. cost 0.09
+   590 | cpc  20.41 | HIGH   | landscaping san diego
+   590 | cpc  20.41 | HIGH   | landscaper san diego
+   590 | cpc  20.41 | HIGH   | landscapers san diego
+   390 | cpc  12.56 | LOW    | landscaping near me
+   390 | cpc  12.56 | LOW    | landscaper near me
+   320 | cpc   1.92 | LOW    | native plants san diego
+   320 | cpc  15.57 | LOW    | fire pit san diego
+   210 | cpc   9.71 | MEDIUM | tree service san diego
+   170 | cpc  14.31 | HIGH   | tree trimming san diego
+   140 | cpc  23.66 | HIGH   | landscape design san diego
+   140 | cpc  10.48 | MEDIUM | landscaping companies san diego
+   140 | cpc  60.11 | HIGH   | artificial turf san diego
+   140 | cpc  60.11 | HIGH   | artificial grass san diego
+   140 | cpc  38.61 | LOW    | artificial turf installation san diego
+   140 | cpc  38.61 | LOW    | turf installation san diego
+   140 | cpc  60.11 | HIGH   | synthetic turf san diego
+   140 | cpc   6.56 | HIGH   | gardener san diego
+   110 | cpc  23.77 | MEDIUM | turf cleaning san diego
+    90 | cpc  20.69 | HIGH   | landscape architect san diego
+    90 | cpc   48.1 | HIGH   | pergola san diego
+    90 | cpc  22.85 | MEDIUM | retaining wall san diego
+    90 | cpc   8.48 | LOW    | lawn care san diego
+    90 | cpc   8.48 | LOW    | lawn service san diego
+    90 | cpc   4.46 | LOW    | zone 0 san diego
+    70 | cpc    9.5 | HIGH   | sprinkler repair san diego
+    70 | cpc  16.84 | HIGH   | pavers san diego
+    70 | cpc   4.11 | HIGH   | sod san diego
+    40 | cpc  13.99 | LOW    | landscape contractor san diego
+    40 | cpc  25.04 | MEDIUM | hardscape san diego
+    40 | cpc  25.04 | MEDIUM | hardscaping san diego
+    40 | cpc   1.74 | HIGH   | rock landscaping san diego
+    30 | cpc  26.66 | MEDIUM | landscaping services san diego
+    30 | cpc  13.04 | HIGH   | residential landscaping san diego
+    30 | cpc   1.43 | HIGH   | decomposed granite san diego
+    30 | cpc   37.6 | HIGH   | outdoor kitchen san diego
+    30 | cpc  43.03 | LOW    | retaining wall contractor san diego
+    30 | cpc   3.91 | HIGH   | yard maintenance san diego
+    30 | cpc    9.7 | HIGH   | palm tree trimming san diego
+    30 | cpc   6.27 | HIGH   | mulch delivery san diego
+    30 | cpc      0 | MEDIUM | landscaping chula vista
+    20 | cpc      0 | LOW    | xeriscape san diego
+    20 | cpc      0 | LOW    | xeriscaping san diego
+    20 | cpc      0 | HIGH   | irrigation repair san diego
+    20 | cpc  10.96 | HIGH   | irrigation system san diego
+    20 | cpc      0 | LOW    | paver installation san diego
+    20 | cpc   2.74 | MEDIUM | sod installation san diego
+    20 | cpc      0 | HIGH   | landscape maintenance san diego
+    20 | cpc   2.84 | HIGH   | landscape lighting san diego
+    20 | cpc   8.89 | HIGH   | outdoor lighting san diego
+    20 | cpc      0 | LOW    | landscaping oceanside
+    20 | cpc   6.17 | MEDIUM | landscaping escondido
+    20 | cpc      0 | LOW    | retaining wall permit san diego
+    10 | cpc   1.98 | LOW    | commercial landscaping san diego
+    10 | cpc      0 | LOW    | backyard landscaping san diego
+    10 | cpc      0 | MEDIUM | front yard landscaping san diego
+    10 | cpc      0 | -      | landscape installation san diego
+    10 | cpc  21.24 | HIGH   | putting green san diego
+    10 | cpc      0 | HIGH   | pet turf san diego
+    10 | cpc      0 | MEDIUM | drought tolerant landscaping san diego
+    10 | cpc      0 | MEDIUM | turf removal san diego
+    10 | cpc      0 | MEDIUM | lawn removal san diego
+    10 | cpc      0 | -      | turf replacement rebate san diego
+    10 | cpc      0 | -      | lawn alternatives san diego
+    10 | cpc   6.19 | HIGH   | sprinkler installation san diego
+    10 | cpc      0 | -      | drip irrigation san diego
+    10 | cpc      0 | LOW    | sprinkler system installation san diego
+    10 | cpc      0 | LOW    | paver patio san diego
+    10 | cpc      0 | HIGH   | paver driveway san diego
+    10 | cpc  44.09 | HIGH   | paver repair san diego
+    10 | cpc      0 | -      | paver sealing san diego
+    10 | cpc      0 | MEDIUM | concrete patio san diego
+    10 | cpc 193.94 | HIGH   | retaining wall repair san diego
+    10 | cpc      0 | HIGH   | block wall san diego
+    10 | cpc   7.24 | LOW    | erosion control san diego
+    10 | cpc      0 | -      | lawn installation san diego
+    10 | cpc      0 | -      | lawn maintenance san diego
+    10 | cpc   6.52 | HIGH   | lawn mowing san diego
+    10 | cpc      0 | HIGH   | gardening services san diego
+    10 | cpc      0 | LOW    | commercial landscape maintenance san diego
+    10 | cpc      0 | HIGH   | yard cleanup san diego
+    10 | cpc      0 | HIGH   | yard clean up san diego
+    10 | cpc  10.97 | LOW    | brush clearing san diego
+    10 | cpc      0 | -      | brush removal san diego
+    10 | cpc      0 | MEDIUM | weed abatement san diego
+    10 | cpc      0 | LOW    | defensible space san diego
+    10 | cpc  13.98 | MEDIUM | french drain san diego
+    10 | cpc   4.89 | MEDIUM | tree planting san diego
+    10 | cpc      0 | -      | hedge trimming san diego
+    10 | cpc    1.1 | HIGH   | privacy hedge san diego
+    10 | cpc   3.48 | LOW    | succulent garden san diego
+    10 | cpc      0 | LOW    | landscaping cost san diego
+    10 | cpc      0 | MEDIUM | artificial turf cost san diego
+    10 | cpc  20.64 | MEDIUM | retaining wall cost san diego
+    10 | cpc      0 | -      | sod cost san diego
+    10 | cpc      0 | -      | pool landscaping san diego
+    10 | cpc   1.62 | HIGH   | water feature san diego
+    10 | cpc      0 | -      | planter boxes san diego
+    10 | cpc      0 | LOW    | raised garden beds san diego
+    10 | cpc  15.21 | HIGH   | landscaping la jolla
+    10 | cpc      0 | -      | landscaping carlsbad
+    10 | cpc   3.86 | HIGH   | landscaping el cajon
+    10 | cpc      0 | LOW    | landscaping encinitas
+    10 | cpc      0 | MEDIUM | landscaping poway
+    10 | cpc      0 | LOW    | landscaping la mesa
+    10 | cpc      0 | MEDIUM | landscaping santee
+    10 | cpc      0 | MEDIUM | landscaping san marcos
+    10 | cpc      0 | -      | landscaping vista ca
+    10 | cpc      0 | -      | landscaping rancho santa fe
+    10 | cpc   6.91 | LOW    | san diego turf rebate
+    10 | cpc      0 | LOW    | san diego landscape rebate
+    10 | cpc      0 | MEDIUM | landscaping cost calculator
+     0 | cpc      0 | -      | turf repair san diego
+     0 | cpc      0 | -      | native plant landscaping san diego
+     0 | cpc      0 | -      | irrigation installation san diego
+     0 | cpc      0 | -      | smart irrigation controller san diego
+     0 | cpc      0 | -      | flagstone patio san diego
+     0 | cpc      0 | -      | slope landscaping san diego
+     0 | cpc      0 | -      | hillside landscaping san diego
+     0 | cpc      0 | -      | hoa landscaping san diego
+     0 | cpc      0 | -      | zone 0 landscaping san diego
+     0 | cpc      0 | -      | fire resistant landscaping san diego
+     0 | cpc      0 | -      | low voltage lighting san diego
+     0 | cpc      0 | -      | yard drainage san diego
+     0 | cpc      0 | -      | drainage contractor san diego
+     0 | cpc      0 | -      | drainage solutions san diego
+     0 | cpc      0 | -      | mulch installation san diego
+     0 | cpc      0 | -      | gravel landscaping san diego
+     0 | cpc      0 | -      | landscape design cost san diego
+     0 | cpc      0 | -      | landscaping prices san diego
+     0 | cpc      0 | -      | paver cost san diego
+     0 | cpc      0 | -      | gardener cost san diego
+     0 | cpc      0 | -      | landscaping north county san diego
+     0 | cpc      0 | -      | landscaping coronado
+     0 | cpc      0 | -      | landscaping del mar
+     0 | cpc      0 | -      | landscaping point loma
+     0 | cpc      0 | -      | landscaping pacific beach
+     0 | cpc      0 | -      | landscaping carmel valley
+     0 | cpc      0 | -      | landscaping rancho bernardo
+     0 | cpc      0 | -      | landscaping scripps ranch
+     0 | cpc      0 | -      | landscaping clairemont
+     0 | cpc      0 | -      | landscaping east county san diego
+     0 | cpc      0 | -      | landscaping south bay san diego
+     0 | cpc      0 | -      | how much does landscaping cost in san diego
