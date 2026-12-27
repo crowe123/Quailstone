@@ -86,8 +86,10 @@ The full keyword map, one row per URL, is in `RESEARCH.md` section (a).
 
 Cloudflare Pages project: `quailstone-landscaping`. `dist/` is uploaded directly.
 
-- With an API token: `npx wrangler pages deploy dist --project-name=quailstone-landscaping`
-- Without one: `scripts/deploy-cloudflare.py` uploads the files with a short-lived upload token and writes the manifest for the deployment call (see the comments in that file).
+It is live at https://quailstone-landscaping.pages.dev, which is set to noindex.
+
+- On any computer, with a Cloudflare API token (Account > Cloudflare Pages > Edit): `npm run build`, then `CLOUDFLARE_API_TOKEN=<token> python3 scripts/deploy-cloudflare.py`. Wrangler does the same: `npx wrangler pages deploy dist --project-name=quailstone-landscaping`.
+- In a Claude cloud session where that token is saved on the environment, the file-upload step is refused (the saved token replaces the short-lived upload token). The comments at the top of `scripts/deploy-cloudflare.py` explain the two-step route.
 
 `public/_headers` (Cloudflare) and `public/.htaccess` (Apache or LiteSpeed, for example Hostinger) ship in every build with the same rules, so the site can move hosts. On Apache, upload the contents of `dist/` to `public_html`.
 

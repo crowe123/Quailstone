@@ -8,8 +8,8 @@
 | 3 Templates and copy | done, Gate 3 approved | 71 content pages plus 14 structural pages; neutral wording throughout |
 | 4 Images | done, shown at Gate 4 | 136 photos (GPT Image 2 via kie.ai), logo lockups, favicon set |
 | 5 SEO, schema and agent layer | done | LocalBusiness block on home and contact only; markdown mirrors, `llms.txt`, `.well-known` |
-| 6 QA gates | see below | |
-| 7 Build, deploy, handoff | see below | `HANDOFF.md` |
+| 6 QA gates | done | results under "Final checks" below |
+| 7 Build, deploy, handoff | deployed to the Cloudflare preview; real domain not attached yet | `HANDOFF.md` |
 | 8 Mentions and links | not started (after launch) | targets in `HANDOFF.md` |
 
 ## Deviations from the guide, and why
@@ -34,4 +34,24 @@ Every content page was checked by a reviewer that did not write it: facts opened
 | 18 service pages | 220 | 22 edits across 10 pages |
 | 12 area pages | 88 | 5 edits across 4 pages |
 | 32 guides | 160 | 10 edits across 8 pages |
-| 8 articles | recorded below when complete | |
+| 8 articles | all sources opened | 1 phrase softened; no factual errors |
+
+## Final checks
+
+| Check | Result |
+|---|---|
+| `node scripts/useou-check.mjs` (strict) | 85 pages checked, 0 with failures, 0 broken internal links; sitemap holds 84 URLs |
+| Launch blockers reported by the checker | phone, address, email, hours, analytics, license are still placeholders in `src/config.ts` |
+| Visual crawl, 84 pages at 375, 768 and 1280px | 0 issues |
+| Lighthouse mobile, four page types | performance 98 to 100, accessibility 100, best practices 100, SEO 85 to 92 (the deductions are the `Content-Signal` line in robots.txt and two "Read more" links the guide requires) |
+| Calculator, quiz, two-step contact form | tested in a browser; form posts to the Formspree endpoint |
+| Formspree test submission | not done (it sends a real email to the owner) |
+
+## Deployment
+
+Cloudflare Pages project `quailstone-landscaping`, production branch `main`, live at https://quailstone-landscaping.pages.dev.
+
+- All 507 files requested from the live preview; every one returned 200 with content.
+- Every response on the preview address carries `X-Robots-Tag: noindex`, including HTML pages, markdown mirrors, `robots.txt` and the 404 page.
+- Markdown mirrors are served as `text/markdown`.
+- `quailstonelandscaping.com` is not attached. Attach it only after the placeholders above are replaced.
