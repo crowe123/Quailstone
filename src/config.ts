@@ -2,8 +2,7 @@
  * Single renter-handoff file. Every piece of business identity on the site
  * reads from here. To swap in a tenant's details: edit, rebuild, redeploy.
  *
- * Phone and address are the owner's supplied values. Opening hours are still a
- * PLACEHOLDER and must be confirmed before the site is pointed at the live domain.
+ * Phone, address and opening hours are the owner's supplied or confirmed values.
  * Email is optional: leave it empty and nothing renders.
  */
 export const site = {
@@ -27,7 +26,7 @@ export const site = {
   // Optional contact email (none supplied). Empty renders nothing.
   email: '',
 
-  // PLACEHOLDER — confirm with the tenant.
+  // Confirmed by the owner.
   hours: { display: 'Monday to Saturday, 7 a.m. to 6 p.m.', schema: 'Mo-Sa 07:00-18:00' },
 
   // Who does the work. This is a lead-generation site: the brand arranges the work and an
@@ -44,7 +43,7 @@ export const site = {
   // Launch gate. Each entry is an input that was not supplied at build time and is still a
   // placeholder. `npm run check -- --launch` fails while this list is not empty. Remove an
   // entry only when the real value has been entered above.
-  pending: ['hours'],
+  pending: [],
 
   // Formspree form URL (supplied). Forms render only when set.
   formEndpoint: 'https://formspree.io/f/xvkrddkq',

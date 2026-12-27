@@ -9,14 +9,14 @@ A lead-generation site for landscaping in San Diego County. Quailstone Landscapi
 
 ## Before the site goes live on the domain
 
-`npm run check -- --launch` fails until this list in `src/config.ts` (`pending`) is empty. One item is still a placeholder:
+`npm run check -- --launch` fails until this list in `src/config.ts` (`pending`) is empty. It is empty now: every input is supplied or confirmed.
 
 | Input | Where | Today |
 |---|---|---|
 | Phone | `site.phone` (display and E.164) | supplied: (619) 539-1658 |
 | Address | `site.address` | supplied: Industrious, Downtown, 401 West A Street, Suite 200, San Diego, CA 92101 |
 | Email | `site.email` | none yet; optional, empty renders nowhere |
-| Hours | `site.hours` | **placeholder** Monday to Saturday, 7 a.m. to 6 p.m. |
+| Hours | `site.hours` | confirmed by the owner: Monday to Saturday, 7 a.m. to 6 p.m. |
 
 By the owner's decision the site has no analytics script and shows no contractor license number (the site arranges work and does not carry it out); both fields were removed from `config.ts`.
 
