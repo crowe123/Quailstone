@@ -50,7 +50,7 @@ San Diego's [Environmentally Sensitive Lands Regulations](https://docs.sandiego.
 
 ### The Coastal Overlay Zone changes permit rules
 
-La Jolla lies largely inside the City's [Coastal Overlay Zone](https://www.sandiego.gov/sites/default/files/2023-01-03_coastal_overly_zone.pdf), where coastal development can require a Coastal Development Permit in addition to any building permit. Several ordinary permit exemptions are narrower inside the zone, and the the City's [permit summary](https://www.sandiego.gov/sites/default/files/2025-02/when-is-a-permit-required.pdf) shows how: it exempts small patio covers from a building permit only outside the Coastal Overlay Zone, so a pergola that needs no permit in Clairemont may need one in Bird Rock.
+La Jolla lies largely inside the City's [Coastal Overlay Zone](https://www.sandiego.gov/sites/default/files/2023-01-03_coastal_overly_zone.pdf), where coastal development can require a Coastal Development Permit in addition to any building permit. Several ordinary permit exemptions are narrower inside the zone, and the City's [permit summary](https://www.sandiego.gov/sites/default/files/2025-02/when-is-a-permit-required.pdf) shows how: it exempts small patio covers from a building permit only outside the Coastal Overlay Zone, so a pergola that needs no permit in Clairemont may need one in Bird Rock.
 
 ### Mount Soledad means slopes and brush zones
 
@@ -105,7 +105,7 @@ The usual approach to La Jolla is from Interstate 5 by La Jolla Parkway and Torr
 
 ### How much does landscaping cost in La Jolla?
 
-Published San Diego County ranges apply: $20 to $35 per square foot for pavers and $8 to $20 for planting and mulch. Hand-carry access on hillside and bluff lots adds labor to those figures.
+[Install-It-Direct's](https://www.installitdirect.com/pricing/) published contracts run $20 to $35 per square foot for pavers, and the Staples Landscaping calculator lists $8 to $20 for planting and mulch. Hand-carry access on hillside and bluff lots adds labor to those figures.
 
 ### Can I plant a lawn on a coastal bluff in La Jolla?
 

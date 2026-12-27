@@ -6,7 +6,7 @@ Replace the words in {braces}. The review link is `https://quailstonelandscaping
 
 ## Text message (send the day the job is completed)
 
-Hi {first name}, this is {your name} from Quailstone Landscaping. Thanks for having us out for the {job}. If you have a minute, an honest review helps other homeowners decide: https://quailstonelandscaping.com/leave-a-review/
+Hi {first name}, this is {your name} from Quailstone Landscaping. Thanks for arranging the {job} through us. If you have a minute, an honest review helps other homeowners decide: https://quailstonelandscaping.com/leave-a-review/
 
 ## Email (send the day after completion)
 
@@ -14,7 +14,7 @@ Subject: How did the {job} turn out?
 
 Hi {first name},
 
-Thank you for choosing Quailstone Landscaping for the {job} at your home.
+Thank you for arranging the {job} at your home through Quailstone Landscaping.
 
 If you have a few minutes, would you write a short, honest review? Good or bad, it helps the next homeowner know what to expect:
 

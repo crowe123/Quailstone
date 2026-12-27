@@ -60,19 +60,19 @@ Two different February start dates appear on the City's own pages, so both are s
 
 ### Two published start dates
 
-The City's announcement, dated February 12 in 2026, said the requirements applied to new structures "effective today" and that existing owners must meet the guidelines by February 2027. The City's [Wildfire Prevention and Mitigation page](https://www.sandiego.gov/fire/community-risk-reduction/wildfire-prevention) instead gives February 28 of 2026 for new structures and February 28 of 2027 for current owners. The later [Zone 0 Guidelines for Existing Structures](https://www.sandiego.gov/sites/default/files/2026-04/zone-0-guidelines-for-existing-structures.pdf) repeat the February 28 dates and add that the schedule may change at the discretion of the Fire Code Official.
+The City's announcement, dated February 12, 2026, said the requirements applied to new structures "effective today" and that existing owners must meet the guidelines by February 2027. The City's [Wildfire Prevention and Mitigation page](https://www.sandiego.gov/fire/community-risk-reduction/wildfire-prevention) instead gives February 28, 2026, for new structures and February 28, 2027, for current owners. The later [Zone 0 Guidelines for Existing Structures](https://www.sandiego.gov/sites/default/files/2026-04/zone-0-guidelines-for-existing-structures.pdf) repeat the February 28 dates and add that the schedule may change at the discretion of the Fire Code Official.
 
 ### The City's phased plan
 
 The guidelines spread enforcement for existing homes over three years, with education and voluntary compliance first.
 
-- **Year 1, from February 28 of 2027:** removal of dead vegetation and debris, and relocation of firewood, trash bins and storage under decks.
-- **Year 2, from February 28 of 2028:** removal of plants that do not meet the guidelines and replacement with fire-smart vegetation.
-- **Year 3, from February 28 of 2029:** full compliance, including fences and gates that do not meet the guidelines.
+- **Year 1, from February 28, 2027:** removal of dead vegetation and debris, and relocation of firewood, trash bins and storage under decks.
+- **Year 2, from February 28, 2028:** removal of plants that do not meet the guidelines and replacement with fire-smart vegetation.
+- **Year 3, from February 28, 2029:** full compliance, including fences and gates that do not meet the guidelines.
 
 ### The state rule behind the schedule
 
-State law gives existing structures three years after the date the ember-resistant zone takes effect for new ones. The [California Wildfire and Forest Resilience Task Force](https://wildfiretaskforce.org/california-board-of-forestry-approves-first-in-the-nation-zone-0-defensible-space-regulations/) reports that the Board of Forestry approved statewide Zone 0 regulations in August 2026. The approved regulations set a first phase within three years and a second phase, for gates, fencing and sheds, within five. The City's guidelines also allow an individual compliance plan for a single property, and a plan issued for an address governs over the general calendar.
+State law gives existing structures three years after the date the ember-resistant zone takes effect for new ones. The [California Wildfire and Forest Resilience Task Force](https://wildfiretaskforce.org/california-board-of-forestry-approves-first-in-the-nation-zone-0-defensible-space-regulations/) reports that the Board of Forestry approved statewide Zone 0 regulations in August 2026. The approved regulations set a first phase within three years and a second phase, for gates, fencing and sheds, within five. The City's guidelines also allow an individual compliance plan for a single property where a specific violation has been observed, to give that owner time to comply.
 
 ## What replaces mulch and plants
 

@@ -31,7 +31,7 @@ sources:
   - { name: "City of San Diego, Tecolote Canyon Natural Park", url: "https://www.sandiego.gov/park-and-recreation/parks/osp/tecolote", fact: "the canyon was dedicated as a City natural park in 1978" }
   - { name: "City of San Diego, Marian Bear Memorial Park", url: "https://www.sandiego.gov/park-and-recreation/parks/osp/marianbear", fact: "467 acres of dedicated natural parkland in San Clemente Canyon" }
   - { name: "San Diego Municipal Code, Landscape Regulations", url: "https://docs.sandiego.gov/municode/MuniCodeChapter14/Ch14Art02Division04.pdf", fact: "brush management within 100 feet of a structure, Zone One 35 feet and Zone Two 65 feet, Zone One and Zone Two planting and structure rules, the March 1 to August 15 habitat restriction and the Right-of-Entry rule" }
-  - { name: "City of San Diego, wildfire prevention", url: "https://www.sandiego.gov/fire/community-risk-reduction/wildfire-prevention", fact: "Zone 0 covers the first five feet and existing owners in Very High zones are to meet it by the end of February 2027" }
+  - { name: "City of San Diego, wildfire prevention", url: "https://www.sandiego.gov/fire/community-risk-reduction/wildfire-prevention", fact: "Zone 0 covers the first five feet and existing owners in Very High zones are to meet it by February 28, 2027" }
   - { name: "City of San Diego, When is a Permit Required?", url: "https://www.sandiego.gov/sites/default/files/2025-02/when-is-a-permit-required.pdf", fact: "a permit is needed for retaining walls more than three feet above the footing" }
   - { name: "City of San Diego Landscape Standards", url: "https://www.sandiego.gov/sites/default/files/dsdldc_landscapestandards_2016-04-05.pdf", fact: "reference evapotranspiration of 47 inches a year for Clairemont Mesa, 40 for La Jolla and 57 for Rancho Bernardo" }
   - { name: "City of San Diego water-use restrictions", url: "https://www.sandiego.gov/public-utilities/sustainability/water-conservation/water-use-restrictions", fact: "watering only before 10 a.m. or after 6 p.m. and none within 48 hours of measurable rain" }
@@ -62,7 +62,7 @@ Four parts of the same section are easy to miss:
 - Brush work is prohibited in coastal sage scrub and related habitats from March 1 through August 15.
 - Where Zone Two falls on City-owned property, a Right-of-Entry must be signed before any thinning begins.
 
-The City's [wildfire prevention page](https://www.sandiego.gov/fire/community-risk-reduction/wildfire-prevention) adds the state's Zone 0, the first five feet around a structure. Existing owners inside a Very High Fire Hazard Severity Zone are to meet it by the end of February 2027, and the City's fire map shows which parcels are included. The [brush management zones](/guide/brush-management/) guide covers the exceptions.
+The City's [wildfire prevention page](https://www.sandiego.gov/fire/community-risk-reduction/wildfire-prevention) adds the state's Zone 0, the first five feet around a structure. Existing owners inside a Very High Fire Hazard Severity Zone are to meet it by February 28, 2027, and the City's fire map shows which parcels are included. The [brush management zones](/guide/brush-management/) guide covers the exceptions.
 
 ### Slopes, walls and hardpan
 

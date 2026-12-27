@@ -9,7 +9,7 @@ h1: Landscaping
 searchPhrase: landscaping poway
 entity: landscaping
 blurb: The highest share of very high fire hazard land in the county, cobbly clay and rock, and a City-run water supply.
-lead: '<a href="/">Quailstone Landscaping</a> provides landscaping in Poway, where the City says the state map puts over 90% of its geography in a Fire Hazard Severity Zone and Municipal Code Chapter 8.94 sets irrigation hours of 6 p.m. to 10 a.m.'
+lead: '<a href="/">Quailstone Landscaping</a> provides landscaping in Poway, where the City says the state map puts over 90% of its geography in a Fire Hazard Severity Zone and Municipal Code Chapter 8.94 defines a water efficiency measure of irrigating only between 6 p.m. and 10 a.m.'
 prompt: "Landscaping in Poway, the City in the Country: call Quailstone Landscaping."
 lat: 32.97
 lng: -117.03861

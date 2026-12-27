@@ -51,7 +51,7 @@ San Diego Municipal Code [section 142.0412](https://docs.sandiego.gov/municode/M
 
 ### Why the Fire-Rescue guide shows different numbers
 
-The City's [Guide to Defensible Space](https://www.sandiego.gov/fire/community-risk-reduction/defensible-space-property-owners) describes three zones at 0 to 5 feet, 5 to 30 feet and 30 to 100 feet. Those are the state's defensible space distances, and they do not match the 35 and 65 feet in the Municipal Code. City inspection pages cite both state law and section 142.0412, so an owner should plan for the stricter reading at each distance. The [Zone 0 guide](/guide/zone-0-rules/) covers the first 5 feet.
+The City's [Guide to Defensible Space](https://www.sandiego.gov/fire/community-risk-reduction/defensible-space-property-owners) describes three zones at 0 to 5 feet, 5 to 30 feet and 30 to 100 feet. Those distances are the Fire-Rescue guide's own, and they do not match the 35 and 65 feet in the Municipal Code. City inspection pages cite both state law and section 142.0412, so an owner should plan for the stricter reading at each distance. The [Zone 0 guide](/guide/zone-0-rules/) covers the first 5 feet.
 
 ## What Zone One requires
 

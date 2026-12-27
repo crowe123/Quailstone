@@ -28,7 +28,6 @@ related:
 sources:
   - { name: "Wikipedia, Rancho Santa Fe, California", url: "https://en.wikipedia.org/wiki/Rancho_Santa_Fe,_California", fact: "unincorporated community of 6.8 square miles, 3.5 million blue gum eucalyptus planted by the Santa Fe Railway, the Lilian Rice plan and Witch Fire damage to more than 80 homes" }
   - { name: "California Office of Historic Preservation, San Diego County landmarks", url: "https://ohp.parks.ca.gov/?page_id=21478", fact: "Landmark No. 982, the historic planned community of Rancho Santa Fe" }
-  - { name: "Rancho Santa Fe Association, Landscape Regulation", url: "https://www.rsfassociation.org/Files/Library/CHAPTER42LANDSCAPEREGULATION.PDF", fact: "the Art Jury keeps continuing jurisdiction over approved landscape plans" }
   - { name: "Rancho Santa Fe Fire Protection District, vegetation management", url: "https://www.ranchosantafefire.gov/vegetation-management", fact: "Ordinance 2022-02, the three defensible space zones, roadway clearance, and the grove and eucalyptus standards" }
   - { name: "County of San Diego Water Efficient Landscape Design Manual, Appendix I", url: "https://www.sandiegocounty.gov/content/dam/sdc/pds/advance/LandscapeOrdinance/Water-Efficient-Landscape-Design-Manual-2020-Appendix-I.pdf", fact: "eucalyptus, pines, pepper trees, acacias and palms listed as undesirable within 50 feet of a structure" }
   - { name: "Cal-IPC plant profile, Eucalyptus globulus", url: "https://www.cal-ipc.org/plants/profile/eucalyptus-globulus-profile/", fact: "blue gum eucalyptus carries a Limited invasive rating" }
@@ -51,9 +50,9 @@ Rancho Santa Fe is an unincorporated community of [6.8 square miles](https://en.
 
 The Santa Fe Railway bought the old land grant in 1906 and planted about 3.5 million blue gum eucalyptus for railroad ties, a venture that failed because the wood proved too soft to hold spikes. Eucalyptus remains common enough that the fire district publishes a separate standard for eucalyptus stands, and the tree carries consequences for any new landscape. The County's landscape manual lists eucalyptus, pines, pepper trees, acacias and palms as [undesirable plants](https://www.sandiegocounty.gov/content/dam/sdc/pds/advance/LandscapeOrdinance/Water-Efficient-Landscape-Design-Manual-2020-Appendix-I.pdf) within 50 feet of a structure, because of peeling bark, oils and heavy litter. Blue gum also carries a [Limited invasive rating](https://www.cal-ipc.org/plants/profile/eucalyptus-globulus-profile/) from Cal-IPC. Existing trees may stay under the County's wording, but only with pruning, thinning, irrigation and litter removal.
 
-### The Covenant and the Art Jury
+### The Covenant and the Association
 
-California lists the historic planned community as [Landmark No. 982](https://ohp.parks.ca.gov/?page_id=21478), noting the single Spanish Colonial Revival theme that architect Lilian Rice supervised in the 1920s. The Rancho Santa Fe Association administers that Covenant today, and its [landscape regulation](https://www.rsfassociation.org/Files/Library/CHAPTER42LANDSCAPEREGULATION.PDF) gives the Art Jury continuing jurisdiction over approved landscape plans. Association review is therefore a separate step from any County permit, and it applies only to lots inside the Covenant boundary. Lots outside it, such as those in the neighboring Fairbanks Ranch gated community, answer to whatever association documents apply there. Quailstone reads the current Association text with the owner before design starts, since this page does not restate its details.
+California lists the historic planned community as [Landmark No. 982](https://ohp.parks.ca.gov/?page_id=21478), noting the single Spanish Colonial Revival theme that architect Lilian Rice supervised in the 1920s. The Rancho Santa Fe Association administers that Covenant today. Any Association review is a separate step from a County permit, and it applies only to lots inside the Covenant boundary. Lots outside it, such as those in the neighboring Fairbanks Ranch gated community, answer to whatever association documents apply there. Quailstone reads the current Association text with the owner before design starts, since this page does not restate its details.
 
 ### Fire district rules, zone by zone
 
@@ -110,9 +109,9 @@ No freeway crosses the community, and the fire district's roadside clearance rul
 
 Countywide published ranges are the nearest guide: the [Staples Landscaping calculator](https://stapleslandscaping.com/cost-calculator/) lists $18 to $34 per square foot for pavers and $8 to $20 for planting and mulch.
 
-### Does the Art Jury review landscaping in Rancho Santa Fe?
+### Does the Association review landscaping in Rancho Santa Fe?
 
-Inside the Covenant, yes. The Association's Chapter 42 landscape regulation gives its Art Jury continuing jurisdiction over approved landscape plans, separate from any County permit.
+Inside the Covenant, which California lists as Historical Landmark 982, the Rancho Santa Fe Association is the body to ask. Any review it requires is separate from a County permit, and its current rules are confirmed with the Association before design starts.
 
 ### Do City of San Diego rules apply in Rancho Santa Fe?
 

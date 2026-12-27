@@ -168,6 +168,14 @@ for (const f of files) {
     info.bold = clone.querySelectorAll('strong,b').length; info.boldPer1000 = +(1000 * info.bold / Math.max(1, wc)).toFixed(1);
     info.li = clone.querySelectorAll('li').length; info.ol = clone.querySelectorAll('ol').length;
 
+    // Neutral wording: the brand arranges work and publishes this site; it never performs the work.
+    const ALLOWED_AFTER_BRAND = new Set(['arranges', 'arranged', 'arrange', 'publishes', 'published', 'publish', 'takes', 'website', 'guide', 'page', 'site', 'and', 'or', 'is', 'in', 'at', 'on', 'by', 'for', 'to', 'with', 'from', 'through', 'does', 'cannot', 'may', 'tool', 'calculator', 'quiz', 'checklist']);
+    const whole = bodyText + ' ' + lead;
+    const bad = [...whole.matchAll(/Quailstone(?: Landscaping)?(?:['’]s)?\s+([A-Za-z]+)/g)].map((m) => m[1]).filter((w) => w !== 'Landscaping' && !ALLOWED_AFTER_BRAND.has(w.toLowerCase()));
+    if (bad.length) fail(`brand used as the one doing the work (${bad.length}): Quailstone … ${[...new Set(bad)].slice(0, 6).join(', ')}`);
+    const fp = whole.match(/\b(we|our|us)\b/gi);
+    if (fp) fail(`first person in body copy (${fp.length}): ${[...new Set(fp.map((x) => x.toLowerCase()))].join(', ')}`);
+
     // First paragraph
     const lw = words(lead).length;
     info.leadWords = lw;
@@ -260,6 +268,31 @@ for (const r of report.sort((a, b) => a.url.localeCompare(b.url))) {
   if (verbose || r.fails.length) { if (Object.keys(r.info).length) console.log('     ', JSON.stringify(r.info)); for (const m of r.fails) console.log('      -', m); }
 }
 console.log(`\n${report.length} pages checked, ${failed} with failures, ${brokenTotal} broken internal links${allowUnbuilt ? ' (links to unbuilt pages tolerated: --allow-unbuilt)' : ''}`);
+// ---- Site-wide checks
+const site = [];
+const smFiles = fs.readdirSync(DIST).filter((f) => /^sitemap-\d+\.xml$/.test(f));
+const smUrls = new Set(smFiles.flatMap((f) => [...fs.readFileSync(path.join(DIST, f), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname)));
+const built = [...all].filter((u) => u !== '/404.html');
+for (const u of built) if (!smUrls.has(u)) site.push(`page missing from sitemap: ${u}`);
+for (const u of smUrls) if (!all.has(u)) site.push(`sitemap lists a page that is not built: ${u}`);
+const robots = fs.existsSync(path.join(DIST, 'robots.txt')) ? fs.readFileSync(path.join(DIST, 'robots.txt'), 'utf8') : '';
+const smLine = robots.match(/^Sitemap:\s*(\S+)/m)?.[1];
+if (!smLine || !fs.existsSync(path.join(DIST, new URL(smLine).pathname))) site.push('robots.txt Sitemap line does not point at a file in the build');
+if (/^Disallow:\s*\/\S*/m.test(robots)) site.push('robots.txt disallows a path');
+for (const u of built) { const md = u === '/' ? 'index.md' : u.replace(/\/$/, '') + '.md'; if (!fs.existsSync(path.join(DIST, md))) site.push(`markdown mirror missing: ${md}`); }
+for (const f of ['llms.txt', 'llms-full.txt', '_headers', '.htaccess', 'agent-ready-webmcp.js', 'favicon.svg', 'favicon-32x32.png', 'favicon-16x16.png', 'apple-touch-icon.png', 'site.webmanifest', 'og-default.jpg', '.well-known/api-catalog', '.well-known/agent-card.json', '.well-known/agent-skills/index.json', '.well-known/mcp/server-card.json']) if (!fs.existsSync(path.join(DIST, f))) site.push(`missing file: ${f}`);
+if (fs.existsSync(path.join(DIST, 'site.webmanifest'))) for (const i of JSON.parse(fs.readFileSync(path.join(DIST, 'site.webmanifest'), 'utf8')).icons) if (!fs.existsSync(path.join(DIST, i.src))) site.push(`manifest icon missing: ${i.src}`);
+// noindex may appear for *.md only
+const hdr = fs.existsSync(path.join(DIST, '_headers')) ? fs.readFileSync(path.join(DIST, '_headers'), 'utf8') : '';
+const blocks = hdr.split(/\n(?=\S)/).filter((b) => /X-Robots-Tag:\s*noindex/i.test(b));
+for (const b of blocks) { const pat = b.split('\n')[0].trim(); if (!/\.md$/.test(pat) && !/pages\.dev/.test(pat)) site.push(`_headers applies noindex to "${pat}" (allowed for *.md and the pages.dev preview host only)`); }
+// every referenced local image exists
+for (const f of files) for (const m of fs.readFileSync(f, 'utf8').matchAll(/(?:src|href)="(\/(?:images|fonts|brand|downloads)\/[^"]+)"/g)) if (!fs.existsSync(path.join(DIST, m[1]))) site.push(`missing asset ${m[1]} referenced by ${path.relative(DIST, f)}`);
+// the old section name must not appear anywhere
+for (const f of files) { const h = fs.readFileSync(f, 'utf8'); if (/\bblog\b/i.test(parse(h).querySelector('body')?.text ?? '') || /href="\/(blog|posts)\//.test(h)) site.push(`old section name (blog or /posts/) in ${path.relative(DIST, f)}`); }
+console.log(`site-wide: ${site.length ? site.length + ' problems' : 'ok'} (${built.length} pages, ${smUrls.size} sitemap URLs)`);
+for (const m of [...new Set(site)].slice(0, 40)) console.log('   -', m);
+if (site.length) failed++;
 const cfg = fs.readFileSync('src/config.ts', 'utf8');
 const pending = (cfg.match(/pending: \[([^\]]*)\]/)?.[1] ?? '').split(',').map((x) => x.trim().replace(/'/g, '')).filter(Boolean);
 if (pending.length) console.log(`LAUNCH BLOCKERS: placeholder inputs still in src/config.ts: ${pending.join(', ')}`);

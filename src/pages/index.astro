@@ -18,12 +18,12 @@ const hero = img.hero;
 const has = (href: string) => [...staticPages.hubs, ...staticPages.tools, ...staticPages.company].some((l) => l.href === href);
 
 const title = `Landscaping and Hardscape in San Diego County | ${site.brand}`;
-const description = `${site.brand} designs, builds and maintains San Diego County yards, with published local price ranges and permit rules explained. {phone}`;
+const description = `${site.brand} arranges landscaping for San Diego County yards, with published local price ranges and permit rules explained. {phone}`;
 
 const ticker = ['MWELO water budgets', 'City of San Diego Landscape Standards', 'CMHA paver base guidance', 'WaterSense controllers', 'Deposits capped at 10% or $1,000 by state law'];
 
 const pains = [
-  { t: 'A water bill in the top tier', p: 'City of San Diego water costs $11.89 per hundred cubic feet above the second tier, and overhead spray on a summer lawn is usually what pushes a household there.' },
+  { t: 'A water bill in the top tier', p: 'City of San Diego water costs $11.89 per hundred cubic feet above the second tier, and a lawn on overhead spray is among the thirstiest parts of a yard.' },
   { t: 'A lawn that is not worth keeping', p: 'The regional rebate starts at $2.00 per square foot for replacing living grass with low-water planting, but only when approval comes before removal.' },
   { t: 'A slope that moves when it rains', p: 'San Diego averages under ten inches of rain a year and summers are dry, so bare banks and blocked drains show their faults in a few storms each winter.' },
   { t: 'A fire-zone deadline', p: 'The City is applying state-mandated Zone Zero rules to the first five feet around buildings in Very High Fire Hazard Severity Zones.' },
@@ -37,7 +37,7 @@ const why = [
 ];
 
 const steps = [
-  { t: 'First call', p: 'A short conversation about the yard, the goal and the address, so the right rules and the right visit are lined up.' },
+  { t: 'First call', p: 'A short conversation about the yard, the goal and the address, so the right rules and the right visit are lined up with the contractor.' },
   { t: 'Site visit', p: 'Areas are measured, soil and slope are checked, water pressure is read and every irrigation valve is run.' },
   { t: 'The work', p: 'Demolition, grading and drainage come first, then hardscape, irrigation, soil preparation, planting and mulch.' },
   { t: 'Completion', p: 'The work is walked against the written scope, the controller is programmed and a watering schedule is handed over.' },
@@ -82,7 +82,7 @@ const sources = [
 <div>
 <p class="eyebrow">{site.brand} · {site.county}</p>
 <h1>Landscaping, Hardscaping and Garden Care</h1>
-<p class="lead"><a href="/">{site.brand}</a> designs, builds and maintains landscaping across San Diego County, where City Landscape Standards put yearly water demand at 40 inches in coastal communities and 57 inches in Rancho Bernardo.</p>
+<p class="lead"><a href="/">{site.brand}</a> arranges landscaping design, construction and upkeep across San Diego County, where City Landscape Standards put yearly water demand at 40 inches in coastal communities and 57 inches in Rancho Bernardo.</p>
 <a class="tel-lg" href={telHref}>{site.phone.display}</a>
 <p class="tel-note">{site.hours.display}</p>
 <ul class="tiles"><li>Serving {site.county}</li><li>Published price ranges</li><li>Line-item written scopes</li><li>Permit and rebate rules checked by address</li></ul>
@@ -95,7 +95,7 @@ const sources = [
 <section class="section"><div class="wrap">
 <p class="eyebrow">Why people call</p>
 <h2>What is going wrong in the yard</h2>
-<p class="section-intro">Four situations account for most landscaping calls in San Diego County, and each one has a rule, a price or a deadline behind it.</p>
+<p class="section-intro">Four situations that send San Diego County homeowners looking for a landscaper, each with a rule, a price or a deadline behind it.</p>
 <div class="grid g4">{pains.map((c, i) => <div class="plain"><p class="num">0{i + 1}</p><h3 class="card-title">{c.t}</h3><p>{c.p}</p></div>)}</div>
 </div></section>
 
@@ -108,7 +108,7 @@ const sources = [
 </div></section>
 
 <section class="section"><div class="wrap">
-<p class="eyebrow">How Quailstone works</p>
+<p class="eyebrow">How the work is run</p>
 <h2>Four things that do not depend on reviews</h2>
 <div class="grid g4" style="margin-top:2rem">{why.map((c) => <div class="plain"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.500"/></svg><h3 class="card-title">{c.t}</h3><p>{c.p}</p></div>)}</div>
 </div></section>

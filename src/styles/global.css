@@ -186,7 +186,7 @@ ul.checks li::before { content: ''; position: absolute; left: .1rem; top: .5em; 
 
 /* Chips */
 .chips { list-style: none; padding: 0; margin: 1rem 0; display: flex; flex-wrap: wrap; gap: .5rem; }
-.chips li { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: .3rem .85rem; font-size: .95rem; }
+.chips li { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: .3rem .85rem; font-size: 1rem; }
 
 /* Long-form prose: scale calibrated to the reference-site study (H2 36/28, H3 26, H4 20, body 18/1.6, 672px measure) */
 .article-cols { display: grid; gap: 3rem; padding-block: 3rem 4rem; }

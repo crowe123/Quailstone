@@ -145,7 +145,7 @@ Phosphorus matters most for root development, so a starter fertilizer carries mo
 
 ### Gophers under a new lawn
 
-Pocket gophers feed on roots, and UC notes that their mounds interfere with mowing and play on a lawn. UC Integrated Pest Management recommends [trapping and underground fencing](https://ipm.ucanr.edu/home-and-landscape/pocket-gophers/) to manage them, and its advice on wire mesh underlay is written for raised beds. Homeowners often ask about wire mesh laid under sod, but UC's page does not recommend it for lawns, so Quailstone presents it as an option with an uncertain return.
+Pocket gophers feed on roots, and UC notes that their mounds interfere with mowing and play on a lawn. UC Integrated Pest Management recommends [trapping and underground fencing](https://ipm.ucanr.edu/home-and-landscape/pocket-gophers/) to manage them, and its advice on wire mesh underlay is written for raised beds. Wire mesh laid under sod is sometimes proposed, but UC's page does not recommend it for lawns, so Quailstone presents it as an option with an uncertain return.
 
 ### Settling the ground
 
@@ -185,7 +185,7 @@ California's Model Water Efficient Landscape Ordinance applies to [new landscape
 
 ### City of San Diego lawn rules
 
-The City applies the same residential limit to covered projects through its [landscape regulations](https://docs.sandiego.gov/municode/MuniCodeChapter14/Ch14Art02Division04.pdf), and its code adds two lawn rules of its own. Lawn bounded by impervious surfaces on two or more sides must measure at least 10 feet in every direction unless it is watered by subsurface or low-volume irrigation. Lawn on a slope whose toe meets hardscape may not be steeper than four to one.
+The City applies the state ordinance's size triggers and water budget to covered projects through its [landscape regulations](https://docs.sandiego.gov/municode/MuniCodeChapter14/Ch14Art02Division04.pdf), and its code adds two lawn rules of its own. Lawn bounded by impervious surfaces on two or more sides must measure at least 10 feet in every direction unless it is watered by subsurface or low-volume irrigation. Lawn on a slope whose toe meets hardscape may not be steeper than four to one.
 
 ### The rebate works the other way
 

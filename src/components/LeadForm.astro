@@ -28,7 +28,7 @@ const services = (await getCollection('services')).filter((e) => e.id).sort((a, 
 <input id={`${id}-phone`} name="phone" type="tel" autocomplete="tel" required={requirePhone} />
 <label for={`${id}-email`}>Email</label>
 <input id={`${id}-email`} name="email" type="email" autocomplete="email" required />
-<label for={`${id}-message`}>What should we know about the yard?</label>
+<label for={`${id}-message`}>Anything to know about the yard?</label>
 <textarea id={`${id}-message`} name="message" rows="4"></textarea>
 <button type="submit">{submit}</button>
 </fieldset>

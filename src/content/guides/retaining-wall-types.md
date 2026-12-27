@@ -81,7 +81,7 @@ Boulder walls are gravity walls, held by the weight of each stone and by leaning
 
 ### Timber
 
-Timber walls resist soil through posts set deep in the ground or through timbers tied back into the slope. The American Wood Protection Association publishes [use categories](https://awpa.com/info/technical/homeowners) for treated wood, and its ground-contact classes begin at UC4A for general use and UC4B for heavy duty. Lumber treated only to an above-ground category is not rated for burial in a wall. LawnStarter gives wood walls a typical life of 20 to 40 years, the shortest of the materials it compares.
+Timber walls resist soil through posts set deep in the ground or through timbers tied back into the slope. The American Wood Protection Association publishes [use categories](https://awpa.com/info/technical/homeowners) for treated wood, and its ground-contact classes begin at UC4A for general use and UC4B for heavy duty. Lumber treated only to an above-ground category is not rated for burial in a wall. LawnStarter gives wood walls a typical life of 20 to 40 years and calls them not the most durable choice.
 
 ### Gabion
 
@@ -97,7 +97,7 @@ The City's bulletin for masonry walls requires a perforated drain pipe at least 
 
 ### Clay and expansive soil
 
-Because clay holds water and swells, it raises the pressure on any wall. The City's prescriptive masonry designs **may not be used to retain expansive soils**, and its bulletin specifies sandy or gravelly backfill. A wall on clay in the City therefore needs a licensed engineer's or architect's design even below 6 feet. One of the first things Quailstone Landscaping checks on a wall site is soil type, together with what sits above the wall.
+Because clay holds water and swells, it raises the pressure on any wall. The City's prescriptive masonry designs **may not be used to retain expansive soils**, and its bulletin specifies sandy or gravelly backfill. A permitted wall that retains expansive soil in the City therefore needs a licensed engineer's or architect's design even below 6 feet. One of the first things Quailstone Landscaping checks on a wall site is soil type, together with what sits above the wall.
 
 ## Height limits, permits and engineering
 

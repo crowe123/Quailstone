@@ -10,6 +10,7 @@ const { serviceLinks, areaLinks, guideLinks, articleLinks } = await getNav();
 <a class="logo" href="/" aria-label={`${site.brand} home`}><Mark size={40} /><span class="wordmark"><b>{site.shortBrand}</b><i>Landscaping</i></span></a>
 <address>{site.brand}<br />{fullAddress && <>{fullAddress}<br /></>}<a href={telHref}>{site.phone.display}</a>{site.email && <><br /><a href={`mailto:${site.email}`}>{site.email}</a></>}<br />{site.hours.display}</address>
 <p>Serving {site.serviceArea}.</p>
+<p>{site.disclosure}</p>
 {site.license && <p>CSLB license {site.license}</p>}
 </div>
 {serviceLinks.length > 0 && <div><p class="col-title">Services</p><ul>{serviceLinks.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul></div>}

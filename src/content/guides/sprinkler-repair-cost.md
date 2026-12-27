@@ -95,7 +95,7 @@ San Diego homeowners pay for delay twice, once on the water bill and once under 
 
 ### The water bill
 
-EPA WaterSense estimates that an irrigation leak one thirty-second of an inch across, about the thickness of a dime, [wastes about 6,300 gallons a month](https://www.epa.gov/watersense/fix-leak-week). The City of San Diego bills single-family water in [three tiers](https://www.sandiego.gov/public-utilities/customer-support/water-billing-rates), and the highest tier costs well over a third more than the lowest. Wasted water is billed at whichever tier the household has reached, so a leak in a high-use summer month is charged at the upper rates. **A small leak left for a season can cost about as much as the repair that would have stopped it.**
+EPA WaterSense estimates that an irrigation leak one thirty-second of an inch across, about the thickness of a dime, [wastes about 6,300 gallons a month](https://www.epa.gov/watersense/fix-leak-week). The City of San Diego bills single-family water in [three tiers](https://www.sandiego.gov/public-utilities/customer-support/water-billing-rates), and the highest tier costs well over a third more than the lowest. Wasted water is billed at whichever tier the household has reached, so a leak in a high-use summer month is charged at the upper rates. **By this page's arithmetic on those figures, a small leak left for a season can cost about as much as the repair that would have stopped it.**
 
 ### The City's leak rule
 

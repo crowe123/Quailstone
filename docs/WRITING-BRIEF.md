@@ -16,11 +16,22 @@ Quailstone Landscaping is a new site with **no operating history**. It has no re
 - Never say or imply Quailstone is licensed, bonded, insured, certified or a member of anything. You may explain the licensing rules as rules. Do not list "CSLB C-27" under `standards`.
 - Never present a third-party price as Quailstone's price. Every price names its source in the same sentence or the same list row, and the opening paragraph carries no third-party prices at all.
 - No testimonials, ratings, review counts, customer stories, job counts or sample reviews in any form.
-- Describe Quailstone's process as what the service consists of ("Quailstone measures each bed"), not as a track record. No time promises ("within a week", "about an hour").
+- Describe the process as what the service consists of ("The site visit measures each bed"), never as a track record and never with Quailstone as the one doing it (see the next section). No time promises ("within a week", "about an hour").
 - No "free estimate", "free quote", "free consultation". No booking or scheduling offers. No urgency pressure, superiority claims, "best", "premier", "leverage", "unlock", "game-changer".
 - No "we tested" or "we measured". No visible publication or update dates, no "updated", no "at the time of writing", no "as of 2026". (Years inside a law's schedule, such as a 2027 deadline, are fine.)
 - The phone number never appears in body copy. Use the `{phone}` token at the end of the `description` and the `[[phone]]` slot where a guide's "Bottom line" needs it.
 - American spelling: license, program, labor, specialized, neighbor.
+
+## Who does the work: neutral wording (owner's decision)
+
+This is a lead-generation site. The landscaping work is carried out by an independent local contractor, not by a company called Quailstone Landscaping. So the copy must never say or imply that Quailstone performs, designs, builds, installs, measures, tests, prices or maintains anything.
+
+- Describe the service and the method without an actor, or with the trade as the actor: "The site visit measures each bed", "Paver installation starts with excavation", "A crew compacts the base in lifts", "The written scope lists quantities". Not "Quailstone measures…", not "we", "our crew", "our process".
+- The brand name still appears in the `lead` (linked to `/`), and its verb there is **arranges**: "<a href="/">Quailstone Landscaping</a> arranges paver installation across San Diego County, …". Elsewhere the brand may only: arrange work, take enquiries, publish this site, its guides, its price ranges and its tools. Allowed forms: "Quailstone Landscaping arranges…", "arranged through Quailstone Landscaping", "Quailstone Landscaping publishes…", "this Quailstone Landscaping guide".
+- No first person anywhere in body copy: no "we", "us", "our".
+- Do not describe a process as Quailstone's ("How Quailstone handles a La Jolla job" becomes "How a La Jolla job runs"). Process steps are written in the passive or with the crew or contractor as actor.
+- Do not replace the brand with a claim about the contractor either: nothing about the contractor being licensed, insured, experienced or vetted. Licensing rules are explained as rules.
+- The `prompt` line stays a plain call line ("Pavers in San Diego: call Quailstone Landscaping.").
 
 ## Facts and sources
 
@@ -72,7 +83,7 @@ Supporting pages (long-tail services, areas, other guides, articles):
 
 - Long-tail service 1,000–1,500 words; primary area 1,250–1,400; secondary area and town 1,000–1,200; guide 1,000–2,000; article 1,000–2,000. Never under 1,000.
 - External links to at least five different sites, in the text.
-- Area pages: 40–60% of the content must be specific to that place and tied to landscaping (soil, water demand, slope, fire rules, coastal rules, housing era). Never claim jobs that did not happen. Include `[[chips:neighborhoods]]`, `[[chips:landmarks]]`, the localized process H2 ("How Quailstone handles a {Place} job"), five question headings including one local price question, and one H2 or H3 containing "landscaping {place}".
+- Area pages: 40–60% of the content must be specific to that place and tied to landscaping (soil, water demand, slope, fire rules, coastal rules, housing era). Never claim jobs that did not happen. Include `[[chips:neighborhoods]]`, `[[chips:landmarks]]`, the localized process H2, five question headings including one local price question, and one H2 or H3 containing "landscaping {place}". The localized process H2 is worded "How a {Place} job runs".
 - Guides: breadcrumbed under `parentService`; a "Bottom line" section with the `[[phone]]` slot; three question headings; trade-offs and which option fits which situation.
 - Articles: never target a money term; link to their `moneyPage`; 5+ external sites.
 

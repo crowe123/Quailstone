@@ -15,7 +15,7 @@ const card = (a: any) => (images as any)[`areas/${a.id}`]?.card;
 <Breadcrumbs trail={[{ label: 'Service Areas' }]} />
 <p class="eyebrow" style="margin-top:1.75rem">{site.county}</p>
 <h1>Service Areas</h1>
-<p class="lead"><a href="/">{site.brand}</a> serves {site.serviceArea}, where the City's Landscape Standards put yearly water demand at 40 inches in coastal communities and 57 inches in Rancho Bernardo, so each area page covers what is different there.</p>
+<p class="lead"><a href="/">{site.brand}</a> arranges landscaping across {site.serviceArea}, where the City's Landscape Standards put yearly water demand at 40 inches in coastal communities and 57 inches in Rancho Bernardo, so each area page covers what is different there.</p>
 <a class="tel-lg" href={telHref}>{site.phone.display}</a>
 </div>
 {groups.map(([tier, label], gi) => { const list = areas.filter((a) => a.data.tier === tier); return list.length > 0 && (

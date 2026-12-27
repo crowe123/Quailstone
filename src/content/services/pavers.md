@@ -238,7 +238,7 @@ Timing depends on area, access and demolition, and a patio is shorter work than 
 
 ### How much do pavers cost in San Diego?
 
-Published San Diego contractor figures run $18 to $35 per square foot installed. Area, access, demolition and base depth set where a project falls, and driveways cost more than patios.
+Staples Landscaping and Install-It-Direct publish San Diego figures that run $18 to $35 per square foot installed. Area, access, demolition and base depth set where a project falls, and driveways cost more than patios.
 
 ### Do I need a permit for a paver patio in San Diego?
 

@@ -265,7 +265,7 @@ Timing depends far more on permits than on construction, and a low garden wall w
 
 ### How much does a retaining wall cost in San Diego?
 
-Published San Diego contractor figures run $45 to $136 per square foot of wall face. Height, access, drainage and engineering decide where a wall falls in that range.
+Staples Landscaping and Install-It-Direct publish San Diego figures that run $45 to $136 per square foot of wall face. Height, access, drainage and engineering decide where a wall falls in that range.
 
 ### Do I need a permit for a retaining wall in San Diego?
 

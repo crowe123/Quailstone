@@ -69,7 +69,7 @@ const get = (u) => pages.find((p) => p.url === u);
 
 const llms = `# ${site.brand}
 
-> ${site.brand} designs, builds and maintains residential landscaping in ${site.area}: design, hardscape, retaining walls, irrigation, planting, lawns, artificial turf, drainage, lighting and garden care. Work follows California's Model Water Efficient Landscape Ordinance and the City of San Diego Landscape Standards. Prices published on the site are third-party San Diego County ranges with the source named beside each figure.
+> ${site.brand} arranges residential landscaping in ${site.area}: design, hardscape, retaining walls, irrigation, planting, lawns, artificial turf, drainage, lighting and garden care. The work is carried out by an independent local landscape contractor. Work follows California's Model Water Efficient Landscape Ordinance and the City of San Diego Landscape Standards. Prices published on the site are third-party San Diego County ranges with the source named beside each figure.
 
 - Phone: ${site.phone}
 ${site.email ? `- Email: ${site.email}\n` : ''}${address ? `- Address: ${address}\n` : ''}- Hours: ${site.hours}

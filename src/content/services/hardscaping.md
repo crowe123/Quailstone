@@ -259,7 +259,7 @@ Timing depends on the mix of items and on permit review, and concrete adds waiti
 
 ### How much does hardscaping cost in San Diego?
 
-One San Diego contractor's calculator lists concrete flatwork at $12 to $26 per square foot and flagstone higher. Walls, kitchens, fire features and covers are priced per foot or per item.
+Staples Landscaping's calculator lists concrete flatwork at $12 to $26 per square foot and flagstone higher. Walls, kitchens, fire features and covers are priced per foot or per item.
 
 ### Do I need a permit for a patio cover in San Diego?
 

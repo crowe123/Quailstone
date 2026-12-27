@@ -3,11 +3,11 @@ order: 1
 parentService: landscaping
 badge: Cost Guide
 title: "How Much Does Landscaping Cost in San Diego? Prices by Job Type"
-description: "San Diego landscaping cost by job: pavers $20 to $35 per sq ft, turf $12 to $22, planting $8 to $20, what moves a bid, and the turf rebate. {phone}"
+description: "Published San Diego landscaping cost by job: pavers $20 to $35 per sq ft, turf $12 to $22, planting $8 to $20, what moves a bid, the turf rebate. {phone}"
 h1: Landscaping Cost
 searchPhrase: how much does landscaping cost in san diego
 entity: landscaping cost
-lead: '<a href="/">Quailstone Landscaping</a> puts landscaping cost in San Diego at $20 to $35 per square foot for pavers and well under that for planting, using published local contractor figures, before the regional turf rebate of $2.00 per square foot.'
+lead: '<a href="/">Quailstone Landscaping</a> explains landscaping cost in San Diego from published local contractor figures and two checkable rules: SoCal Water$mart lists a turf rebate of $2.00 per square foot, and the Contractors State License Board requires a license for landscaping jobs of $1,000 or more.'
 prompt: "For a written, line-item price on a San Diego yard, call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 siblings: []

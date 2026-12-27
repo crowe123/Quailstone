@@ -30,6 +30,10 @@ export const site = {
   // PLACEHOLDER — confirm with the tenant.
   hours: { display: 'Monday to Saturday, 7 a.m. to 6 p.m.', schema: 'Mo-Sa 07:00-18:00' },
 
+  // Who does the work. This is a lead-generation site: the brand arranges the work and an
+  // independent local contractor carries it out. Shown in the footer and on the About page.
+  disclosure: 'Quailstone Landscaping arranges landscaping work in San Diego County. The work itself is carried out by an independent local landscape contractor.',
+
   city: 'San Diego',
   county: 'San Diego County',
   state: 'California',

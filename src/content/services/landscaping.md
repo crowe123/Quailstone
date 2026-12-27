@@ -158,9 +158,9 @@ Landscaping prices in San Diego County are set by area, access and materials, an
 ### Typical price ranges
 
 <dl class="specs">
-<div><dt>Planting and mulch</dt><dd><strong>$8 to $20 per square foot</strong>, covering soil preparation, plants and mulch, from <a href="https://stapleslandscaping.com/cost-calculator/">a San Diego contractor's published cost calculator</a></dd></div>
-<div><dt>Backyard remodel with hardscape</dt><dd>$39,000 to $77,000 for the middle half of backyard projects in the same contract data, from a firm with a high project minimum</dd></div>
-<div><dt>Interlocking pavers</dt><dd>$20 to $35 per square foot installed, from <a href="https://www.installitdirect.com/pricing/">one San Diego County contractor's published contract data</a>, which skews toward larger projects</dd></div>
+<div><dt>Planting and mulch</dt><dd><strong>$8 to $20 per square foot</strong>, covering soil preparation, plants and mulch, from <a href="https://stapleslandscaping.com/cost-calculator/">Staples Landscaping's published cost calculator</a></dd></div>
+<div><dt>Backyard remodel with hardscape</dt><dd>$39,000 to $77,000 for the middle half of backyard projects in Install-It-Direct's published contract data, from a firm with a high project minimum</dd></div>
+<div><dt>Interlocking pavers</dt><dd>$20 to $35 per square foot installed, from <a href="https://www.installitdirect.com/pricing/">Install-It-Direct's published contract data</a>, which skews toward larger projects</dd></div>
 <div><dt>Artificial turf</dt><dd><strong>$7 to $23 per square foot</strong> installed, from the same contract data</dd></div>
 <div><dt>Mowing visit</dt><dd>About $49, the average booked price <a href="https://www.lawnstarter.com/san-diego-ca-lawn-care">LawnStarter reports for San Diego</a></dd></div>
 </dl>
@@ -269,7 +269,7 @@ Timing depends on scope and on permit review, and establishment matters as much 
 
 ### How much does landscaping cost in San Diego?
 
-Published San Diego figures run $20 to $35 per square foot for pavers, with planting and mulch priced well below that. Area, site access and materials set the total for a given yard.
+Install-It-Direct's published San Diego contracts run $20 to $35 per square foot for pavers, with planting and mulch priced well below that. Area, site access and materials set the total for a given yard.
 
 ### Do I need a permit for landscaping in San Diego?
 

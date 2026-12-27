@@ -61,7 +61,7 @@ California sets a dollar figure below which small jobs are exempt from licensing
 
 ### What AB 2622 changed
 
-AB 2622 raised the minor work exemption from $500 to $1,000 at the start of 2025, according to the [CSLB bulletin](https://www.cslb.ca.gov/Resources/IndustryBulletins/2024/AB%202622%20Implementation.FINAL.pdf) that announced the change. CSLB now states that **any landscaping project valued at $1,000 or more in combined labor and materials requires a state contractor license**. The figure counts labor and materials together, so a homeowner who buys the plants separately does not bring a larger job under the line.
+AB 2622 raised the minor work exemption from $500 to $1,000 on January 1, 2025, according to the [CSLB bulletin](https://www.cslb.ca.gov/Resources/IndustryBulletins/2024/AB%202622%20Implementation.FINAL.pdf) that announced the change. CSLB now states that **any landscaping project valued at $1,000 or more in combined labor and materials requires a state contractor license**. The figure counts labor and materials together, so a homeowner who buys the plants separately does not bring a larger job under the line.
 
 ### Two conditions that cancel the exemption
 

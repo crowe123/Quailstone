@@ -119,7 +119,7 @@ The City of San Diego publishes a reference evapotranspiration figure for each c
 
 ### Fire zones
 
-The City of San Diego is applying the state-mandated [Zone Zero](https://www.sandiego.gov/sites/default/files/2026-05/2026-2-12-state-mandated-zone-zero-requirements-set-to-go-into-effect-to-build-wildfire-resilience.pdf) rules to the first five feet around structures in Very High Fire Hazard Severity Zones. Mulch and other combustible material are kept out of that strip, and concrete, gravel, pavers or bare soil take their place. Designs for canyon-rim lots are drawn with that band shown as a separate area, since foundation planting is the first thing most homeowners ask for. [Zone Zero landscaping](/services/zone-0-landscaping/) covers the retrofit of existing yards.
+The City of San Diego is applying the state-mandated [Zone Zero](https://www.sandiego.gov/sites/default/files/2026-05/2026-2-12-state-mandated-zone-zero-requirements-set-to-go-into-effect-to-build-wildfire-resilience.pdf) rules to the first five feet around structures in Very High Fire Hazard Severity Zones. Mulch and other combustible material are kept out of that strip, and concrete, gravel, pavers or bare soil take their place. Designs for canyon-rim lots are drawn with that band shown as a separate area, because conventional foundation planting falls inside it. [Zone Zero landscaping](/services/zone-0-landscaping/) covers the retrofit of existing yards.
 
 ### Walls and grading
 
@@ -262,7 +262,7 @@ Timing depends on the number of sheets and on outside review, and neither is ful
 
 ### How much does landscape design cost in San Diego?
 
-One San Diego contractor publishes a design phase of $2,500 to $9,500, credited toward the build. Fees elsewhere are set by the hour, by the plan or as a share of construction cost.
+Staples Landscaping publishes a design phase of $2,500 to $9,500, credited toward the build. Fees elsewhere are set by the hour, by the plan or as a share of construction cost.
 
 ### Do I need a landscape architect for a residential yard?
 
@@ -278,4 +278,4 @@ An association may review a design, but Civil Code section 4735 voids any rule t
 
 ### How long does a landscape design take?
 
-Length depends on scope and outside review. One San Diego design-build firm counts 5 to 7 weeks for the visit, the design and the price on its own projects.
+Length depends on scope and outside review. Install-It-Direct counts 5 to 7 weeks for the visit, the design and the price on its own projects.

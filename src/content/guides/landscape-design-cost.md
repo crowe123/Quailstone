@@ -7,7 +7,7 @@ description: "Landscape design cost explained: national fees of $2,200 to $6,180
 h1: Landscape Design Cost
 searchPhrase: landscape design cost san diego
 entity: landscape design cost
-lead: '<a href="/">Quailstone Landscaping</a> ties landscape design cost to two state rules: California''s water-efficient landscape ordinance covers new landscapes of 500 square feet or more, and the Landscape Architects Technical Committee bars unlicensed designers from preparing grading or drainage plans.'
+lead: '<a href="/">Quailstone Landscaping</a> ties landscape design cost to two state rules: California''s water-efficient landscape ordinance covers new landscapes of 500 square feet or more, and the Landscape Architects Technical Committee states that unlicensed designers may not prepare grading or drainage plans.'
 prompt: "For landscape design in San Diego, call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 siblings:

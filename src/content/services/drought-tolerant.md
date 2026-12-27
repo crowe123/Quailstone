@@ -170,7 +170,7 @@ Drought-tolerant projects are priced by area and by the parts involved, and few 
 ### Published price sources
 
 <dl class="specs">
-<div><dt>Planting and mulch</dt><dd><strong>$8 to $20 per square foot</strong>, covering soil preparation, plants, mulch and initial establishment, from <a href="https://stapleslandscaping.com/cost-calculator">a San Diego contractor's published cost calculator</a></dd></div>
+<div><dt>Planting and mulch</dt><dd><strong>$8 to $20 per square foot</strong>, covering soil preparation, plants, mulch and initial establishment, from <a href="https://stapleslandscaping.com/cost-calculator">Staples Landscaping's published cost calculator</a></dd></div>
 <div><dt>New drip zones</dt><dd>$3 to $6 per square foot covered, including valves, mainline and a smart controller, from the same calculator</dd></div>
 <div><dt>Lawn demolition and haul-off</dt><dd>Three to nine dollars per square foot removed, from the same calculator</dd></div>
 <div><dt>Xeriscaping, national</dt><dd>$5 to $20 per square foot, a <a href="https://www.lawnstarter.com/blog/cost/xeriscaping-price/">national range published by LawnStarter</a>, not a San Diego figure</dd></div>
@@ -220,7 +220,7 @@ The City of San Diego is applying the state's [Zone Zero requirements](https://w
 
 **Artificial turf is a different product.** Synthetic grass is excluded from the turf rebate, and [artificial turf](/services/artificial-turf/) has its own page and trade-offs.
 
-**A dead lawn can cost the rebate.** The Water Authority requires living grass, so letting a lawn die before applying removes the payment.
+**A dead lawn can cost the rebate.** The Water Authority's flyer requires living grass, so letting a lawn die before applying removes the payment.
 
 ## How a drought-tolerant conversion runs
 
@@ -241,7 +241,7 @@ Planting dates matter more than construction dates on this kind of project. Wher
 
 ### How much does drought-tolerant landscaping cost in San Diego?
 
-One San Diego contractor publishes $8 to $20 per square foot for planting and mulch, with demolition and new drip zones priced separately. No verified local source prices a complete conversion as a single figure.
+Staples Landscaping publishes $8 to $20 per square foot for planting and mulch, with demolition and new drip zones priced separately. No verified local source prices a complete conversion as a single figure.
 
 ### Does a drought-tolerant garden still need irrigation?
 

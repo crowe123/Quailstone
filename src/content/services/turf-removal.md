@@ -119,7 +119,7 @@ The regional rebate pays for replacing living grass, and its sequence is strict.
 
 ### Timing traps
 
-SoCal Water$mart states that [funds must be reserved before the project starts](https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/), and its [program FAQs](https://socalwatersmart.com/en/residential/rebates/program-faqs/turf-replacement-program-faqs/) say a request made after work has begun will be denied. The Water Authority requires **living grass**, so a lawn left to die before the application is no longer eligible. The measured area cannot be increased after approval, which makes the first measurement the one that sets the payment. Slow methods carry their own risk, because eight months of sheet mulching over bermudagrass does not fit inside a 180-day window. SoCal Water$mart accepts **one application per fiscal year**, running July through June, so front and back yards are often split across two years. Existing trees that stay in the converted area count toward the plant total.
+SoCal Water$mart states that [funds must be reserved before the project starts](https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/), and its [program FAQs](https://socalwatersmart.com/en/residential/rebates/program-faqs/turf-replacement-program-faqs/) say a request made after work has begun will be denied. The Water Authority's rebate flyer says the grass must be **living**, so a lawn left to die before the application is no longer eligible. The measured area cannot be increased after approval, which makes the first measurement the one that sets the payment. Slow methods carry their own risk, because eight months of sheet mulching over bermudagrass does not fit inside a 180-day window. SoCal Water$mart accepts **one application per fiscal year**, running July through June, so front and back yards are often split across two years. Existing trees that stay in the converted area count toward the plant total.
 
 ### Addresses outside the regional program
 
@@ -153,7 +153,7 @@ UC Master Gardeners give 1 to 3 months for cool-season grass and at least 3 to 8
 
 ### How much does turf removal cost in San Diego?
 
-One San Diego contractor publishes $3 to $9 per square foot for demolition and haul-off, while sheet mulching costs less in disposal but more in time.
+Staples Landscaping's calculator lists $3 to $9 per square foot for demolition and haul-off, while sheet mulching costs less in disposal but more in time.
 
 ### Does solarization work on the coast?
 

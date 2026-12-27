@@ -74,7 +74,7 @@ San Diego Municipal Code [section 67.3803](https://docs.sandiego.gov/municode/Mu
 
 ### Hand watering and drip at home
 
-City code gives the hand-held hose and drip exception to nursery and commercial growers, and the residential text does not repeat it. Homeowners who water pots by hand at noon are therefore outside the wording of the rule. Drip systems lose less water to wind and evaporation than spray, yet the hours apply to them as well. Daytime testing of sprinklers is allowed, because repair of an irrigation system with an operator present is on the list.
+City code gives the hand-held hose and drip exception to nursery and commercial growers, and the residential text does not repeat it. Homeowners who water pots by hand at noon are therefore outside the wording of that exception. Drip systems lose less water to wind and evaporation than spray, yet the hours apply to them as well. Daytime testing of sprinklers is allowed, because repair of an irrigation system with an operator present is on the list.
 
 ## Rain, runoff and leaks in practice
 

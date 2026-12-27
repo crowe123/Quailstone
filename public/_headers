@@ -43,3 +43,10 @@
 
 /*.html
   Cache-Control: public, max-age=300, must-revalidate
+
+# The pages.dev preview address must never be indexed; only the real domain should rank.
+https://quailstone-landscaping.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:branch.quailstone-landscaping.pages.dev/*
+  X-Robots-Tag: noindex

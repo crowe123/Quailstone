@@ -2233,6 +2233,26 @@
    }
   ]
  },
+ "articles/garden-events": {
+  "inline": [
+   {
+    "src": "/images/services/young-toyon-and-manzanita-shrubs-planted-in-basins-on-a-slope-with-mulch.webp",
+    "srcset": "/images/services/young-toyon-and-manzanita-shrubs-planted-in-basins-on-a-slope-with-mulch-640.webp 640w, /images/services/young-toyon-and-manzanita-shrubs-planted-in-basins-on-a-slope-with-mulch.webp 960w",
+    "width": 960,
+    "height": 640,
+    "alt": "Young toyon and manzanita shrubs planted in basins on a slope with mulch",
+    "caption": "Example image: young toyon and manzanita shrubs planted in basins on a slope with mulch."
+   },
+   {
+    "src": "/images/services/hummingbird-at-red-california-fuchsia-flowers.webp",
+    "srcset": "/images/services/hummingbird-at-red-california-fuchsia-flowers-640.webp 640w, /images/services/hummingbird-at-red-california-fuchsia-flowers.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Hummingbird feeding at red tubular flowers in a garden",
+    "caption": "Example image: hummingbird feeding at red tubular flowers in a garden."
+   }
+  ]
+ },
  "articles/paver-patio-job": {
   "inline": [
    {
@@ -2290,6 +2310,26 @@
     "height": 768,
     "alt": "Cardboard sheet mulching covered with wood chips over a former lawn",
     "caption": "Example image: cardboard sheet mulching covered with wood chips over a former lawn."
+   }
+  ]
+ },
+ "articles/water-classes": {
+  "inline": [
+   {
+    "src": "/images/services/front-yard-converted-to-low-water-planting-with-boulders-gravel-and-flowering.webp",
+    "srcset": "/images/services/front-yard-converted-to-low-water-planting-with-boulders-gravel-and-flowering-640.webp 640w, /images/services/front-yard-converted-to-low-water-planting-with-boulders-gravel-and-flowering.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Front yard converted to low-water planting with boulders, gravel and flowering perennials",
+    "caption": "Example “after” image: front yard converted to low-water planting with boulders, gravel and flowering perennials."
+   },
+   {
+    "src": "/images/services/drip-irrigation-line-with-emitters-running-to-newly-planted-lavender.webp",
+    "srcset": "/images/services/drip-irrigation-line-with-emitters-running-to-newly-planted-lavender-640.webp 640w, /images/services/drip-irrigation-line-with-emitters-running-to-newly-planted-lavender.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Drip irrigation line with emitters running to newly planted lavender",
+    "caption": "Example image: drip irrigation line with emitters running to newly planted lavender."
    }
   ]
  },

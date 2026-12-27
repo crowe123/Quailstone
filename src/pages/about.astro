@@ -11,13 +11,14 @@ const sources = [
   { name: 'Concrete Masonry and Hardscapes Association', url: 'https://www.cmha.org/', fact: 'installation guidance for interlocking concrete pavers' },
 ];
 ---
-<Simple title={`About ${site.brand}: How the Work Is Done`} description={`What ${site.brand} does, the standards the work follows, where it works in San Diego County and how pricing is handled. {phone}`} path="/about/" h1={`About ${site.brand}`} eyebrow="The work, not a backstory" trail={[{ label: 'About' }]} prompt={`Landscaping in ${site.city}: call ${site.brand}.`}>
-<p slot="lead" class="lead"><a href="/">{site.brand}</a> designs, builds and maintains residential landscaping in {site.county}, working to California's water-efficient landscape ordinance and the City of San Diego's Landscape Standards.</p>
+<Simple title={`About ${site.brand}: How the Work Is Done`} description={`What ${site.brand} does, the standards the work follows, where it works in San Diego County and how pricing is handled. {phone}`} path="/about/" h1={`About ${site.brand}`} eyebrow="How this site and the work fit together" trail={[{ label: 'About' }]} prompt={`Landscaping in ${site.city}: call ${site.brand}.`}>
+<p slot="lead" class="lead"><a href="/">{site.brand}</a> arranges residential landscaping in {site.county}, with the work done to California's water-efficient landscape ordinance and, inside the City, to the City of San Diego's Landscape Standards.</p>
 <section class="section sand" style="padding-top:2.5rem"><div class="wrap"><div class="prose">
-<h2>What the company does</h2>
-<p>{site.brand} takes on the trades that make up a residential landscape: design, hardscape, retaining walls, irrigation, planting, lawns, artificial turf, drainage, lighting and routine garden care. Each service has its own page with the method, the rules that apply and published price ranges.</p>
+<h2>What {site.brand} does</h2>
+<p>{site.disclosure} An enquiry made by phone or through this site is passed to that contractor, who visits, prices and does the work.</p>
+<p>The services arranged cover the trades that make up a residential landscape: design, hardscape, retaining walls, irrigation, planting, lawns, artificial turf, drainage, lighting and routine garden care. Each service has its own page with the method, the rules that apply and published price ranges.</p>
 <h2>The standards the work follows</h2>
-<p>Planting and irrigation follow California's <a href="https://www.law.cornell.edu/regulations/california/23-CCR-492">Model Water Efficient Landscape Ordinance</a>, which sets rules for compost, mulch depth, irrigation controllers and the share of a yard that may be lawn. Water demand is taken from the City of San Diego's <a href="https://www.sandiego.gov/sites/default/files/dsdldc_landscapestandards_2016-04-05.pdf">Landscape Standards</a>, which assign each community a yearly figure. Paver work follows the installation guidance published by the <a href="https://www.cmha.org/">Concrete Masonry and Hardscapes Association</a>.</p>
+<p>Planting and irrigation follow California's <a href="https://www.law.cornell.edu/regulations/california/23-CCR-492">Model Water Efficient Landscape Ordinance</a>, which sets rules for compost, mulch depth, irrigation controllers and the share of a yard that may be lawn. Inside the City of San Diego, water demand is taken from the City's <a href="https://www.sandiego.gov/sites/default/files/dsdldc_landscapestandards_2016-04-05.pdf">Landscape Standards</a>, which assign each community a yearly figure; other cities and the County publish their own. Paver work follows the installation guidance published by the <a href="https://www.cmha.org/">Concrete Masonry and Hardscapes Association</a>.</p>
 <h2>How a project runs</h2>
 <ol>
 <li>A first conversation about the yard, the goal and the address</li>
@@ -27,7 +28,7 @@ const sources = [
 <li>A walk-through against the scope and a written watering schedule</li>
 </ol>
 <h2>How pricing is handled</h2>
-<p>Prices on this site are published San Diego County ranges with the source named beside each figure. A written scope after a site visit lists quantities line by line, so that it can be compared with another bid. California limits the down payment on home improvement work, a rule the <a href="https://www.cslb.ca.gov/Resources/GuidesAndPublications/Fast_Facts-Landscaping_2025.pdf">Contractors State License Board</a> publishes for consumers.</p>
+<p>Prices on this site are published San Diego County ranges with the source named beside each figure; they are not the contractor's prices. A written scope after a site visit lists quantities line by line, so that it can be compared with another bid. California limits the down payment on home improvement work, a rule the <a href="https://www.cslb.ca.gov/Resources/GuidesAndPublications/Fast_Facts-Landscaping_2025.pdf">Contractors State License Board</a> publishes for consumers.</p>
 <h2>Where it works</h2>
 <p>The service area is {site.serviceArea}. Rules for permits, watering and fire-zone clearance differ between the City of San Diego, the county's other cities and unincorporated land, so the address decides which apply. The <a href="/areas/">service areas</a> pages cover the differences.</p>
 <h2>How to reach a person</h2>
