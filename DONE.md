@@ -9,7 +9,7 @@
 | 4 Images | done, shown at Gate 4 | 136 photos (GPT Image 2 via kie.ai), logo lockups, favicon set |
 | 5 SEO, schema and agent layer | done | LocalBusiness block on home and contact only; markdown mirrors, `llms.txt`, `.well-known` |
 | 6 QA gates | done | results under "Final checks" below |
-| 7 Build, deploy, handoff | deployed to the Cloudflare preview; real domain not attached yet | `HANDOFF.md` |
+| 7 Build, deploy, handoff | live on quailstonelandscaping.com | `HANDOFF.md` |
 | 8 Mentions and links | not started (after launch) | targets in `HANDOFF.md` |
 
 ## Deviations from the guide, and why
@@ -54,4 +54,7 @@ Cloudflare Pages project `quailstone-landscaping`, production branch `main`, liv
 - All 507 files requested from the live preview; every one returned 200 with content.
 - Every response on the preview address carries `X-Robots-Tag: noindex`, including HTML pages, markdown mirrors, `robots.txt` and the 404 page.
 - Markdown mirrors are served as `text/markdown`.
-- `quailstonelandscaping.com` is not attached. Attach it only after the placeholders above are replaced.
+- `quailstonelandscaping.com` is attached and live (the owner approved it). All 507 files return 200 on the domain; the 84 HTML pages carry no noindex header or tag, the 84 markdown copies stay noindex, and the preview address stays noindex.
+- DNS: the Namecheap parking A record and `www` parking CNAME were replaced by proxied CNAMEs to `quailstone-landscaping.pages.dev`. The email-forwarding MX and SPF records were left as they were.
+- `www` and `http` both redirect (301) to `https://quailstonelandscaping.com`; "Always Use HTTPS" is on.
+- Not done: Google Search Console and Bing Webmaster verification and sitemap submission (they need the owner's accounts).
