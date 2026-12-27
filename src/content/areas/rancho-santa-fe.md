@@ -49,7 +49,7 @@ Rancho Santa Fe is an unincorporated community of [6.8 square miles](https://en.
 
 ### A railroad's eucalyptus forest
 
-The Santa Fe Railway bought the old land grant in 1906 and planted about 3.5 million blue gum eucalyptus for railroad ties, a venture that failed because the wood proved too soft to hold spikes. Eucalyptus remains common enough that the fire district publishes a separate standard for eucalyptus stands, and the tree carries consequences for any new landscape. The County's landscape manual lists eucalyptus, pines, pepper trees, acacias and palms as [undesirable plants](https://www.sandiegocounty.gov/content/dam/sdc/pds/advance/LandscapeOrdinance/Water-Efficient-Landscape-Design-Manual-2020-Appendix-I.pdf) within 50 feet of a structure, because of peeling bark, oils and heavy litter. Cal-IPC gives blue gum a [Limited invasive rating](https://www.cal-ipc.org/plants/profile/eucalyptus-globulus-profile/) as well. Existing trees may stay under the County's wording, but only with pruning, thinning, irrigation and litter removal.
+The Santa Fe Railway bought the old land grant in 1906 and planted about 3.5 million blue gum eucalyptus for railroad ties, a venture that failed because the wood proved too soft to hold spikes. Eucalyptus remains common enough that the fire district publishes a separate standard for eucalyptus stands, and the tree carries consequences for any new landscape. The County's landscape manual lists eucalyptus, pines, pepper trees, acacias and palms as [undesirable plants](https://www.sandiegocounty.gov/content/dam/sdc/pds/advance/LandscapeOrdinance/Water-Efficient-Landscape-Design-Manual-2020-Appendix-I.pdf) within 50 feet of a structure, because of peeling bark, oils and heavy litter. Blue gum also carries a [Limited invasive rating](https://www.cal-ipc.org/plants/profile/eucalyptus-globulus-profile/) from Cal-IPC. Existing trees may stay under the County's wording, but only with pruning, thinning, irrigation and litter removal.
 
 ### The Covenant and the Art Jury
 
@@ -67,9 +67,9 @@ Several district rules reach past the house. Brush and annual grasses are thinne
 
 ### County permits and water
 
-County rules replace City of San Diego rules here. The County's [landscape design manual](https://www.sandiegocounty.gov/content/dam/sdc/pds/advance/LandscapeOrdinance/Water-Efficient-Landscape-Design-Manual-2020.pdf) requires an outdoor water use authorization for **500 square feet** of new irrigated landscape or 2,500 square feet of modified landscape when a permit is involved. County staff class the San Dieguito planning area as Coastal in that manual's [reference table](https://www.sandiegocounty.gov/content/dam/sdc/pds/advance/LandscapeOrdinance/Water-Efficient-Landscape-Design-Manual-2020-Appendix-A.pdf), at **46.4 inches** of evapotranspiration a year. The County's [permit exemption list](https://www.sandiegocounty.gov/content/dam/sdc/pds/docs/pds110.pdf) excuses walls that retain three feet of soil or less with level backfill and no surcharge, along with fences up to six feet high.
+Here, County rules replace City of San Diego rules. The County's [landscape design manual](https://www.sandiegocounty.gov/content/dam/sdc/pds/advance/LandscapeOrdinance/Water-Efficient-Landscape-Design-Manual-2020.pdf) requires an outdoor water use authorization for **500 square feet** of new irrigated landscape or 2,500 square feet of modified landscape when a permit is involved. County staff class the San Dieguito planning area as Coastal in that manual's [reference table](https://www.sandiegocounty.gov/content/dam/sdc/pds/advance/LandscapeOrdinance/Water-Efficient-Landscape-Design-Manual-2020-Appendix-A.pdf), at **46.4 inches** of evapotranspiration a year. The County's [permit exemption list](https://www.sandiegocounty.gov/content/dam/sdc/pds/docs/pds110.pdf) excuses walls that retain three feet of soil or less with level backfill and no surcharge, along with fences up to six feet high.
 
-Water comes from the [Santa Fe Irrigation District](https://www.sfidwater.org/27/About-Us), which draws on Lake Hodges and the San Diego County Water Authority. The district's [watering guide](https://www.sfidwater.org/309/Watering-Guide) encourages one watering day a week from November to March and three from April to October. USDA maps the 92067 ZIP code in [hardiness zone 10a](https://planthardiness.ars.usda.gov/), where the coldest night averages 30 to 35 degrees.
+Water comes from the [Santa Fe Irrigation District](https://www.sfidwater.org/27/About-Us), which draws on Lake Hodges and the San Diego County Water Authority. The district's [watering guide](https://www.sfidwater.org/309/Watering-Guide) encourages one watering day a week from November to March and three from April to October. On the USDA map, the 92067 ZIP code falls in [hardiness zone 10a](https://planthardiness.ars.usda.gov/), where the coldest night averages 30 to 35 degrees.
 
 ## How Quailstone handles a Rancho Santa Fe job
 
@@ -84,7 +84,7 @@ Quailstone Landscaping begins a Rancho Santa Fe project by sorting out which app
 
 ### Rebates on large lots
 
-The district's [rebate page](https://www.sfidwater.org/202/Rebates) points customers to the Metropolitan turf replacement program at $2 or more per square foot, and to the County program for unincorporated addresses. County [Waterscape rebates](https://www.sandiegocounty.gov/content/sdc/dpw/watersheds/RebatesIncentives/Turf_Replacement.html) list Santa Fe Irrigation District customers as eligible and cap a residential project at 5,000 square feet. A notice on that County page says its added dollar per square foot is on hold for new approvals, so **$2 per square foot** is the figure to plan around. Artificial turf earns nothing under either program.
+The district's [rebate page](https://www.sfidwater.org/202/Rebates) points customers to the Metropolitan turf replacement program at $2 or more per square foot, and to the County program for unincorporated addresses. County [Waterscape rebates](https://www.sandiegocounty.gov/content/sdc/dpw/watersheds/RebatesIncentives/Turf_Replacement.html) list Santa Fe Irrigation District customers as eligible and cap a residential project at 5,000 square feet. A notice on that County page says its added dollar per square foot is on hold for new approvals, so **$2 per square foot** is the figure to plan around. Under either program, artificial turf earns nothing.
 
 ## Neighborhoods, landmarks and routes
 
@@ -116,11 +116,11 @@ Inside the Covenant, yes. The Association's Chapter 42 landscape regulation give
 
 ### Do City of San Diego rules apply in Rancho Santa Fe?
 
-No. Rancho Santa Fe is unincorporated, so County rules apply, including the 500-square-foot landscape threshold and the fire district's 100-foot fuel modification zone.
+No. Because Rancho Santa Fe is unincorporated, County rules apply, including the 500-square-foot landscape threshold and the fire district's 100-foot fuel modification zone.
 
 ### Can I keep eucalyptus trees near my house?
 
-County guidance calls eucalyptus undesirable within 50 feet of a structure, and the fire district requires dead or dying trees removed. Maintained trees may remain.
+Within 50 feet of a structure, County guidance calls eucalyptus undesirable, and the fire district requires dead or dying trees removed. Maintained trees may remain.
 
 ### How often should I water in Rancho Santa Fe?
 

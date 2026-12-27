@@ -16,7 +16,7 @@ related:
   - { href: /services/drought-tolerant/, label: "Drought-tolerant landscaping" }
   - { href: /guide/xeriscape-cost/, label: "Xeriscape cost" }
   - { href: /guide/rain-barrel-rebate/, label: "Rain barrel rebate" }
-  - { href: /articles/turf-conversion-job/, label: "Front yard turf conversion, step by step" }
+  - { href: /articles/turf-conversion/, label: "Front yard turf conversion, step by step" }
 sources:
   - { name: "SoCal Water$mart turf replacement program", url: "https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/", fact: "rebate amount, yearly cap, the four project requirements, the reservation rule, the 180-day window and the tree rebate" }
   - { name: "SoCal Water$mart turf replacement FAQs", url: "https://socalwatersmart.com/en/residential/rebates/program-faqs/turf-replacement-program-faqs/", fact: "application documents, photo counts, review times, the 250-square-foot minimum and the stated reasons for denial or reduction" }
@@ -156,7 +156,7 @@ The right program depends on the address of the property and on where its water 
 
 ### Trade-offs and limits
 
-A larger converted area earns more and costs more, and the base rebate sits well below published local planting prices. The [xeriscape cost guide](/guide/xeriscape-cost/) compares the rebate with published planting prices. Artificial turf earns no rebate, a point that the [turf and grass comparison](/guide/turf-vs-sod/) takes into account. Rules and amounts change with funding, so the linked agency pages outrank this guide wherever the two differ. The [turf removal page](/services/turf-removal/) describes the work, the [drought-tolerant landscaping page](/services/drought-tolerant/) covers the planting, and a worked example appears in the [conversion walkthrough](/articles/turf-conversion-job/); [read more](/guide/rain-barrel-rebate/) on barrels as the stormwater feature.
+A larger converted area earns more and costs more, and the base rebate sits well below published local planting prices. The [xeriscape cost guide](/guide/xeriscape-cost/) compares the rebate with published planting prices. Artificial turf earns no rebate, a point that the [turf and grass comparison](/guide/turf-vs-sod/) takes into account. Rules and amounts change with funding, so the linked agency pages outrank this guide wherever the two differ. The [turf removal page](/services/turf-removal/) describes the work, the [drought-tolerant landscaping page](/services/drought-tolerant/) covers the planting, and a worked example appears in the [conversion walkthrough](/articles/turf-conversion/); [read more](/guide/rain-barrel-rebate/) on barrels as the stormwater feature.
 
 ## Bottom line and common questions
 

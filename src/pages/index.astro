@@ -104,7 +104,7 @@ const sources = [
 <h2>Landscaping services</h2>
 <p class="section-intro">Each service has its own page with the method, the limits and published price ranges.</p>
 <div class="grid g3">{services.map((s, i) => { const c = (images as any)[`services/${s.id}`]?.card; return (
-<div class="card">{i < 4 && <span class="tag">Most requested</span>}{c && <img src={c.src} srcset={c.srcset} sizes="(min-width: 1000px) 400px, (min-width: 640px) 50vw, 100vw" alt="" width={c.width} height={c.height} loading="lazy" decoding="async" />}<div class="body"><h3 class="card-title"><a href={`/services/${s.id}/`}>{s.data.name}</a></h3><p>{s.data.blurb}</p>{s.data.priceNote && <p class="more">{s.data.priceNote}</p>}</div></div>); })}</div>
+<div class="card">{i < 4 && <span class="tag">Core service</span>}{c && <img src={c.src} srcset={c.srcset} sizes="(min-width: 1000px) 400px, (min-width: 640px) 50vw, 100vw" alt="" width={c.width} height={c.height} loading="lazy" decoding="async" />}<div class="body"><h3 class="card-title"><a href={`/services/${s.id}/`}>{s.data.name}</a></h3><p>{s.data.blurb}</p>{s.data.priceNote && <p class="more">{s.data.priceNote}</p>}</div></div>); })}</div>
 </div></section>
 
 <section class="section"><div class="wrap">

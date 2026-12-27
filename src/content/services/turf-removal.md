@@ -19,12 +19,12 @@ standards:
 sidebar:
   - { href: /guide/turf-rebate/, label: Turf replacement rebate steps }
   - { href: /services/drought-tolerant/, label: Drought-tolerant landscaping }
-  - { href: /articles/turf-conversion-job/, label: A front yard conversion, step by step }
+  - { href: /articles/turf-conversion/, label: A front yard conversion, step by step }
   - { href: /services/sprinkler-repair/, label: Sprinkler repair and drip conversion }
 related:
   - { href: /guide/turf-rebate/, label: "San Diego turf replacement rebate, step by step" }
   - { href: /services/drought-tolerant/, label: "Drought-tolerant landscaping after the lawn is gone" }
-  - { href: /articles/turf-conversion-job/, label: "What a front yard turf conversion looks like" }
+  - { href: /articles/turf-conversion/, label: "What a front yard turf conversion looks like" }
   - { href: /guide/drip-vs-sprinklers/, label: "Drip irrigation or sprinklers" }
 sources:
   - { name: "SoCal Water$mart turf replacement program", url: "https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/", fact: "funds must be reserved before the project starts; 180 days to finish; plant, stormwater, hardscape and irrigation conditions; synthetic turf not approved" }
@@ -87,11 +87,11 @@ Sheet mulching kills grass by blocking light under layers of compost, cardboard 
 
 ### Solarization
 
-Solarization traps heat under clear plastic, and [UC IPM calls for four to six weeks](https://ipm.ucanr.edu/home-and-landscape/soil-solarization-for-gardens-landscapes/) of cover during a hot period with direct sun. UC IPM adds that coastal areas may not get a persistent fog-free stretch until August or September. Its kikuyugrass guidance goes further and states that solarization is unlikely to be effective in coastal locations at all. Solarization is consequently an inland summer method in San Diego County, and not a year-round one.
+Solarization traps heat under clear plastic, and [UC IPM calls for four to six weeks](https://ipm.ucanr.edu/home-and-landscape/soil-solarization-for-gardens-landscapes/) of cover during a hot period with direct sun. Coastal areas, UC IPM adds, may not get a persistent fog-free stretch until August or September. Its kikuyugrass guidance goes further and states that solarization is unlikely to be effective in coastal locations at all. Consequently, solarization is an inland summer method in San Diego County, and not a year-round one.
 
 ### Where herbicide fits
 
-UC Master Gardeners list a non-selective herbicide as the option for persistent grasses, and note that warm-season lawns may need three applications during active growth. Quailstone states in the written scope whether any herbicide is proposed, so the homeowner decides before work starts.
+UC Master Gardeners list a non-selective herbicide as the option for persistent grasses, and note that warm-season lawns may need three applications during active growth. In the written scope, Quailstone states whether any herbicide is proposed, so the homeowner decides before work starts.
 
 ## How turf removal San Diego rebate rules set the order of work
 
@@ -131,7 +131,7 @@ Removal leaves two practical questions: where the old lawn goes, and what become
 
 ### Haul-off
 
-Sod is heavy because it leaves with a layer of soil attached, and the volume grows with the depth of the cut. One [published calculator](https://stapleslandscaping.com/cost-calculator), from Staples Landscaping, lists demolition and haul-off at **$3 to $9 per square foot** removed in San Diego County, a range that also covers concrete. Install-It-Direct reports that removing and hauling off the old yard cost [$2,550 to $6,050 on half of its own projects](https://www.installitdirect.com/pricing/), but that firm builds full remodels with a high minimum. Sheet mulching avoids haul-off entirely, which is a clear cost advantage over a sod cutter.
+Because sod leaves with a layer of soil attached, it is heavy, and the volume grows with the depth of the cut. One [published calculator](https://stapleslandscaping.com/cost-calculator), from Staples Landscaping, lists demolition and haul-off at **$3 to $9 per square foot** removed in San Diego County, a range that also covers concrete. Install-It-Direct reports that removing and hauling off the old yard cost [$2,550 to $6,050 on half of its own projects](https://www.installitdirect.com/pricing/), but that firm builds full remodels with a high minimum. Haul-off is avoided entirely by sheet mulching, which is a clear cost advantage over a sod cutter.
 
 ### The sprinkler system
 

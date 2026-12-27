@@ -155,7 +155,7 @@ Held back until more is confirmed: Coronado, Del Mar, Solana Beach (thin or unve
 |---|---|---|
 | `/articles/fall-planting/` | seasonal | Why October to January is planting season in coastal Southern California |
 | `/articles/santa-ana-prep/` | seasonal | Preparing a yard for Santa Ana winds and red-flag days |
-| `/articles/turf-conversion-job/` | walkthrough | What a typical front-yard turf conversion looks like start to finish (illustrative, not a customer story) |
+| `/articles/turf-conversion/` | walkthrough | What a typical front-yard turf conversion looks like start to finish (illustrative, not a customer story) |
 | `/articles/paver-patio-job/` | walkthrough | What a typical paver patio job looks like start to finish (illustrative) |
 | `/articles/zone-0-timeline/` | news | Zone 0 timeline: City adoption and the statewide rules |
 | `/articles/2026-water-rates/` | news | City of San Diego 2026 water rates and what they do to irrigation bills |

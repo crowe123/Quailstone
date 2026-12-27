@@ -68,7 +68,7 @@ Artificial turf trades water and mowing for a high installed price, a hot summer
 
 ### What real grass means in San Diego
 
-Tall fescue is a cool-season lawn grass, and [UC Integrated Pest Management](https://ipm.ucanr.edu/agriculture/turfgrass/turfgrass-species/) describes it as tolerant of heat stress but a bunch-type grass whose bare areas have to be reseeded. Bermudagrass is a warm-season choice, which the same UC page calls drought tolerant and which goes dormant and loses color in cold weather. Grass type changes the water figures below, because warm-season lawns need less than cool-season lawns. The [Kurapia guide](/guide/kurapia-vs-grass/) covers living alternatives that use less again.
+Tall fescue is a cool-season lawn grass, and [UC Integrated Pest Management](https://ipm.ucanr.edu/agriculture/turfgrass/turfgrass-species/) describes it as tolerant of heat stress but a bunch-type grass whose bare areas have to be reseeded. Bermudagrass is a warm-season choice, which the same UC page calls drought tolerant and which goes dormant and loses color in cold weather. Grass type changes the water figures below, because warm-season lawns need less than cool-season lawns. Living alternatives that use less again are covered in the [Kurapia guide](/guide/kurapia-vs-grass/).
 
 ## Installed cost
 
@@ -109,15 +109,15 @@ Comfort is where real grass has its clearest advantage.
 
 ### Surface temperature
 
-**Artificial turf runs much hotter than living grass in full sun.** Penn State's Center for Sports Surface Research cites a [published high of 200°F](https://plantscience.psu.edu/research/centers/ssrc/documents/temperature.pdf) on a 98°F day in Utah, and early studies that found synthetic surfaces up to 50°F hotter than natural grass. A University of Florida turfgrass scientist [reported](https://blogs.ifas.ufl.edu/news/2025/07/30/scorching-temps-from-california-turf-raises-questions-about-artificial-turf-xeriscaping-in-humid-states-like-florida/) artificial turf at 174°F on the hottest summer days beside natural turf near 102°F. The Water Conservation Garden likewise describes synthetic turf as typically hotter and harder than living turf. Penn State's summary adds that watering cools the surface only briefly, with temperatures rebounding within 20 minutes in one study, and that the fibers themselves are a major source of the heat.
+**In full sun, artificial turf runs much hotter than living grass.** Penn State's Center for Sports Surface Research cites a [published high of 200°F](https://plantscience.psu.edu/research/centers/ssrc/documents/temperature.pdf) on a 98°F day in Utah, and early studies that found synthetic surfaces up to 50°F hotter than natural grass. A University of Florida turfgrass scientist [reported](https://blogs.ifas.ufl.edu/news/2025/07/30/scorching-temps-from-california-turf-raises-questions-about-artificial-turf-xeriscaping-in-humid-states-like-florida/) artificial turf at 174°F on the hottest summer days beside natural turf near 102°F. The Water Conservation Garden likewise describes synthetic turf as typically hotter and harder than living turf. Penn State's summary adds that watering cools the surface only briefly, with temperatures rebounding within 20 minutes in one study, and that the fibers themselves are a major source of the heat.
 
 ### Pets
 
-Turf systems for dogs sit at the top of Staples' published range, because drainage and infill are upgraded. LawnStarter lists cleaning solution and deodorizer among the routine costs of artificial grass with pets. Real grass needs no odor treatment, but heavy dog traffic wears paths and patches that have to be reseeded. The [turf cleaning page](/services/turf-cleaning/) covers odor treatment on existing synthetic lawns.
+Turf systems for dogs sit at the top of Staples' published range, because drainage and infill are upgraded. Among the routine costs of artificial grass with pets, LawnStarter lists cleaning solution and deodorizer. Real grass needs no odor treatment, but heavy dog traffic wears paths and patches that have to be reseeded. The [turf cleaning page](/services/turf-cleaning/) covers odor treatment on existing synthetic lawns.
 
 ### Play and wear
 
-Artificial turf keeps an even surface under swings and along fence lines, where grass thins. Real grass recovers from wear only while it is growing, which UC notes for bermudagrass in particular. Families who need a play lawn in an inland yard should weigh afternoon surface heat before anything else.
+Under swings and along fence lines, where grass thins, artificial turf keeps an even surface. Real grass recovers from wear only while it is growing, which UC notes for bermudagrass in particular. Families who need a play lawn in an inland yard should weigh afternoon surface heat before anything else.
 
 ## Rebates, rules and associations
 

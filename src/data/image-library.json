@@ -4,7 +4,7 @@
    "role": "hero",
    "src": "/images/services/finished-residential-backyard-with-a-paver-patio-low-water-planting-beds.webp",
    "small": "/images/services/finished-residential-backyard-with-a-paver-patio-low-water-planting-beds-640.webp",
-   "srcset": "/images/services/finished-residential-backyard-with-a-paver-patio-low-water-planting-beds-640.webp 640w, /images/services/finished-residential-backyard-with-a-paver-patio-low-water-planting-beds.webp 1280w",
+   "srcset": "/images/services/finished-residential-backyard-with-a-paver-patio-low-water-planting-beds-640.webp 640w, /images/services/finished-residential-backyard-with-a-paver-patio-low-water-planting-beds-880.webp 880w, /images/services/finished-residential-backyard-with-a-paver-patio-low-water-planting-beds.webp 1280w",
    "smallWidth": 640,
    "width": 1280,
    "height": 853,
@@ -97,7 +97,7 @@
    "width": 1280,
    "height": 853,
    "alt": "Tired patchy lawn with brown spots in the front yard of a 1970s ranch house, overhead sprinklers visible",
-   "caption": "Example \u201cbefore\u201d image: tired patchy lawn with brown spots in the front yard of a 1970s ranch house, overhead sprinklers visible."
+   "caption": "Example “before” image: tired patchy lawn with brown spots in the front yard of a 1970s ranch house, overhead sprinklers visible."
   },
   {
    "role": "after",
@@ -108,7 +108,7 @@
    "width": 1152,
    "height": 768,
    "alt": "Low-water front yard with gravel mulch, succulents, lavender and a curving path in front of a 1970s ranch house",
-   "caption": "Example \u201cafter\u201d image: low-water front yard with gravel mulch, succulents, lavender and a curving path in front of a 1970s ranch house."
+   "caption": "Example “after” image: low-water front yard with gravel mulch, succulents, lavender and a curving path in front of a 1970s ranch house."
   }
  ],
  "services/landscape-design": [
@@ -116,7 +116,7 @@
    "role": "hero",
    "src": "/images/services/landscape-plan-drawing-unrolled-on-an-outdoor-table-with-a-scale-ruler.webp",
    "small": "/images/services/landscape-plan-drawing-unrolled-on-an-outdoor-table-with-a-scale-ruler-640.webp",
-   "srcset": "/images/services/landscape-plan-drawing-unrolled-on-an-outdoor-table-with-a-scale-ruler-640.webp 640w, /images/services/landscape-plan-drawing-unrolled-on-an-outdoor-table-with-a-scale-ruler.webp 1280w",
+   "srcset": "/images/services/landscape-plan-drawing-unrolled-on-an-outdoor-table-with-a-scale-ruler-640.webp 640w, /images/services/landscape-plan-drawing-unrolled-on-an-outdoor-table-with-a-scale-ruler-880.webp 880w, /images/services/landscape-plan-drawing-unrolled-on-an-outdoor-table-with-a-scale-ruler.webp 1280w",
    "smallWidth": 640,
    "width": 1280,
    "height": 853,
@@ -228,7 +228,7 @@
    "role": "hero",
    "src": "/images/services/backyard-with-a-neat-artificial-turf-lawn-bordered-by-pavers-and-planting-beds.webp",
    "small": "/images/services/backyard-with-a-neat-artificial-turf-lawn-bordered-by-pavers-and-planting-beds-640.webp",
-   "srcset": "/images/services/backyard-with-a-neat-artificial-turf-lawn-bordered-by-pavers-and-planting-beds-640.webp 640w, /images/services/backyard-with-a-neat-artificial-turf-lawn-bordered-by-pavers-and-planting-beds.webp 1280w",
+   "srcset": "/images/services/backyard-with-a-neat-artificial-turf-lawn-bordered-by-pavers-and-planting-beds-640.webp 640w, /images/services/backyard-with-a-neat-artificial-turf-lawn-bordered-by-pavers-and-planting-beds-880.webp 880w, /images/services/backyard-with-a-neat-artificial-turf-lawn-bordered-by-pavers-and-planting-beds.webp 1280w",
    "smallWidth": 640,
    "width": 1280,
    "height": 853,
@@ -321,7 +321,7 @@
    "width": 1152,
    "height": 768,
    "alt": "Worn patchy natural lawn in a small backyard with bare dirt areas",
-   "caption": "Example \u201cbefore\u201d image: worn patchy natural lawn in a small backyard with bare dirt areas."
+   "caption": "Example “before” image: worn patchy natural lawn in a small backyard with bare dirt areas."
   },
   {
    "role": "after",
@@ -332,7 +332,7 @@
    "width": 1280,
    "height": 853,
    "alt": "Small backyard with fresh artificial turf, a paver border and potted plants",
-   "caption": "Example \u201cafter\u201d image: small backyard with fresh artificial turf, a paver border and potted plants."
+   "caption": "Example “after” image: small backyard with fresh artificial turf, a paver border and potted plants."
   }
  ],
  "services/pavers": [
@@ -340,7 +340,7 @@
    "role": "hero",
    "src": "/images/services/interlocking-concrete-paver-patio-in-warm-gray-and-tan-tones-behind-a-stucco.webp",
    "small": "/images/services/interlocking-concrete-paver-patio-in-warm-gray-and-tan-tones-behind-a-stucco-640.webp",
-   "srcset": "/images/services/interlocking-concrete-paver-patio-in-warm-gray-and-tan-tones-behind-a-stucco-640.webp 640w, /images/services/interlocking-concrete-paver-patio-in-warm-gray-and-tan-tones-behind-a-stucco.webp 1280w",
+   "srcset": "/images/services/interlocking-concrete-paver-patio-in-warm-gray-and-tan-tones-behind-a-stucco-640.webp 640w, /images/services/interlocking-concrete-paver-patio-in-warm-gray-and-tan-tones-behind-a-stucco-880.webp 880w, /images/services/interlocking-concrete-paver-patio-in-warm-gray-and-tan-tones-behind-a-stucco.webp 1280w",
    "smallWidth": 640,
    "width": 1280,
    "height": 853,
@@ -433,7 +433,7 @@
    "width": 1280,
    "height": 853,
    "alt": "Cracked and stained old concrete patio slab behind a house",
-   "caption": "Example \u201cbefore\u201d image: cracked and stained old concrete patio slab behind a house."
+   "caption": "Example “before” image: cracked and stained old concrete patio slab behind a house."
   },
   {
    "role": "after",
@@ -444,7 +444,7 @@
    "width": 1280,
    "height": 853,
    "alt": "New paver patio with a contrasting border replacing an old slab behind a house",
-   "caption": "Example \u201cafter\u201d image: new paver patio with a contrasting border replacing an old slab behind a house."
+   "caption": "Example “after” image: new paver patio with a contrasting border replacing an old slab behind a house."
   }
  ],
  "services/hardscaping": [
@@ -452,7 +452,7 @@
    "role": "hero",
    "src": "/images/services/backyard-with-a-broom-finished-concrete-patio-a-low-stucco-seat-wall-and-a-gas.webp",
    "small": "/images/services/backyard-with-a-broom-finished-concrete-patio-a-low-stucco-seat-wall-and-a-gas-640.webp",
-   "srcset": "/images/services/backyard-with-a-broom-finished-concrete-patio-a-low-stucco-seat-wall-and-a-gas-640.webp 640w, /images/services/backyard-with-a-broom-finished-concrete-patio-a-low-stucco-seat-wall-and-a-gas.webp 1280w",
+   "srcset": "/images/services/backyard-with-a-broom-finished-concrete-patio-a-low-stucco-seat-wall-and-a-gas-640.webp 640w, /images/services/backyard-with-a-broom-finished-concrete-patio-a-low-stucco-seat-wall-and-a-gas-880.webp 880w, /images/services/backyard-with-a-broom-finished-concrete-patio-a-low-stucco-seat-wall-and-a-gas.webp 1280w",
    "smallWidth": 640,
    "width": 1280,
    "height": 853,
@@ -564,7 +564,7 @@
    "role": "hero",
    "src": "/images/services/terraced-backyard-slope-held-by-two-tan-segmental-block-retaining-walls.webp",
    "small": "/images/services/terraced-backyard-slope-held-by-two-tan-segmental-block-retaining-walls-640.webp",
-   "srcset": "/images/services/terraced-backyard-slope-held-by-two-tan-segmental-block-retaining-walls-640.webp 640w, /images/services/terraced-backyard-slope-held-by-two-tan-segmental-block-retaining-walls.webp 1024w",
+   "srcset": "/images/services/terraced-backyard-slope-held-by-two-tan-segmental-block-retaining-walls-640.webp 640w, /images/services/terraced-backyard-slope-held-by-two-tan-segmental-block-retaining-walls-880.webp 880w, /images/services/terraced-backyard-slope-held-by-two-tan-segmental-block-retaining-walls.webp 1024w",
    "smallWidth": 640,
    "width": 1024,
    "height": 683,
@@ -676,7 +676,7 @@
    "role": "hero",
    "src": "/images/services/irrigation-technician-kneeling-at-an-open-green-valve-box-in-a-lawn-seen.webp",
    "small": "/images/services/irrigation-technician-kneeling-at-an-open-green-valve-box-in-a-lawn-seen-640.webp",
-   "srcset": "/images/services/irrigation-technician-kneeling-at-an-open-green-valve-box-in-a-lawn-seen-640.webp 640w, /images/services/irrigation-technician-kneeling-at-an-open-green-valve-box-in-a-lawn-seen.webp 1280w",
+   "srcset": "/images/services/irrigation-technician-kneeling-at-an-open-green-valve-box-in-a-lawn-seen-640.webp 640w, /images/services/irrigation-technician-kneeling-at-an-open-green-valve-box-in-a-lawn-seen-880.webp 880w, /images/services/irrigation-technician-kneeling-at-an-open-green-valve-box-in-a-lawn-seen.webp 1280w",
    "smallWidth": 640,
    "width": 1280,
    "height": 853,
@@ -788,7 +788,7 @@
    "role": "hero",
    "src": "/images/services/freshly-laid-sod-lawn-with-visible-seams-in-a-front-yard-rolls-of-sod-stacked.webp",
    "small": "/images/services/freshly-laid-sod-lawn-with-visible-seams-in-a-front-yard-rolls-of-sod-stacked-640.webp",
-   "srcset": "/images/services/freshly-laid-sod-lawn-with-visible-seams-in-a-front-yard-rolls-of-sod-stacked-640.webp 640w, /images/services/freshly-laid-sod-lawn-with-visible-seams-in-a-front-yard-rolls-of-sod-stacked.webp 1280w",
+   "srcset": "/images/services/freshly-laid-sod-lawn-with-visible-seams-in-a-front-yard-rolls-of-sod-stacked-640.webp 640w, /images/services/freshly-laid-sod-lawn-with-visible-seams-in-a-front-yard-rolls-of-sod-stacked-880.webp 880w, /images/services/freshly-laid-sod-lawn-with-visible-seams-in-a-front-yard-rolls-of-sod-stacked.webp 1280w",
    "smallWidth": 640,
    "width": 1280,
    "height": 853,
@@ -881,7 +881,7 @@
    "width": 1152,
    "height": 768,
    "alt": "Weedy bare-dirt backyard with a few tufts of dead grass",
-   "caption": "Example \u201cbefore\u201d image: weedy bare-dirt backyard with a few tufts of dead grass."
+   "caption": "Example “before” image: weedy bare-dirt backyard with a few tufts of dead grass."
   },
   {
    "role": "after",
@@ -892,7 +892,7 @@
    "width": 1024,
    "height": 683,
    "alt": "Even green new lawn in a backyard bordered by a concrete mow strip",
-   "caption": "Example \u201cafter\u201d image: even green new lawn in a backyard bordered by a concrete mow strip."
+   "caption": "Example “after” image: even green new lawn in a backyard bordered by a concrete mow strip."
   }
  ],
  "services/gardening": [
@@ -900,7 +900,7 @@
    "role": "hero",
    "src": "/images/services/gardener-seen-from-behind-pruning-a-hedge-with-hand-shears-in-a-tidy-front.webp",
    "small": "/images/services/gardener-seen-from-behind-pruning-a-hedge-with-hand-shears-in-a-tidy-front-640.webp",
-   "srcset": "/images/services/gardener-seen-from-behind-pruning-a-hedge-with-hand-shears-in-a-tidy-front-640.webp 640w, /images/services/gardener-seen-from-behind-pruning-a-hedge-with-hand-shears-in-a-tidy-front.webp 1152w",
+   "srcset": "/images/services/gardener-seen-from-behind-pruning-a-hedge-with-hand-shears-in-a-tidy-front-640.webp 640w, /images/services/gardener-seen-from-behind-pruning-a-hedge-with-hand-shears-in-a-tidy-front-880.webp 880w, /images/services/gardener-seen-from-behind-pruning-a-hedge-with-hand-shears-in-a-tidy-front.webp 1152w",
    "smallWidth": 640,
    "width": 1152,
    "height": 768,
@@ -1012,7 +1012,7 @@
    "role": "hero",
    "src": "/images/services/mature-drought-tolerant-front-garden-with-agaves-sages-ornamental-grasses.webp",
    "small": "/images/services/mature-drought-tolerant-front-garden-with-agaves-sages-ornamental-grasses-640.webp",
-   "srcset": "/images/services/mature-drought-tolerant-front-garden-with-agaves-sages-ornamental-grasses-640.webp 640w, /images/services/mature-drought-tolerant-front-garden-with-agaves-sages-ornamental-grasses.webp 1152w",
+   "srcset": "/images/services/mature-drought-tolerant-front-garden-with-agaves-sages-ornamental-grasses-640.webp 640w, /images/services/mature-drought-tolerant-front-garden-with-agaves-sages-ornamental-grasses-880.webp 880w, /images/services/mature-drought-tolerant-front-garden-with-agaves-sages-ornamental-grasses.webp 1152w",
    "smallWidth": 640,
    "width": 1152,
    "height": 768,
@@ -1105,7 +1105,7 @@
    "width": 1280,
    "height": 853,
    "alt": "Brown dormant lawn in a front yard during summer",
-   "caption": "Example \u201cbefore\u201d image: brown dormant lawn in a front yard during summer."
+   "caption": "Example “before” image: brown dormant lawn in a front yard during summer."
   },
   {
    "role": "after",
@@ -1116,7 +1116,7 @@
    "width": 1152,
    "height": 768,
    "alt": "Front yard converted to low-water planting with boulders, gravel and flowering perennials",
-   "caption": "Example \u201cafter\u201d image: front yard converted to low-water planting with boulders, gravel and flowering perennials."
+   "caption": "Example “after” image: front yard converted to low-water planting with boulders, gravel and flowering perennials."
   }
  ],
  "services/turf-removal": [
@@ -1124,7 +1124,7 @@
    "role": "hero",
    "src": "/images/services/sod-cutter-machine-slicing-strips-of-old-lawn-in-a-front-yard-rolled-strips.webp",
    "small": "/images/services/sod-cutter-machine-slicing-strips-of-old-lawn-in-a-front-yard-rolled-strips-640.webp",
-   "srcset": "/images/services/sod-cutter-machine-slicing-strips-of-old-lawn-in-a-front-yard-rolled-strips-640.webp 640w, /images/services/sod-cutter-machine-slicing-strips-of-old-lawn-in-a-front-yard-rolled-strips.webp 1280w",
+   "srcset": "/images/services/sod-cutter-machine-slicing-strips-of-old-lawn-in-a-front-yard-rolled-strips-640.webp 640w, /images/services/sod-cutter-machine-slicing-strips-of-old-lawn-in-a-front-yard-rolled-strips-880.webp 880w, /images/services/sod-cutter-machine-slicing-strips-of-old-lawn-in-a-front-yard-rolled-strips.webp 1280w",
    "smallWidth": 640,
    "width": 1280,
    "height": 853,
@@ -1159,7 +1159,7 @@
    "role": "hero",
    "src": "/images/services/five-foot-band-of-gravel-and-concrete-pavers-against-a-house-wall-with-plants.webp",
    "small": "/images/services/five-foot-band-of-gravel-and-concrete-pavers-against-a-house-wall-with-plants-640.webp",
-   "srcset": "/images/services/five-foot-band-of-gravel-and-concrete-pavers-against-a-house-wall-with-plants-640.webp 640w, /images/services/five-foot-band-of-gravel-and-concrete-pavers-against-a-house-wall-with-plants.webp 1280w",
+   "srcset": "/images/services/five-foot-band-of-gravel-and-concrete-pavers-against-a-house-wall-with-plants-640.webp 640w, /images/services/five-foot-band-of-gravel-and-concrete-pavers-against-a-house-wall-with-plants-880.webp 880w, /images/services/five-foot-band-of-gravel-and-concrete-pavers-against-a-house-wall-with-plants.webp 1280w",
    "smallWidth": 640,
    "width": 1280,
    "height": 853,
@@ -1194,7 +1194,7 @@
    "role": "hero",
    "src": "/images/services/thinned-native-brush-on-a-canyon-slope-below-a-house-with-cut-branches-stacked.webp",
    "small": "/images/services/thinned-native-brush-on-a-canyon-slope-below-a-house-with-cut-branches-stacked-640.webp",
-   "srcset": "/images/services/thinned-native-brush-on-a-canyon-slope-below-a-house-with-cut-branches-stacked-640.webp 640w, /images/services/thinned-native-brush-on-a-canyon-slope-below-a-house-with-cut-branches-stacked.webp 960w",
+   "srcset": "/images/services/thinned-native-brush-on-a-canyon-slope-below-a-house-with-cut-branches-stacked-640.webp 640w, /images/services/thinned-native-brush-on-a-canyon-slope-below-a-house-with-cut-branches-stacked-880.webp 880w, /images/services/thinned-native-brush-on-a-canyon-slope-below-a-house-with-cut-branches-stacked.webp 960w",
    "smallWidth": 640,
    "width": 960,
    "height": 640,
@@ -1229,7 +1229,7 @@
    "role": "hero",
    "src": "/images/services/california-native-garden-with-flowering-ceanothus-sages-and-buckwheat.webp",
    "small": "/images/services/california-native-garden-with-flowering-ceanothus-sages-and-buckwheat-640.webp",
-   "srcset": "/images/services/california-native-garden-with-flowering-ceanothus-sages-and-buckwheat-640.webp 640w, /images/services/california-native-garden-with-flowering-ceanothus-sages-and-buckwheat.webp 1024w",
+   "srcset": "/images/services/california-native-garden-with-flowering-ceanothus-sages-and-buckwheat-640.webp 640w, /images/services/california-native-garden-with-flowering-ceanothus-sages-and-buckwheat-880.webp 880w, /images/services/california-native-garden-with-flowering-ceanothus-sages-and-buckwheat.webp 1024w",
    "smallWidth": 640,
    "width": 1024,
    "height": 683,
@@ -1264,7 +1264,7 @@
    "role": "hero",
    "src": "/images/services/steep-backyard-slope-planted-with-groundcovers-through-jute-erosion-netting.webp",
    "small": "/images/services/steep-backyard-slope-planted-with-groundcovers-through-jute-erosion-netting-640.webp",
-   "srcset": "/images/services/steep-backyard-slope-planted-with-groundcovers-through-jute-erosion-netting-640.webp 640w, /images/services/steep-backyard-slope-planted-with-groundcovers-through-jute-erosion-netting.webp 1024w",
+   "srcset": "/images/services/steep-backyard-slope-planted-with-groundcovers-through-jute-erosion-netting-640.webp 640w, /images/services/steep-backyard-slope-planted-with-groundcovers-through-jute-erosion-netting-880.webp 880w, /images/services/steep-backyard-slope-planted-with-groundcovers-through-jute-erosion-netting.webp 1024w",
    "smallWidth": 640,
    "width": 1024,
    "height": 683,
@@ -1299,7 +1299,7 @@
    "role": "hero",
    "src": "/images/services/open-trench-with-perforated-drain-pipe-and-gravel-wrapped-in-filter-fabric.webp",
    "small": "/images/services/open-trench-with-perforated-drain-pipe-and-gravel-wrapped-in-filter-fabric-640.webp",
-   "srcset": "/images/services/open-trench-with-perforated-drain-pipe-and-gravel-wrapped-in-filter-fabric-640.webp 640w, /images/services/open-trench-with-perforated-drain-pipe-and-gravel-wrapped-in-filter-fabric.webp 1280w",
+   "srcset": "/images/services/open-trench-with-perforated-drain-pipe-and-gravel-wrapped-in-filter-fabric-640.webp 640w, /images/services/open-trench-with-perforated-drain-pipe-and-gravel-wrapped-in-filter-fabric-880.webp 880w, /images/services/open-trench-with-perforated-drain-pipe-and-gravel-wrapped-in-filter-fabric.webp 1280w",
    "smallWidth": 640,
    "width": 1280,
    "height": 853,
@@ -1334,7 +1334,7 @@
    "role": "hero",
    "src": "/images/services/power-broom-brushing-artificial-turf-fibers-upright-in-a-backyard-operator.webp",
    "small": "/images/services/power-broom-brushing-artificial-turf-fibers-upright-in-a-backyard-operator-640.webp",
-   "srcset": "/images/services/power-broom-brushing-artificial-turf-fibers-upright-in-a-backyard-operator-640.webp 640w, /images/services/power-broom-brushing-artificial-turf-fibers-upright-in-a-backyard-operator.webp 1280w",
+   "srcset": "/images/services/power-broom-brushing-artificial-turf-fibers-upright-in-a-backyard-operator-640.webp 640w, /images/services/power-broom-brushing-artificial-turf-fibers-upright-in-a-backyard-operator-880.webp 880w, /images/services/power-broom-brushing-artificial-turf-fibers-upright-in-a-backyard-operator.webp 1280w",
    "smallWidth": 640,
    "width": 1280,
    "height": 853,
@@ -1369,7 +1369,7 @@
    "role": "hero",
    "src": "/images/services/backyard-at-dusk-with-warm-low-voltage-path-lights-along-a-walkway.webp",
    "small": "/images/services/backyard-at-dusk-with-warm-low-voltage-path-lights-along-a-walkway-640.webp",
-   "srcset": "/images/services/backyard-at-dusk-with-warm-low-voltage-path-lights-along-a-walkway-640.webp 640w, /images/services/backyard-at-dusk-with-warm-low-voltage-path-lights-along-a-walkway.webp 1280w",
+   "srcset": "/images/services/backyard-at-dusk-with-warm-low-voltage-path-lights-along-a-walkway-640.webp 640w, /images/services/backyard-at-dusk-with-warm-low-voltage-path-lights-along-a-walkway-880.webp 880w, /images/services/backyard-at-dusk-with-warm-low-voltage-path-lights-along-a-walkway.webp 1280w",
    "smallWidth": 640,
    "width": 1280,
    "height": 853,
@@ -1404,7 +1404,7 @@
    "role": "hero",
    "src": "/images/areas/bluff-top-garden-of-succulents-and-coastal-shrubs-with-the-pacific-ocean.webp",
    "small": "/images/areas/bluff-top-garden-of-succulents-and-coastal-shrubs-with-the-pacific-ocean-640.webp",
-   "srcset": "/images/areas/bluff-top-garden-of-succulents-and-coastal-shrubs-with-the-pacific-ocean-640.webp 640w, /images/areas/bluff-top-garden-of-succulents-and-coastal-shrubs-with-the-pacific-ocean.webp 1280w",
+   "srcset": "/images/areas/bluff-top-garden-of-succulents-and-coastal-shrubs-with-the-pacific-ocean-640.webp 640w, /images/areas/bluff-top-garden-of-succulents-and-coastal-shrubs-with-the-pacific-ocean-880.webp 880w, /images/areas/bluff-top-garden-of-succulents-and-coastal-shrubs-with-the-pacific-ocean.webp 1280w",
    "smallWidth": 640,
    "width": 1280,
    "height": 853,
@@ -1417,7 +1417,7 @@
    "role": "hero",
    "src": "/images/areas/street-of-master-planned-stucco-homes-with-low-water-front-yards-and-young.webp",
    "small": "/images/areas/street-of-master-planned-stucco-homes-with-low-water-front-yards-and-young-640.webp",
-   "srcset": "/images/areas/street-of-master-planned-stucco-homes-with-low-water-front-yards-and-young-640.webp 640w, /images/areas/street-of-master-planned-stucco-homes-with-low-water-front-yards-and-young.webp 1280w",
+   "srcset": "/images/areas/street-of-master-planned-stucco-homes-with-low-water-front-yards-and-young-640.webp 640w, /images/areas/street-of-master-planned-stucco-homes-with-low-water-front-yards-and-young-880.webp 880w, /images/areas/street-of-master-planned-stucco-homes-with-low-water-front-yards-and-young.webp 1280w",
    "smallWidth": 640,
    "width": 1280,
    "height": 853,
@@ -1430,7 +1430,7 @@
    "role": "hero",
    "src": "/images/areas/coastal-garden-with-ornamental-grasses-and-succulents-near-a-lagoon-light-sea.webp",
    "small": "/images/areas/coastal-garden-with-ornamental-grasses-and-succulents-near-a-lagoon-light-sea-640.webp",
-   "srcset": "/images/areas/coastal-garden-with-ornamental-grasses-and-succulents-near-a-lagoon-light-sea-640.webp 640w, /images/areas/coastal-garden-with-ornamental-grasses-and-succulents-near-a-lagoon-light-sea.webp 1280w",
+   "srcset": "/images/areas/coastal-garden-with-ornamental-grasses-and-succulents-near-a-lagoon-light-sea-640.webp 640w, /images/areas/coastal-garden-with-ornamental-grasses-and-succulents-near-a-lagoon-light-sea-880.webp 880w, /images/areas/coastal-garden-with-ornamental-grasses-and-succulents-near-a-lagoon-light-sea.webp 1280w",
    "smallWidth": 640,
    "width": 1280,
    "height": 853,
@@ -1443,7 +1443,7 @@
    "role": "hero",
    "src": "/images/areas/inland-valley-backyard-with-citrus-trees-boulders-and-a-shaded-patio-dry-hills.webp",
    "small": "/images/areas/inland-valley-backyard-with-citrus-trees-boulders-and-a-shaded-patio-dry-hills-640.webp",
-   "srcset": "/images/areas/inland-valley-backyard-with-citrus-trees-boulders-and-a-shaded-patio-dry-hills-640.webp 640w, /images/areas/inland-valley-backyard-with-citrus-trees-boulders-and-a-shaded-patio-dry-hills.webp 1152w",
+   "srcset": "/images/areas/inland-valley-backyard-with-citrus-trees-boulders-and-a-shaded-patio-dry-hills-640.webp 640w, /images/areas/inland-valley-backyard-with-citrus-trees-boulders-and-a-shaded-patio-dry-hills-880.webp 880w, /images/areas/inland-valley-backyard-with-citrus-trees-boulders-and-a-shaded-patio-dry-hills.webp 1152w",
    "smallWidth": 640,
    "width": 1152,
    "height": 768,
@@ -1456,7 +1456,7 @@
    "role": "hero",
    "src": "/images/areas/hillside-yard-with-granite-boulders-and-drought-tolerant-planting-below-tile.webp",
    "small": "/images/areas/hillside-yard-with-granite-boulders-and-drought-tolerant-planting-below-tile-640.webp",
-   "srcset": "/images/areas/hillside-yard-with-granite-boulders-and-drought-tolerant-planting-below-tile-640.webp 640w, /images/areas/hillside-yard-with-granite-boulders-and-drought-tolerant-planting-below-tile.webp 960w",
+   "srcset": "/images/areas/hillside-yard-with-granite-boulders-and-drought-tolerant-planting-below-tile-640.webp 640w, /images/areas/hillside-yard-with-granite-boulders-and-drought-tolerant-planting-below-tile-880.webp 880w, /images/areas/hillside-yard-with-granite-boulders-and-drought-tolerant-planting-below-tile.webp 960w",
    "smallWidth": 640,
    "width": 960,
    "height": 640,
@@ -1469,7 +1469,7 @@
    "role": "hero",
    "src": "/images/areas/beach-town-front-garden-with-palms-succulents-and-a-weathered-wooden-fence.webp",
    "small": "/images/areas/beach-town-front-garden-with-palms-succulents-and-a-weathered-wooden-fence-640.webp",
-   "srcset": "/images/areas/beach-town-front-garden-with-palms-succulents-and-a-weathered-wooden-fence-640.webp 640w, /images/areas/beach-town-front-garden-with-palms-succulents-and-a-weathered-wooden-fence.webp 1280w",
+   "srcset": "/images/areas/beach-town-front-garden-with-palms-succulents-and-a-weathered-wooden-fence-640.webp 640w, /images/areas/beach-town-front-garden-with-palms-succulents-and-a-weathered-wooden-fence-880.webp 880w, /images/areas/beach-town-front-garden-with-palms-succulents-and-a-weathered-wooden-fence.webp 1280w",
    "smallWidth": 640,
    "width": 1280,
    "height": 853,
@@ -1482,7 +1482,7 @@
    "role": "hero",
    "src": "/images/areas/large-rural-lot-with-a-cleared-gravel-band-around-a-house-and-chaparral.webp",
    "small": "/images/areas/large-rural-lot-with-a-cleared-gravel-band-around-a-house-and-chaparral-640.webp",
-   "srcset": "/images/areas/large-rural-lot-with-a-cleared-gravel-band-around-a-house-and-chaparral-640.webp 640w, /images/areas/large-rural-lot-with-a-cleared-gravel-band-around-a-house-and-chaparral.webp 1152w",
+   "srcset": "/images/areas/large-rural-lot-with-a-cleared-gravel-band-around-a-house-and-chaparral-640.webp 640w, /images/areas/large-rural-lot-with-a-cleared-gravel-band-around-a-house-and-chaparral-880.webp 880w, /images/areas/large-rural-lot-with-a-cleared-gravel-band-around-a-house-and-chaparral.webp 1152w",
    "smallWidth": 640,
    "width": 1152,
    "height": 768,
@@ -1495,7 +1495,7 @@
    "role": "hero",
    "src": "/images/areas/beach-cottage-front-yard-with-sandy-soil-low-coastal-plants-and-a-picket-fence.webp",
    "small": "/images/areas/beach-cottage-front-yard-with-sandy-soil-low-coastal-plants-and-a-picket-fence-640.webp",
-   "srcset": "/images/areas/beach-cottage-front-yard-with-sandy-soil-low-coastal-plants-and-a-picket-fence-640.webp 640w, /images/areas/beach-cottage-front-yard-with-sandy-soil-low-coastal-plants-and-a-picket-fence.webp 1280w",
+   "srcset": "/images/areas/beach-cottage-front-yard-with-sandy-soil-low-coastal-plants-and-a-picket-fence-640.webp 640w, /images/areas/beach-cottage-front-yard-with-sandy-soil-low-coastal-plants-and-a-picket-fence-880.webp 880w, /images/areas/beach-cottage-front-yard-with-sandy-soil-low-coastal-plants-and-a-picket-fence.webp 1280w",
    "smallWidth": 640,
    "width": 1280,
    "height": 853,
@@ -1508,7 +1508,7 @@
    "role": "hero",
    "src": "/images/areas/mid-century-ranch-house-backyard-at-the-rim-of-a-canyon-with-native-shrubs.webp",
    "small": "/images/areas/mid-century-ranch-house-backyard-at-the-rim-of-a-canyon-with-native-shrubs-640.webp",
-   "srcset": "/images/areas/mid-century-ranch-house-backyard-at-the-rim-of-a-canyon-with-native-shrubs-640.webp 640w, /images/areas/mid-century-ranch-house-backyard-at-the-rim-of-a-canyon-with-native-shrubs.webp 1280w",
+   "srcset": "/images/areas/mid-century-ranch-house-backyard-at-the-rim-of-a-canyon-with-native-shrubs-640.webp 640w, /images/areas/mid-century-ranch-house-backyard-at-the-rim-of-a-canyon-with-native-shrubs-880.webp 880w, /images/areas/mid-century-ranch-house-backyard-at-the-rim-of-a-canyon-with-native-shrubs.webp 1280w",
    "smallWidth": 640,
    "width": 1280,
    "height": 853,
@@ -1521,7 +1521,7 @@
    "role": "hero",
    "src": "/images/areas/estate-driveway-lined-with-eucalyptus-and-citrus-trees-leading-to-a-spanish.webp",
    "small": "/images/areas/estate-driveway-lined-with-eucalyptus-and-citrus-trees-leading-to-a-spanish-640.webp",
-   "srcset": "/images/areas/estate-driveway-lined-with-eucalyptus-and-citrus-trees-leading-to-a-spanish-640.webp 640w, /images/areas/estate-driveway-lined-with-eucalyptus-and-citrus-trees-leading-to-a-spanish.webp 1024w",
+   "srcset": "/images/areas/estate-driveway-lined-with-eucalyptus-and-citrus-trees-leading-to-a-spanish-640.webp 640w, /images/areas/estate-driveway-lined-with-eucalyptus-and-citrus-trees-leading-to-a-spanish-880.webp 880w, /images/areas/estate-driveway-lined-with-eucalyptus-and-citrus-trees-leading-to-a-spanish.webp 1024w",
    "smallWidth": 640,
    "width": 1024,
    "height": 683,
@@ -1534,7 +1534,7 @@
    "role": "hero",
    "src": "/images/areas/rural-property-with-vineyard-rows-oak-trees-and-a-gravel-drive-under-a-wide.webp",
    "small": "/images/areas/rural-property-with-vineyard-rows-oak-trees-and-a-gravel-drive-under-a-wide-640.webp",
-   "srcset": "/images/areas/rural-property-with-vineyard-rows-oak-trees-and-a-gravel-drive-under-a-wide-640.webp 640w, /images/areas/rural-property-with-vineyard-rows-oak-trees-and-a-gravel-drive-under-a-wide.webp 1280w",
+   "srcset": "/images/areas/rural-property-with-vineyard-rows-oak-trees-and-a-gravel-drive-under-a-wide-640.webp 640w, /images/areas/rural-property-with-vineyard-rows-oak-trees-and-a-gravel-drive-under-a-wide-880.webp 880w, /images/areas/rural-property-with-vineyard-rows-oak-trees-and-a-gravel-drive-under-a-wide.webp 1280w",
    "smallWidth": 640,
    "width": 1280,
    "height": 853,
@@ -1547,7 +1547,7 @@
    "role": "hero",
    "src": "/images/areas/hillside-home-garden-beside-an-avocado-grove-with-rolling-green-hills.webp",
    "small": "/images/areas/hillside-home-garden-beside-an-avocado-grove-with-rolling-green-hills-640.webp",
-   "srcset": "/images/areas/hillside-home-garden-beside-an-avocado-grove-with-rolling-green-hills-640.webp 640w, /images/areas/hillside-home-garden-beside-an-avocado-grove-with-rolling-green-hills.webp 960w",
+   "srcset": "/images/areas/hillside-home-garden-beside-an-avocado-grove-with-rolling-green-hills-640.webp 640w, /images/areas/hillside-home-garden-beside-an-avocado-grove-with-rolling-green-hills-880.webp 880w, /images/areas/hillside-home-garden-beside-an-avocado-grove-with-rolling-green-hills.webp 960w",
    "smallWidth": 640,
    "width": 960,
    "height": 640,

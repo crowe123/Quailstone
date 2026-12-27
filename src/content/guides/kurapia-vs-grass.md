@@ -72,7 +72,7 @@ UC Davis and UC Agriculture and Natural Resources grew Kurapia in full sun on cl
 
 ### Davis and Irvine, 2016 to 2018
 
-A [second UC trial](https://ucanr.edu/sites/default/files/2020-04/323530.pdf) repeated the work at Davis and at the South Coast Research and Extension Center in Irvine, the Southern California site. UC again found no significant difference in appearance between irrigation levels. The recommended rate was 20 percent at Davis and **20 to 50 percent at Irvine**, where ratings ran somewhat lower. UC's authors suggest soil or the reclaimed irrigation water at Irvine as possible reasons.
+A [second UC trial](https://ucanr.edu/sites/default/files/2020-04/323530.pdf) repeated the work at Davis and at the South Coast Research and Extension Center in Irvine, the Southern California site. Again, UC found no significant difference in appearance between irrigation levels. The recommended rate was 20 percent at Davis and **20 to 50 percent at Irvine**, where ratings ran somewhat lower. Possible reasons, UC's authors suggest, are soil or the reclaimed irrigation water at Irvine.
 
 ### UC Riverside, 2019
 
@@ -80,7 +80,7 @@ UC Riverside tested mature Kurapia at 30, 45 and 60 percent of reference evapotr
 
 ### How to read the trials
 
-UC's Davis and Irvine trials watered single plants by drip under 3 inches of wood mulch, which is not the same as sprinklers over a closed carpet. None of the three reports measured foot traffic. UC Riverside's study ran for about two months in one summer and calls itself preliminary. The trials therefore establish that Kurapia survives and looks acceptable on little water, and they leave lawn-style use less fully tested.
+UC's Davis and Irvine trials watered single plants by drip under 3 inches of wood mulch, which is not the same as sprinklers over a closed carpet. None of the three reports measured foot traffic. The study at UC Riverside ran for about two months in one summer and calls itself preliminary. The trials therefore establish that Kurapia survives and looks acceptable on little water, and they leave lawn-style use less fully tested.
 
 ## Water use against a lawn
 
@@ -116,11 +116,11 @@ Kurapia Inc. recommends mowing monthly at 1 inch once the planting has filled in
 
 ## Cost and planting
 
-Kurapia is bought as plugs, so the plant bill is modest and the labor is in preparation.
+Because Kurapia is bought as plugs, the plant bill is modest and the labor is in preparation.
 
 ### Published prices
 
-Kurapia Inc. lists plant costs of about **$2.02 per square foot** for 'New White' at 15-inch spacing and about $3.12 at 12-inch spacing, before shipping, tax and all labor. LawnStarter puts the [national average for sod](https://www.lawnstarter.com/blog/cost/sod-price/) at about $1.65 per square foot installed. No reliable published San Diego price for installing either one could be found, so neither figure should be read as a local quote.
+Kurapia Inc. lists plant costs of about **$2.02 per square foot** for 'New White' at 15-inch spacing and about $3.12 at 12-inch spacing, before shipping, tax and all labor. By comparison, LawnStarter puts the [national average for sod](https://www.lawnstarter.com/blog/cost/sod-price/) at about $1.65 per square foot installed. No reliable published San Diego price for installing either one could be found, so neither figure should be read as a local quote.
 
 ### How a Kurapia planting is done
 

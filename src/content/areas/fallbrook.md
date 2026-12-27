@@ -50,7 +50,7 @@ Fallbrook is an unincorporated community of [32,267 people](https://en.wikipedia
 
 ### Soils described on the spot
 
-USDA named the [Fallbrook series](https://soilseries.sc.egov.usda.gov/OSD_Docs/F/FALLBROOK.html) from a type location about two miles south of town. The soil is deep, formed in weathered granitic rock on rolling hills with slopes of 5 to 75 percent, and USDA rates their permeability as moderately slow. The [Vista series](https://soilseries.sc.egov.usda.gov/OSD_Docs/V/VISTA.html) was described about two and a half miles southeast of town from decomposed granite. Its soils drain moderately rapidly but reach weathered rock only 20 to 40 inches down. Both descriptions list irrigated avocados and citrus among the uses, which is the agricultural history of these slopes in one line.
+About two miles south of town is the type location from which USDA named the [Fallbrook series](https://soilseries.sc.egov.usda.gov/OSD_Docs/F/FALLBROOK.html). The soil is deep, formed in weathered granitic rock on rolling hills with slopes of 5 to 75 percent, and USDA rates their permeability as moderately slow. The [Vista series](https://soilseries.sc.egov.usda.gov/OSD_Docs/V/VISTA.html) was described about two and a half miles southeast of town from decomposed granite. Its soils drain moderately rapidly but reach weathered rock only 20 to 40 inches down. Both descriptions list irrigated avocados and citrus among the uses, which is the agricultural history of these slopes in one line.
 
 Two yards a mile apart can therefore behave differently, one holding water and the other shedding it. Each address is looked up on the [Web Soil Survey](https://websoilsurvey.nrcs.usda.gov/app/), and a test hole confirms the map before irrigation is designed.
 
@@ -133,4 +133,4 @@ County Fire's standard is 100 feet from buildings: fire-resistive planting in th
 
 ### Do City of San Diego rules apply in Fallbrook?
 
-No. Fallbrook is unincorporated, so County rules apply, including the 500-square-foot landscape threshold and the County's 3-foot retaining wall exemption.
+No. Because Fallbrook is unincorporated, County rules apply, including the 500-square-foot landscape threshold and the County's 3-foot retaining wall exemption.

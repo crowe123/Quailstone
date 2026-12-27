@@ -53,7 +53,7 @@ Six kinds of retaining wall are built in residential yards, and they hold soil i
 
 ### How to read those prices
 
-Install-It-Direct's figures by wall system are planning numbers for taller, engineered walls inside large projects, so they sit above what a short garden wall costs. The same contractor reports $47 to $136 per square foot of face on 28 finished walls, most of them 1 to 3 feet tall. Staples Landscaping publishes [$45 to $110 per face foot](https://stapleslandscaping.com/cost-calculator/) for San Diego County, with engineering, drainage and geogrid at the higher end. LawnStarter's national figures run far lower and should not be read as local prices. The [retaining wall cost guide](/guide/retaining-wall-cost/) takes the local numbers apart.
+Install-It-Direct's figures by wall system are planning numbers for taller, engineered walls inside large projects, so they sit above what a short garden wall costs. The same contractor reports $47 to $136 per square foot of face on 28 finished walls, most of them 1 to 3 feet tall. For San Diego County, Staples Landscaping publishes [$45 to $110 per face foot](https://stapleslandscaping.com/cost-calculator/), with engineering, drainage and geogrid at the higher end. National figures from LawnStarter run far lower and should not be read as local prices. The [retaining wall cost guide](/guide/retaining-wall-cost/) takes the local numbers apart.
 
 ## Block and concrete walls
 
@@ -61,11 +61,11 @@ Three of the six types are made of concrete, and they differ in whether the wall
 
 ### Segmental block
 
-Segmental walls are stacked without mortar, and the [Concrete Masonry and Hardscapes Association](https://www.cmha.org/resource/srw-tec-004/) describes them as gravity structures that rely on self-weight to resist the retained soil. Taller segmental walls add layers of geogrid, a mesh laid back into compacted fill that turns the soil behind the wall into part of the structure. CMHA states that reinforced segmental walls have no theoretical maximum height when properly designed. Install-It-Direct lists curves, terraces and replaceable units among the strengths of the system, and granular backfill, a drain and a level base among its requirements.
+Segmental walls are stacked without mortar, and the [Concrete Masonry and Hardscapes Association](https://www.cmha.org/resource/srw-tec-004/) describes them as gravity structures that rely on self-weight to resist the retained soil. Taller segmental walls add layers of geogrid, a mesh laid back into compacted fill that turns the soil behind the wall into part of the structure. According to CMHA, reinforced segmental walls have no theoretical maximum height when properly designed. Install-It-Direct lists curves, terraces and replaceable units among the strengths of the system, and granular backfill, a drain and a level base among its requirements.
 
 ### CMU block
 
-Concrete masonry units form a cantilevered wall when they are reinforced with steel, grouted and tied to a footing. The City of San Diego publishes ready-made designs for this type in [Information Bulletin 221](https://www.sandiego.gov/development-services/forms-publications/information-bulletain/221), covering masonry walls up to **6 feet** with level or sloping backfill. City designs require the block cells to be grouted solid and the footing concrete to reach 3,000 pounds per square inch. CMU walls take stucco or stone veneer easily, which is why they are common beside houses and as seat walls.
+Concrete masonry units form a cantilevered wall when they are reinforced with steel, grouted and tied to a footing. The City of San Diego publishes ready-made designs for this type in [Information Bulletin 221](https://www.sandiego.gov/development-services/forms-publications/information-bulletain/221), covering masonry walls up to **6 feet** with level or sloping backfill. City designs require the block cells to be grouted solid and the footing concrete to reach 3,000 pounds per square inch. Because CMU walls take stucco or stone veneer easily, they are common beside houses and as seat walls.
 
 ### Poured concrete
 
@@ -93,11 +93,11 @@ Gabions are wire mesh containers filled with rock, and [Maccaferri](https://www.
 
 ### What the published details require
 
-The City's bulletin for masonry walls requires a perforated drain pipe at least 4 inches in diameter, wrapped in filter fabric, along the length of the wall. City details also call for a 12-inch layer of gravel directly behind the wall and forbid discharging the drain onto a neighboring property. CMHA's segmental wall guidance asks for at least 12 inches of free-draining aggregate behind the units and a drain pipe of at least 3 inches. Gravel and pipe handle incidental water only, according to CMHA, so surface water should be directed away from the top of the wall first.
+The City's bulletin for masonry walls requires a perforated drain pipe at least 4 inches in diameter, wrapped in filter fabric, along the length of the wall. In addition, City details call for a 12-inch layer of gravel directly behind the wall and forbid discharging the drain onto a neighboring property. CMHA's segmental wall guidance asks for at least 12 inches of free-draining aggregate behind the units and a drain pipe of at least 3 inches. Gravel and pipe handle incidental water only, according to CMHA, so surface water should be directed away from the top of the wall first.
 
 ### Clay and expansive soil
 
-Clay holds water and swells, which raises the pressure on any wall. The City's prescriptive masonry designs **may not be used to retain expansive soils**, and its bulletin specifies sandy or gravelly backfill. A wall on clay in the City therefore needs a licensed engineer's or architect's design even below 6 feet. Soil type is one of the first things Quailstone Landscaping checks on a wall site, together with what sits above the wall.
+Because clay holds water and swells, it raises the pressure on any wall. The City's prescriptive masonry designs **may not be used to retain expansive soils**, and its bulletin specifies sandy or gravelly backfill. A wall on clay in the City therefore needs a licensed engineer's or architect's design even below 6 feet. One of the first things Quailstone Landscaping checks on a wall site is soil type, together with what sits above the wall.
 
 ## Height limits, permits and engineering
 
@@ -105,7 +105,7 @@ Height limits come from three places: the local permit rule, the building code a
 
 ### The City of San Diego rule
 
-The City states that a permit is needed for [retaining walls more than three feet above the footing](https://www.sandiego.gov/sites/default/files/2025-02/when-is-a-permit-required.pdf), or for any wall supporting a surcharge. Surcharge means added load near the top of the wall, such as a driveway, a building or a slope. City zoning rules separately limit wall heights in required yards, which the bulletin summarizes. Other cities and the unincorporated county set their own thresholds, and the [permit guide](/guide/retaining-wall-permit/) covers the City process.
+The City states that a permit is needed for [retaining walls more than three feet above the footing](https://www.sandiego.gov/sites/default/files/2025-02/when-is-a-permit-required.pdf), or for any wall supporting a surcharge. Surcharge means added load near the top of the wall, such as a driveway, a building or a slope. Separately, City zoning rules limit wall heights in required yards, which the bulletin summarizes. Other cities and the unincorporated county set their own thresholds, and the [permit guide](/guide/retaining-wall-permit/) covers the City process.
 
 ### The building code
 
@@ -113,11 +113,11 @@ The 2022 [California Building Code](https://up.codes/viewer/california/ca-buildi
 
 ### Manufacturer limits for segmental block
 
-CMHA advises that unreinforced segmental walls can typically be built **3 to 4 feet high**, or less with poor soil or surcharge loads. CMHA measures that height from the top of the leveling pad, including the buried courses. A Belgard [technical note](https://www.belgardcommercial.com/wp-content/uploads/2023/10/Belgard-Technical-Note-Calculating-the-Maximum-Gravity-Wall-Height-for-SRW.pdf) explains that a block's published maximum gravity height assumes ideal conditions: no slope above, no surcharge, clean sand or gravel behind the wall and no slope at the toe. Sites that miss any one of those conditions need a lower wall or geogrid.
+CMHA advises that unreinforced segmental walls can typically be built **3 to 4 feet high**, or less with poor soil or surcharge loads. In CMHA's guidance, that height is measured from the top of the leveling pad, including the buried courses. A Belgard [technical note](https://www.belgardcommercial.com/wp-content/uploads/2023/10/Belgard-Technical-Note-Calculating-the-Maximum-Gravity-Wall-Height-for-SRW.pdf) explains that a block's published maximum gravity height assumes ideal conditions: no slope above, no surcharge, clean sand or gravel behind the wall and no slope at the toe. Sites that miss any one of those conditions need a lower wall or geogrid.
 
 ### Terraced walls
 
-Two short walls are not automatically two separate walls. CMHA's rule of thumb is that terraces act independently only when the distance between them is at least twice the height of the lower wall. Closer terraces are analyzed as a single taller wall, since the upper wall loads the lower one.
+Two short walls are not automatically two separate walls. As a rule of thumb from CMHA, terraces act independently only when the distance between them is at least twice the height of the lower wall. Closer terraces are analyzed as a single taller wall, since the upper wall loads the lower one.
 
 ## Which wall fits which site
 
@@ -146,7 +146,7 @@ Gravity walls of block, boulder or gabion suit low heights and curves, while rei
 
 ### How tall can a retaining wall be without engineering?
 
-In the City of San Diego, a wall more than 3 feet above its footing needs a permit, and the City's ready-made masonry designs stop at 6 feet. CMHA puts unreinforced segmental walls at 3 to 4 feet in good conditions.
+In the City of San Diego, a wall more than 3 feet above its footing needs a permit, and the City's ready-made masonry designs stop at 6 feet. In good conditions, CMHA puts unreinforced segmental walls at 3 to 4 feet.
 
 ### Which retaining wall is cheapest?
 

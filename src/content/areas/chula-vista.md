@@ -52,7 +52,7 @@ West Chula Vista grew first, in the decades when lemon groves made the city a ce
 
 ### Nine inches of rain and a mild winter
 
-Chula Vista is slightly drier than central San Diego. The 1991 to 2020 climate normal for the city is **9.20 inches of rain a year** against the 9.79 inches the [National Weather Service](https://www.weather.gov/source/sgx/climate/LAXWRKPCP) lists for San Diego International. The [USDA map](https://planthardiness.ars.usda.gov/) places ZIP codes 91910, 91913 and 91915 in hardiness zone 10b, where the average coldest night of the year falls between 35 and 40 degrees. Frost is therefore rare but not unknown, since the station record low is 24 degrees. A planting plan here leans on plants that need little summer water, and the [drought-tolerant landscaping](/services/drought-tolerant/) service covers how those plants are grouped and irrigated.
+Compared with central San Diego, Chula Vista is slightly drier. The 1991 to 2020 climate normal for the city is **9.20 inches of rain a year** against the 9.79 inches the [National Weather Service](https://www.weather.gov/source/sgx/climate/LAXWRKPCP) lists for San Diego International. The [USDA map](https://planthardiness.ars.usda.gov/) places ZIP codes 91910, 91913 and 91915 in hardiness zone 10b, where the average coldest night of the year falls between 35 and 40 degrees. Frost is therefore rare but not unknown, since the station record low is 24 degrees. A planting plan here leans on plants that need little summer water, and the [drought-tolerant landscaping](/services/drought-tolerant/) service covers how those plants are grouped and irrigated.
 
 ### Two water agencies, split by geography
 
@@ -99,7 +99,7 @@ Quailstone Landscaping serves both halves of the city, from the older streets ne
 
 ### Routes and transit
 
-Interstate 5 and Interstate 805 carry north–south traffic through the west side, and State Route 125, the South Bay Expressway toll road, serves Eastlake and Otay Ranch. The Blue Line trolley stops at E Street, H Street and Palomar Street. State Route 54 runs along the north edge of the city and links both halves to the East County.
+Interstate 5 and Interstate 805 carry north–south traffic through the west side, and State Route 125, the South Bay Expressway toll road, serves Eastlake and Otay Ranch. On the Blue Line, the trolley stops at E Street, H Street and Palomar Street. State Route 54 runs along the north edge of the city and links both halves to the East County.
 
 [[embed]]
 
@@ -115,7 +115,7 @@ Sweetwater Authority serves the western and central parts of the city within its
 
 ### Can my Chula Vista HOA stop me from removing my lawn?
 
-No. Civil Code section 4735 voids association rules that prohibit low-water plants or artificial turf as a replacement for grass. The association may still review the design against its written standards.
+No. Under Civil Code section 4735, association rules that prohibit low-water plants or artificial turf as a replacement for grass are void. The association may still review the design against its written standards.
 
 ### How much rain does Chula Vista get?
 

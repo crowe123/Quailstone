@@ -38,11 +38,14 @@ for (const [page, list] of Object.entries(shots)) {
     const base = `${name}`;
     const big = await fit(png, [1280, 1152, 1024, 960], 150 * 1024), small = await fit(png, [640, 576], 80 * 1024);
     fs.writeFileSync(path.join(dir, base + '.webp'), big); fs.writeFileSync(path.join(dir, base + '-640.webp'), small);
+    // Header photos also get a mid-size file, so phones do not download the desktop image.
+    let mid = null;
+    if (role === 'hero') { mid = await fit(png, [880], 70 * 1024); fs.writeFileSync(path.join(dir, base + '-880.webp'), mid); }
     if (big.length > 150 * 1024) heavy.push(base);
     const meta = await sharp(big).metadata(), sm = await sharp(small).metadata();
     const web = `/images/${page.split('/')[0]}/${base}`;
     const prefix = role === 'before' ? 'Example “before” image: ' : role === 'after' ? 'Example “after” image: ' : 'Example image: ';
-    lib[page].push({ role, src: `${web}.webp`, small: `${web}-640.webp`, srcset: `${web}-640.webp ${sm.width}w, ${web}.webp ${meta.width}w`, smallWidth: sm.width, width: meta.width, height: meta.height, alt: cap(scene), caption: prefix + scene + '.' });
+    lib[page].push({ role, src: `${web}.webp`, small: `${web}-640.webp`, srcset: mid ? `${web}-640.webp ${sm.width}w, ${web}-880.webp 880w, ${web}.webp ${meta.width}w` : `${web}-640.webp ${sm.width}w, ${web}.webp ${meta.width}w`, smallWidth: sm.width, width: meta.width, height: meta.height, alt: cap(scene), caption: prefix + scene + '.' });
   }
 }
 fs.writeFileSync('src/data/image-library.json', JSON.stringify(lib, null, 1) + '\n');

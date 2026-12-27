@@ -75,7 +75,7 @@ Format: URL | order | searchPhrase | entity (H1) | notes. Link only to URLs list
 ## Articles (URL | order | searchPhrase | entity (H1) | category | moneyPage)
 /articles/fall-planting/ | 1 | fall planting season southern california | Fall Planting Season | Seasonal | drought-tolerant
 /articles/santa-ana-prep/ | 2 | santa ana wind yard preparation | Santa Ana Wind Yard Preparation | Seasonal | brush-clearing
-/articles/turf-conversion-job/ | 3 | front yard turf conversion steps | Front Yard Turf Conversion | Walkthrough | turf-removal
+/articles/turf-conversion/ | 3 | front yard turf conversion steps | Front Yard Turf Conversion | Walkthrough | turf-removal
 /articles/paver-patio-job/ | 4 | paver patio installation steps | Paver Patio Installation | Walkthrough | pavers
 /articles/zone-0-timeline/ | 5 | zone 0 timeline california | Zone 0 Timeline | News | zone-0-landscaping
 /articles/2026-water-rates/ | 6 | san diego water rates 2026 | San Diego Water Rates 2026 | News | sprinkler-repair
