@@ -8,7 +8,7 @@ h1: Zone 0 Landscaping
 searchPhrase: zone 0 san diego
 entity: Zone 0 Landscaping
 blurb: Ember-resistant retrofits of the first five feet around a structure, built to the City of San Diego's published Zone 0 guidelines.
-lead: '<a href="/">Quailstone Landscaping</a> builds Zone 0 landscaping for homes in Very High Fire Hazard Severity Zones, which the City of San Diego puts at roughly 142,571 acres, replacing wood mulch within five feet of walls with gravel, pavers or concrete.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges Zone 0 landscaping for homes in Very High Fire Hazard Severity Zones, which the City of San Diego puts at roughly 142,571 acres, work that replaces wood mulch within five feet of walls with gravel, pavers or concrete.'
 prompt: "Zone 0 landscaping in San Diego: call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 standards:
@@ -105,7 +105,7 @@ The new strip does not replace the older brush rules. City code still sets [Zone
 ## How a Zone 0 retrofit runs
 
 <ol class="steps">
-<li><span class="step-label">Step 1</span><span class="step-title">Zone check and site walk</span><p>Quailstone confirms the address on the City's fire hazard map, then measures the five-foot strip around every wall, deck and stair.</p></li>
+<li><span class="step-label">Step 1</span><span class="step-title">Zone check and site walk</span><p>The address is confirmed on the City's fire hazard map, then the five-foot strip around every wall, deck and stair is measured.</p></li>
 <li><span class="step-label">Step 2</span><span class="step-title">Written scope by item</span><p>The scope lists each plant, fence section and stored item inside the strip, with the guideline that applies and the surface that replaces it.</p></li>
 <li><span class="step-label">Step 3</span><span class="step-title">Removal and resurfacing</span><p>Mulch, leaf litter and non-compliant plants are removed, irrigation is capped or rerouted, and gravel, pavers or concrete are installed with fall away from the house.</p></li>
 <li><span class="step-label">Step 4</span><span class="step-title">Tree pruning and walk-through</span><p>Branches are cleared from walls and the roofline, and the finished strip is checked against the City's guidelines item by item.</p></li>

@@ -7,7 +7,7 @@ description: "Artificial turf cost in San Diego: published ranges of $12 to $22 
 h1: Artificial Turf Cost
 searchPhrase: artificial turf cost san diego
 entity: artificial turf cost
-lead: '<a href="/">Quailstone Landscaping</a> prices artificial turf cost by the measured square foot, in a market where the regional turf rebate lists synthetic turf as not approved and the Contractors State License Board caps a down payment at $1,000 or ten percent, whichever is less.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes artificial turf cost ranges by the square foot, in a market where the regional turf rebate lists synthetic turf as not approved and the Contractors State License Board caps a down payment at $1,000 or ten percent, whichever is less.'
 prompt: "For a written, line-item artificial turf price on a San Diego yard, call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 siblings:
@@ -52,7 +52,7 @@ sources:
 
 ## Artificial turf cost San Diego sources publish
 
-Artificial turf is sold by the installed square foot, and the published San Diego figures come from contractors who post their own numbers. No survey of local turf prices by a trade body or public agency was found, so each range below is tied to the page that states it. Quailstone Landscaping uses these sources because a reader can open every one and check the figure.
+Artificial turf is sold by the installed square foot, and the published San Diego figures come from contractors who post their own numbers. No survey of local turf prices by a trade body or public agency was found, so each range below is tied to the page that states it. Quailstone Landscaping publishes ranges from these sources because a reader can open every one and check the figure.
 
 ### Published price ranges
 
@@ -205,7 +205,7 @@ The Staples range is a planning figure that its own page says is not a quote, an
 
 ### Where no reliable local figure exists
 
-No independent survey of San Diego turf prices was found, and no reliable published local price for sod was found either. National guides fill those gaps on other websites, and a national price is not a San Diego price. Quailstone Landscaping prints the national sod figure above only with that label, and prints no local payback period at all.
+No independent survey of San Diego turf prices was found, and no reliable published local price for sod was found either. National guides fill those gaps on other websites, and a national price is not a San Diego price. Quailstone Landscaping publishes the national sod figure above only with that label, and publishes no local payback period at all.
 
 ### The drawbacks that a price does not show
 
@@ -221,7 +221,7 @@ Published prices age, and the pages cited here are revised by their owners. Mate
 
 ## Bottom line and common questions
 
-Artificial turf in San Diego County is published at twelve to twenty-two dollars per installed square foot for an ordinary lawn, with pet systems and putting greens above that. Access, demolition and the base move a bid more than the turf product does. Turf earns no rebate, saves the water and mowing bills, runs hot in sun and has to be replaced when it wears out. Quailstone Landscaping gives a written, line-item price after a site visit, and the [landscaping cost guide](/guide/landscaping-cost/) covers the rest of a yard.
+Artificial turf in San Diego County is published at twelve to twenty-two dollars per installed square foot for an ordinary lawn, with pet systems and putting greens above that. Access, demolition and the base move a bid more than the turf product does. Turf earns no rebate, saves the water and mowing bills, runs hot in sun and has to be replaced when it wears out. Artificial turf arranged through Quailstone Landscaping is priced in a written, line-item scope after a site visit, and the [landscaping cost guide](/guide/landscaping-cost/) covers the rest of a yard.
 
 [[phone]]
 

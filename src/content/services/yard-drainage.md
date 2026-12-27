@@ -8,7 +8,7 @@ h1: Yard Drainage
 searchPhrase: yard drainage san diego
 entity: Yard Drainage
 blurb: French drains, area drains, channel drains, regrading and downspout routing for yards that pond or shed water toward the house.
-lead: '<a href="/">Quailstone Landscaping</a> designs yard drainage for lots where the National Weather Service records a normal 9.79 inches of rain a year at San Diego International Airport and where USDA describes Diablo clay as 45 to 60 percent clay with slow permeability.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges yard drainage for lots where the National Weather Service records a normal 9.79 inches of rain a year at San Diego International Airport and where USDA describes Diablo clay as 45 to 60 percent clay with slow permeability.'
 prompt: "Yard drainage in San Diego: call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 standards:
@@ -115,7 +115,7 @@ Trench depth, the distance to a legal outlet and the surface being crossed set t
 ## How a yard drainage job runs
 
 <ol class="steps">
-<li><span class="step-label">Step 1</span><span class="step-title">Find where the water comes from</span><p>Quailstone checks levels around the house with a level, counts the downspouts, looks up the mapped soil and marks where water ponds.</p></li>
+<li><span class="step-label">Step 1</span><span class="step-title">Find where the water comes from</span><p>Levels around the house are checked with a level, the downspouts are counted, the mapped soil is looked up and ponding spots are marked.</p></li>
 <li><span class="step-label">Step 2</span><span class="step-title">Choose the outlet first</span><p>The scope names the discharge point, the drain type for each problem area, pipe sizes and linear feet, and any permit the outlet needs.</p></li>
 <li><span class="step-label">Step 3</span><span class="step-title">Trench, pipe and regrade</span><p>Utilities are located before digging, pipe is laid with continuous fall and cleanouts, and the surface is graded toward the inlets.</p></li>
 <li><span class="step-label">Step 4</span><span class="step-title">Water test</span><p>Each inlet is flooded with a hose and the outlet is watched, so that a flat spot or a blocked fitting shows before the trench is covered.</p></li>

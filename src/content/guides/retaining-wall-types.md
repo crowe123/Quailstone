@@ -7,7 +7,7 @@ description: "Retaining wall types compared: how segmental block, CMU, poured co
 h1: Retaining Wall Types
 searchPhrase: retaining wall types
 entity: retaining wall types
-lead: '<a href="/">Quailstone Landscaping</a> sorts retaining wall types by two published thresholds: the City of San Diego requires a permit above 3 feet measured from the footing, and the Concrete Masonry and Hardscapes Association puts unreinforced segmental walls at 3 to 4 feet.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes this retaining wall types guide around two published thresholds: the City of San Diego requires a permit above 3 feet measured from the footing, and the Concrete Masonry and Hardscapes Association puts unreinforced segmental walls at 3 to 4 feet.'
 prompt: "Choosing a retaining wall in San Diego: call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 siblings:
@@ -97,7 +97,7 @@ The City's bulletin for masonry walls requires a perforated drain pipe at least 
 
 ### Clay and expansive soil
 
-Because clay holds water and swells, it raises the pressure on any wall. The City's prescriptive masonry designs **may not be used to retain expansive soils**, and its bulletin specifies sandy or gravelly backfill. A permitted wall that retains expansive soil in the City therefore needs a licensed engineer's or architect's design even below 6 feet. One of the first things Quailstone Landscaping checks on a wall site is soil type, together with what sits above the wall.
+Because clay holds water and swells, it raises the pressure on any wall. The City's prescriptive masonry designs **may not be used to retain expansive soils**, and its bulletin specifies sandy or gravelly backfill. A permitted wall that retains expansive soil in the City therefore needs a licensed engineer's or architect's design even below 6 feet. Soil type is one of the first things checked on a wall site, together with what sits above the wall.
 
 ## Height limits, permits and engineering
 
@@ -134,11 +134,11 @@ Site conditions narrow the choice quickly.
 
 ### Limits and common misunderstandings
 
-Height on a plan is not the height the rules measure, since both the code and the City count buried wall above the footing. Geogrid needs excavation behind the wall, so it cannot always be used against a property line. Drain pipe that has no outlet does nothing, and the [yard drainage page](/services/yard-drainage/) covers where the water can legally go. No lifespan figure on this page comes from a local test, and the LawnStarter ranges are national generalizations. Quailstone Landscaping describes each wall type on the [retaining walls page](/services/retaining-walls/).
+Height on a plan is not the height the rules measure, since both the code and the City count buried wall above the footing. Geogrid needs excavation behind the wall, so it cannot always be used against a property line. Drain pipe that has no outlet does nothing, and the [yard drainage page](/services/yard-drainage/) covers where the water can legally go. No lifespan figure on this page comes from a local test, and the LawnStarter ranges are national generalizations. Each wall type is described on the [retaining walls page](/services/retaining-walls/).
 
 ## Bottom line and common questions
 
-Gravity walls of block, boulder or gabion suit low heights and curves, while reinforced CMU and poured concrete suit tight, tall or loaded sites. Drainage and the soil behind the wall decide service life more than the facing material does. Quailstone Landscaping states the wall type, drain and any engineering as separate lines in a written scope.
+Gravity walls of block, boulder or gabion suit low heights and curves, while reinforced CMU and poured concrete suit tight, tall or loaded sites. Drainage and the soil behind the wall decide service life more than the facing material does. A written scope states the wall type, drain and any engineering as separate lines.
 
 [[phone]]
 

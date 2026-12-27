@@ -9,7 +9,7 @@ h1: Landscaping
 searchPhrase: landscaping poway
 entity: landscaping
 blurb: The highest share of very high fire hazard land in the county, cobbly clay and rock, and a City-run water supply.
-lead: '<a href="/">Quailstone Landscaping</a> provides landscaping in Poway, where the City says the state map puts over 90% of its geography in a Fire Hazard Severity Zone and Municipal Code Chapter 8.94 defines a water efficiency measure of irrigating only between 6 p.m. and 10 a.m.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges landscaping in Poway, where the City says the state map puts over 90% of its geography in a Fire Hazard Severity Zone and Municipal Code Chapter 8.94 defines a water efficiency measure of irrigating only between 6 p.m. and 10 a.m.'
 prompt: "Landscaping in Poway, the City in the Country: call Quailstone Landscaping."
 lat: 32.97
 lng: -117.03861
@@ -62,13 +62,13 @@ Homes next to open space or a conservation easement may need a Fire Department a
 
 The USDA's reference site for the [Olivenhain soil series](https://soilseries.sc.egov.usda.gov/OSD_Docs/O/OLIVENHAIN.html) lies about 2 miles northwest of Poway, east of Pomerado Road. The series is a very cobbly loam over very cobbly clay, and the USDA rates its permeability as **very slow**. One San Diego contractor's [cost calculator](https://stapleslandscaping.com/cost-calculator/) likewise notes that rock or hardpan, with rock excavation and hand digging, is common in Poway. Cobble slows every trench and planting hole, and slow-draining clay means irrigation has to be applied in short cycles to avoid runoff.
 
-## How Quailstone handles a Poway job
+## How a Poway job runs
 
-Quailstone Landscaping begins a Poway project by marking the three ignition zones on the plan, because they decide what may be planted where.
+A Poway project begins with the three ignition zones marked on the plan, because they decide what may be planted where.
 
 <ol class="steps">
 <li><span class="step-label">Step 1</span><span class="step-title">Map the zones and the open-space edge</span><p>Distances of 5, 30 and 100 feet are measured from each structure, and any boundary with open space is noted for the Fire Department.</p></li>
-<li><span class="step-label">Step 2</span><span class="step-title">Dig test holes</span><p>Quailstone checks for cobble, clay and rock before pricing trenches, footings and planting.</p></li>
+<li><span class="step-label">Step 2</span><span class="step-title">Dig test holes</span><p>The holes show any cobble, clay and rock before trenches, footings and planting are priced.</p></li>
 <li><span class="step-label">Step 3</span><span class="step-title">Design from the house outward</span><p>Hardscape and gravel sit nearest the walls, low irrigated planting comes next, and thinned vegetation fills the outer zone.</p></li>
 <li><span class="step-label">Step 4</span><span class="step-title">Build in order</span><p>Drainage and grading come first, followed by paving, drip irrigation and planting.</p></li>
 </ol>
@@ -83,7 +83,7 @@ Rainfall averages 13.55 inches a year in the Poway station table on Wikipedia, w
 
 ## Neighborhoods, landmarks and routes
 
-Quailstone Landscaping serves the whole city, from the older streets near Old Poway Park to the streets near Lake Poway.
+Poway landscaping work is arranged across the whole city, from the older streets near Old Poway Park to the streets near Lake Poway.
 
 ### Areas
 

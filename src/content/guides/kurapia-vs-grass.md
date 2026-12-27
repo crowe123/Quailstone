@@ -7,7 +7,7 @@ description: "Kurapia vs grass in San Diego: University of California trial resu
 h1: Kurapia vs Grass
 searchPhrase: kurapia vs grass
 entity: kurapia vs grass
-lead: '<a href="/">Quailstone Landscaping</a> judges kurapia vs grass from University of California trials: UC Davis recommended irrigating established Kurapia at 20 percent of reference evapotranspiration, and UC Riverside found watering frequency mattered more than volume between 30 and 60 percent.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes this guide to kurapia vs grass from University of California trials: UC Davis recommended irrigating established Kurapia at 20 percent of reference evapotranspiration, and UC Riverside found watering frequency mattered more than volume between 30 and 60 percent.'
 prompt: "Kurapia or a grass lawn in San Diego: call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 siblings:
@@ -137,7 +137,7 @@ Homeowners replacing a lawn usually ask about the rebate first, and Kurapia is n
 
 ### Whether Kurapia counts for the turf rebate
 
-SoCal Water$mart's [turf replacement program](https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/) requires three plants per 100 square feet of converted area, and its program page does not name Kurapia either way. Kurapia Inc. states that the Metropolitan Water District of Southern California has approved the plant, and it also tells buyers to confirm with their own water district. The San Diego County Water Authority's [rebate flyer](https://www.sdcwa.org/wp-content/uploads/2026/04/Turf-Removal-Rebate-Process-Flyer-Spring-2026-1.pdf) does not mention Kurapia. Quailstone Landscaping therefore treats eligibility as unconfirmed until the program approves a specific application, and the [turf rebate guide](/guide/turf-rebate/) explains that approval must come before the grass is removed.
+SoCal Water$mart's [turf replacement program](https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/) requires three plants per 100 square feet of converted area, and its program page does not name Kurapia either way. Kurapia Inc. states that the Metropolitan Water District of Southern California has approved the plant, and it also tells buyers to confirm with their own water district. The San Diego County Water Authority's [rebate flyer](https://www.sdcwa.org/wp-content/uploads/2026/04/Turf-Removal-Rebate-Process-Flyer-Spring-2026-1.pdf) does not mention Kurapia. Kurapia eligibility is therefore best treated as unconfirmed until the program approves a specific application, and the [turf rebate guide](/guide/turf-rebate/) explains that approval must come before the grass is removed.
 
 ### Other lawn alternatives
 
@@ -152,7 +152,7 @@ Kurapia fits sunny front yards, parkways and slopes that are looked at more than
 
 ## Bottom line and common questions
 
-Kurapia held its appearance in University of California trials on a fraction of a lawn's water, and it asks for edging, mowing and tolerance of bees in return. Grass remains the better surface for sport and for gardens where frost is regular. Quailstone Landscaping sets out both options with their water figures in a written scope.
+Kurapia held its appearance in University of California trials on a fraction of a lawn's water, and it asks for edging, mowing and tolerance of bees in return. Grass remains the better surface for sport and for gardens where frost is regular. A written scope sets out both options with their water figures.
 
 [[phone]]
 

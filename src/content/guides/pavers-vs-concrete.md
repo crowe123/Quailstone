@@ -7,7 +7,7 @@ description: "Pavers vs concrete for a San Diego patio: published local prices, 
 h1: Pavers vs Concrete
 searchPhrase: pavers vs concrete patio
 entity: pavers vs concrete
-lead: '<a href="/">Quailstone Landscaping</a> weighs pavers vs concrete on two published facts: the National Ready Mixed Concrete Association limits slab joint spacing to 15 feet, and USDA records Diablo clay cracking up to 2 inches wide when dry.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes this pavers vs concrete guide around two published facts: the National Ready Mixed Concrete Association limits slab joint spacing to 15 feet, and USDA records Diablo clay cracking up to 2 inches wide when dry.'
 prompt: "Pavers or concrete for a San Diego patio: call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 siblings:
@@ -97,7 +97,7 @@ Cracking is the question most homeowners ask first, and the trade's own guidance
 
 ### What expansive clay adds
 
-Ground that swells when wet and shrinks when dry moves whatever sits on top. USDA's description of the [Diablo series](https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DIABLO.html), a clay soil of the California Coast Ranges, records dry-season cracks from half an inch to 2 inches wide that close again when the soil is wetted. A rigid slab over that kind of ground is lifted and dropped unevenly through the year. Pavers ride the same movement on their joints, although a thin or poorly compacted base still settles into dips. The [USDA Web Soil Survey](https://websoilsurvey.nrcs.usda.gov/app/) shows the mapped soil for any address, and Quailstone Landscaping checks it before recommending either surface.
+Ground that swells when wet and shrinks when dry moves whatever sits on top. USDA's description of the [Diablo series](https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DIABLO.html), a clay soil of the California Coast Ranges, records dry-season cracks from half an inch to 2 inches wide that close again when the soil is wetted. A rigid slab over that kind of ground is lifted and dropped unevenly through the year. Pavers ride the same movement on their joints, although a thin or poorly compacted base still settles into dips. The [USDA Web Soil Survey](https://websoilsurvey.nrcs.usda.gov/app/) shows the mapped soil for any address, and the mapped soil is checked before either surface is recommended.
 
 ### Repair and access to buried pipes
 
@@ -141,7 +141,7 @@ Neither surface is right for every job, and many yards use both.
 
 ## Bottom line and common questions
 
-Poured concrete costs less to install and suits small, simple areas on stable ground. Interlocking pavers cost more, tolerate San Diego's clay better and can be opened for repairs without leaving a scar. Quailstone Landscaping prices both surfaces from the same measured area, so the difference is visible line by line.
+Poured concrete costs less to install and suits small, simple areas on stable ground. Interlocking pavers cost more, tolerate San Diego's clay better and can be opened for repairs without leaving a scar. Pavers and concrete are both priced from the same measured area, so the difference is visible line by line.
 
 [[phone]]
 

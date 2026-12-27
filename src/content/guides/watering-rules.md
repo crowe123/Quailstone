@@ -7,7 +7,7 @@ description: "City of San Diego permanent watering rules: before 10 a.m. or afte
 h1: Watering Restrictions
 searchPhrase: san diego watering restrictions
 entity: watering restrictions
-lead: '<a href="/">Quailstone Landscaping</a> lists the permanent watering restrictions of the City of San Diego, which allow landscape irrigation only before 10 a.m. or after 6 p.m. and bar it within 48 hours after measurable rainfall under Municipal Code section 67.3803.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes the permanent watering restrictions of the City of San Diego, which allow landscape irrigation only before 10 a.m. or after 6 p.m. and bar it within 48 hours after measurable rainfall under Municipal Code section 67.3803.'
 prompt: "For sprinklers set to the San Diego watering rules, call Quailstone Landscaping."
 mapQuery: San Diego, CA
 siblings:
@@ -90,7 +90,7 @@ Runoff comes from applying water faster than the soil accepts it, and from heads
 
 ### Leaks
 
-Leaks have two deadlines in the code, since a customer must act upon discovery and in any case within 72 hours of City notice. Stuck valves, cracked lateral pipe and broken heads are the common sources in an irrigation system. Quailstone Landscaping runs each station and reads the meter with everything shut off, as the [sprinkler repair page](/services/sprinkler-repair/) describes.
+Leaks have two deadlines in the code, since a customer must act upon discovery and in any case within 72 hours of City notice. Stuck valves, cracked lateral pipe and broken heads are the common sources in an irrigation system. Each station is run and the meter is read with everything shut off, as the [sprinkler repair page](/services/sprinkler-repair/) describes.
 
 ## How to set a controller to comply
 
@@ -144,7 +144,7 @@ The City's permanent rules do not end when a drought emergency ends, because the
 
 ## Bottom line and common questions
 
-City of San Diego customers may irrigate before 10 a.m. or after 6 p.m., never within 48 hours after measurable rain, without runoff, and with leaks fixed within 72 hours of notice. Quailstone Landscaping programs controllers to those rules as part of irrigation repair, and the price of water is covered in the [water rates article](/articles/2026-water-rates/).
+City of San Diego customers may irrigate before 10 a.m. or after 6 p.m., never within 48 hours after measurable rain, without runoff, and with leaks fixed within 72 hours of notice. Controllers are programmed to those rules as part of irrigation repair, and the price of water is covered in the [water rates article](/articles/2026-water-rates/).
 
 [[phone]]
 

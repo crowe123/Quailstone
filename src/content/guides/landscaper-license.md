@@ -7,7 +7,7 @@ description: "California landscaping license rules: what the C-27 class covers, 
 h1: Landscaping License
 searchPhrase: landscaping license california
 entity: landscaping license
-lead: '<a href="/">Quailstone Landscaping</a> sets out the landscaping license rules as the state publishes them: the C-27 classification covers landscape construction, and the Contractors State License Board requires a license for any landscaping project of $1,000 or more.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes the landscaping license rules as the state sets them out: the C-27 classification covers landscape construction, and the Contractors State License Board requires a license for any landscaping project of $1,000 or more.'
 prompt: "Questions about a landscaping license in California: call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 siblings: [contractor-deposit, hiring-a-landscaper, landscaper-ghosted, who-to-hire]
@@ -113,11 +113,11 @@ CSLB's [complaint guide](https://www.cslb.ca.gov/Resources/GuidesAndPublications
 
 ### Which choice fits which job
 
-Unlicensed help suits a genuinely small task under the threshold, done by one person, with no permit involved, such as planting a few shrubs. Regular gardeners suit recurring upkeep, which generally needs no contractor license. Licensed C-27 contractors suit anything on the Board's project list at $1,000 or more, and any job with a permit or a crew. Quailstone Landscaping describes the scope of that construction work on its [landscaping page](/services/landscaping/), and the [deposit guide](/guide/contractor-deposit/) explains the payment limits that attach to it.
+Unlicensed help suits a genuinely small task under the threshold, done by one person, with no permit involved, such as planting a few shrubs. Regular gardeners suit recurring upkeep, which generally needs no contractor license. Licensed C-27 contractors suit anything on the Board's project list at $1,000 or more, and any job with a permit or a crew. The [landscaping page](/services/landscaping/) describes the scope of that construction work, and the [deposit guide](/guide/contractor-deposit/) explains the payment limits that attach to it.
 
 ## Bottom line and common questions
 
-California draws the line at $1,000 in combined labor and materials, and a permit or a single helper removes the exemption at any price. The C-27 classification covers landscape construction from grading to irrigation, and the state record shows whether a given license is active, bonded and insured. Quailstone Landscaping recommends running that check on every bidder before comparing prices, using the [hiring checklist](/guide/hiring-a-landscaper/).
+California draws the line at $1,000 in combined labor and materials, and a permit or a single helper removes the exemption at any price. The C-27 classification covers landscape construction from grading to irrigation, and the state record shows whether a given license is active, bonded and insured. Every bidder should be run through that check before prices are compared, using the [hiring checklist](/guide/hiring-a-landscaper/).
 
 [[phone]]
 

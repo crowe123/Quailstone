@@ -7,7 +7,7 @@ description: "Landscape designer vs landscape architect in California: what each
 h1: Landscape Designer vs Landscape Architect
 searchPhrase: landscape designer vs landscape architect
 entity: landscape designer vs landscape architect
-lead: '<a href="/">Quailstone Landscaping</a> compares landscape designer vs landscape architect by what state law lets each draw: Business and Professions Code section 5641 limits unlicensed designers to planting and concept plans, and the Landscape Architects Technical Committee requires six years of credit for a license.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes landscape designer vs landscape architect differences by what state law lets each draw: Business and Professions Code section 5641 limits unlicensed designers to planting and concept plans, and the Landscape Architects Technical Committee requires six years of credit for a license.'
 prompt: "Landscape designer vs landscape architect for a San Diego yard: call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 siblings: [landscaper-license, hiring-a-landscaper, landscape-design-cost, mwelo-rules, contractor-deposit]
@@ -61,7 +61,7 @@ California's [C-27 classification](https://www.law.cornell.edu/regulations/calif
 
 ### The gardener
 
-CSLB's sheet [Choosing the Right Landscaper](https://www.cslb.ca.gov/Resources/GuidesAndPublications/Fast_Facts-Landscaping_2025.pdf) says gardeners who maintain landscaping and are paid on a regular basis generally do not need a C-27 license. CSLB gives the exception in the same passage: a gardener who installs construction-related extras, or does repairs of $1,000 or more, needs a license. Gardeners therefore suit mowing, pruning, weeding and seasonal care, and they are the wrong hire for a new irrigation system or a paved path. Quailstone Landscaping describes that maintenance work on its [gardening page](/services/gardening/).
+CSLB's sheet [Choosing the Right Landscaper](https://www.cslb.ca.gov/Resources/GuidesAndPublications/Fast_Facts-Landscaping_2025.pdf) says gardeners who maintain landscaping and are paid on a regular basis generally do not need a C-27 license. CSLB gives the exception in the same passage: a gardener who installs construction-related extras, or does repairs of $1,000 or more, needs a license. Gardeners therefore suit mowing, pruning, weeding and seasonal care, and they are the wrong hire for a new irrigation system or a paved path. That maintenance work is described on the [gardening page](/services/gardening/) of this site.
 
 ### Others the law names
 
@@ -98,7 +98,7 @@ California reserves grading and drainage plans to licensed professionals, so lan
 
 ### One firm for design and construction
 
-Landscape contractors suit homeowners who want a single contract and a single point of responsibility. The trade-off is independence, since the person drawing the plan is also pricing the work. A separate designer or landscape architect can put the plan out to several bidders, which costs a design fee and adds a step. Quailstone Landscaping describes the design service on the [landscape design page](/services/landscape-design/), and the [design cost guide](/guide/landscape-design-cost/) covers fees.
+Landscape contractors suit homeowners who want a single contract and a single point of responsibility. The trade-off is independence, since the person drawing the plan is also pricing the work. A separate designer or landscape architect can put the plan out to several bidders, which costs a design fee and adds a step. The [landscape design page](/services/landscape-design/) describes the design service, and the [design cost guide](/guide/landscape-design-cost/) covers fees.
 
 ### Upkeep after the build
 
@@ -122,11 +122,11 @@ LATC keeps the record for landscape architects and takes complaints against both
 
 ### Common misunderstandings
 
-California law does not treat landscape architect as a grander word for designer, since only one of the two titles may be used without a license. A license does not measure taste, and an unlicensed designer may produce the better planting plan. Contractors who offer design are acting within the law, provided the design is for work they install. LATC also cautions that its summary of permitted practices has no legal effect of its own, and that the statutes govern wherever the two differ. Quailstone Landscaping describes its own scope on the [landscaping page](/services/landscaping/).
+California law does not treat landscape architect as a grander word for designer, since only one of the two titles may be used without a license. A license does not measure taste, and an unlicensed designer may produce the better planting plan. Contractors who offer design are acting within the law, provided the design is for work they install. LATC also cautions that its summary of permitted practices has no legal effect of its own, and that the statutes govern wherever the two differ. The scope of work arranged through Quailstone Landscaping is described on the [landscaping page](/services/landscaping/).
 
 ## Bottom line and common questions
 
-California licenses landscape architects and landscape contractors, and it leaves landscape designers and most gardeners unlicensed. Designers may draw planting plans and concepts for single-family homes, while grading, drainage and construction documents belong to licensed professionals. Quailstone Landscaping suggests listing the drawings a project needs first, because that list usually decides the hire.
+California licenses landscape architects and landscape contractors, and it leaves landscape designers and most gardeners unlicensed. Designers may draw planting plans and concepts for single-family homes, while grading, drainage and construction documents belong to licensed professionals. Listing the drawings a project needs is the sensible first step, because that list usually decides the hire.
 
 [[phone]]
 

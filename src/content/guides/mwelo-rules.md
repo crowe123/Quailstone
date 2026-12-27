@@ -7,7 +7,7 @@ description: "MWELO in San Diego: state triggers at 500 and 2,500 sq ft, prescri
 h1: Water Efficient Landscape Ordinance
 searchPhrase: water efficient landscape ordinance san diego
 entity: water efficient landscape ordinance
-lead: '<a href="/">Quailstone Landscaping</a> explains the water efficient landscape ordinance as California and the City of San Diego apply it, with state triggers of 500 and 2,500 square feet and a City water budget that uses an adjustment factor of 0.55 for homes.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes this guide to the water efficient landscape ordinance as California and the City of San Diego apply it, with state triggers of 500 and 2,500 square feet and a City water budget that uses an adjustment factor of 0.55 for homes.'
 prompt: "For a landscape design in San Diego that meets the water ordinance, call Quailstone Landscaping."
 mapQuery: San Diego, CA
 siblings:
@@ -128,7 +128,7 @@ The order of work matters, because the soil report and the water budget both fee
 
 ### Which method fits which project
 
-Prescriptive compliance suits small front yards and simple planting, since it avoids calculation and accepts a quarter of the area in lawn. Performance compliance suits larger gardens and designs with pools, lawns or thirsty specimen plants, because the budget can be spent wherever the owner chooses. Quailstone Landscaping states in each design scope which method applies, and the [landscape design page](/services/landscape-design/) describes the drawings involved. The [designer and architect comparison](/guide/who-to-hire/) explains who may prepare them.
+Prescriptive compliance suits small front yards and simple planting, since it avoids calculation and accepts a quarter of the area in lawn. Performance compliance suits larger gardens and designs with pools, lawns or thirsty specimen plants, because the budget can be spent wherever the owner chooses. A written design scope states which method applies, and the [landscape design page](/services/landscape-design/) describes the drawings involved. The [designer and architect comparison](/guide/who-to-hire/) explains who may prepare them.
 
 ## Other jurisdictions, limits and misunderstandings
 

@@ -7,7 +7,7 @@ description: "Sprinkler repair cost explained: no published San Diego figure exi
 h1: Sprinkler Repair Cost
 searchPhrase: sprinkler repair cost san diego
 entity: sprinkler repair cost
-lead: '<a href="/">Quailstone Landscaping</a> weighs sprinkler repair cost against two checkable facts: the City of San Diego requires customers to repair leaks within 72 hours of notice, and EPA WaterSense estimates that a dime-thick irrigation leak wastes about 6,300 gallons a month.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes this sprinkler repair cost guide beside two checkable facts: the City of San Diego requires customers to repair leaks within 72 hours of notice, and EPA WaterSense estimates that a dime-thick irrigation leak wastes about 6,300 gallons a month.'
 prompt: "For sprinkler repair in San Diego, call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 siblings:
@@ -37,11 +37,11 @@ sources:
 
 ## What published sources say sprinkler repair costs
 
-Sprinkler repair is the landscape job with the weakest published local pricing, so Quailstone Landscaping sets out below what exists, what does not, and how far a national figure can be trusted in San Diego.
+Sprinkler repair is the landscape job with the weakest published local pricing, so this guide sets out below what exists, what does not, and how far a national figure can be trusted in San Diego.
 
 ### Sprinkler repair cost San Diego sources do not publish
 
-**No reliable published figure gives the price of sprinkler repair in San Diego.** San Diego contractors that publish prices do so for construction, and none of the pages opened for this guide lists a repair price. Directory pages that show a "San Diego" repair figure state no sample and no method, so Quailstone Landscaping does not repeat them. The only local irrigation figure from a named contractor is for new work: [Staples Landscaping](https://stapleslandscaping.com/cost-calculator/) publishes $3 to $6 per square foot covered for new drip irrigation zones, which is installation and not repair.
+**No reliable published figure gives the price of sprinkler repair in San Diego.** San Diego contractors that publish prices do so for construction, and none of the pages opened for this guide lists a repair price. Directory pages that show a "San Diego" repair figure state no sample and no method, so this guide does not repeat them. The only local irrigation figure from a named contractor is for new work: [Staples Landscaping](https://stapleslandscaping.com/cost-calculator/) publishes $3 to $6 per square foot covered for new drip irrigation zones, which is installation and not repair.
 
 ### National figures by repair type
 
@@ -71,7 +71,7 @@ Five things decide the size of a repair bill, and the price of the broken part i
 
 ### Finding the fault
 
-Diagnosis can take longer than the repair itself, because a zone that will not start can have a failed solenoid, a cut wire, a stuck valve or a controller fault, and each is tested in turn. Leaks below ground show only as a wet patch or a high bill, and the pipe has to be traced before it is exposed. Quailstone Landscaping runs every zone and records each fault before pricing, so that the scope lists the repairs and not a guess.
+Diagnosis can take longer than the repair itself, because a zone that will not start can have a failed solenoid, a cut wire, a stuck valve or a controller fault, and each is tested in turn. Leaks below ground show only as a wet patch or a high bill, and the pipe has to be traced before it is exposed. Every zone is run and each fault is recorded before pricing, so that the scope lists the repairs and not a guess.
 
 ### Digging and access
 
@@ -140,7 +140,7 @@ Published prices cannot show how many faults a system has, because pressure, pip
 
 ## Bottom line and common questions
 
-Sprinkler repair has no reliable published San Diego price, and national figures put a typical visit in the low hundreds of dollars. Diagnosis, digging, the age of the system and how time is billed decide the bill more than parts do. Quailstone Landscaping tests each zone and prices the repairs from a written list.
+Sprinkler repair has no reliable published San Diego price, and national figures put a typical visit in the low hundreds of dollars. Diagnosis, digging, the age of the system and how time is billed decide the bill more than parts do. Each zone is tested, and the repairs are priced from a written list.
 
 [[phone]]
 

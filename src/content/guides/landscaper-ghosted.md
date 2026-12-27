@@ -7,7 +7,7 @@ description: "Abandoned landscaping job in California: document the site, send w
 h1: Abandoned Landscaping Job
 searchPhrase: landscaper abandoned job what to do
 entity: abandoned landscaping job
-lead: '<a href="/">Quailstone Landscaping</a> lays out the steps after an abandoned landscaping job using two public sources: the Contractors State License Board takes complaints for up to four years, and California small claims courts hear individual claims of up to $12,500.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes the steps to take after an abandoned landscaping job using two public sources: the Contractors State License Board takes complaints for up to four years, and California small claims courts hear individual claims of up to $12,500.'
 prompt: "For a written scope to finish a stalled San Diego landscaping job, call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 siblings: [landscaper-license, contractor-deposit, hiring-a-landscaper, who-to-hire]
@@ -125,11 +125,11 @@ Unfinished landscapes deteriorate, since open trenches collapse, exposed base ro
 
 ### Choosing the replacement
 
-Replacement bids should be written scopes with quantities, so that the cost to finish can be shown line by line. Buried work deserves the closest look, because base depth, drain pipe and irrigation joints cannot be judged from the surface. Quailstone Landscaping measures what is in place and prices the remainder as a written scope, as the [landscaping page](/services/landscaping/) describes. The [hiring checklist](/guide/hiring-a-landscaper/) applies with more force the second time.
+Replacement bids should be written scopes with quantities, so that the cost to finish can be shown line by line. Buried work deserves the closest look, because base depth, drain pipe and irrigation joints cannot be judged from the surface. The work in place is measured and the remainder is priced as a written scope, as the [landscaping page](/services/landscaping/) describes. The [hiring checklist](/guide/hiring-a-landscaper/) applies with more force the second time.
 
 ## Bottom line and common questions
 
-California gives the owner of an abandoned landscaping job a clear sequence: document, give written notice, complain to the state board, then claim against the bond or sue. The board can discipline a license and cannot promise repayment, so the money usually depends on the bond or a court. Quailstone Landscaping can price the work that remains as a written scope once the site has been recorded.
+California gives the owner of an abandoned landscaping job a clear sequence: document, give written notice, complain to the state board, then claim against the bond or sue. The board can discipline a license and cannot promise repayment, so the money usually depends on the bond or a court. Work that remains can be priced as a written scope, arranged through Quailstone Landscaping, once the site has been recorded.
 
 [[phone]]
 

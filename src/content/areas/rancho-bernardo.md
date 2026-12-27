@@ -9,7 +9,7 @@ h1: Landscaping
 searchPhrase: landscaping rancho bernardo
 entity: landscaping
 blurb: The highest water-demand figure in the City's table, granite hills, canyon-edge brush zones and the memory of the 2007 fire.
-lead: '<a href="/">Quailstone Landscaping</a> provides landscaping in Rancho Bernardo, where the City of San Diego Landscape Standards set water demand at 57 inches a year and the Landscape Regulations require a 35-foot Zone One beside native vegetation.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges landscaping in Rancho Bernardo, where the City of San Diego Landscape Standards set water demand at 57 inches a year and the Landscape Regulations require a 35-foot Zone One beside native vegetation.'
 prompt: "Landscaping in Rancho Bernardo, from Westwood to The Trails: call Quailstone Landscaping."
 lat: 33.01667
 lng: -117.06667
@@ -62,13 +62,13 @@ Rancho Bernardo was annexed to San Diego in February 1962 and built out as a mas
 
 The station table for Rancho Bernardo on [Wikipedia](https://en.wikipedia.org/wiki/Rancho_Bernardo,_San_Diego), which covers 2000 onward, shows 14.16 inches of rain a year, a record high of 109 degrees and a record low of 29 degrees. The [USDA map](https://planthardiness.ars.usda.gov/) places ZIP codes 92127 and 92128 in hardiness zone 10a, one half-zone colder than the coast. Frost-tender plants that thrive in La Jolla therefore need a sheltered position in Rancho Bernardo.
 
-## How Quailstone handles a Rancho Bernardo job
+## How a Rancho Bernardo job runs
 
-Quailstone Landscaping begins a Rancho Bernardo project with the water budget and the brush map, because the inland setting makes both larger factors than they are near the coast.
+A Rancho Bernardo project begins with the water budget and the brush map, because the inland setting makes both larger factors than they are near the coast.
 
 <ol class="steps">
 <li><span class="step-label">Step 1</span><span class="step-title">Check the fire zone and canyon edge</span><p>The address is checked against the City's fire hazard map, and any boundary with native vegetation is measured for brush management zones.</p></li>
-<li><span class="step-label">Step 2</span><span class="step-title">Probe for rock</span><p>Quailstone digs test holes along planned trench and footing lines so that rock is found before the price is set.</p></li>
+<li><span class="step-label">Step 2</span><span class="step-title">Probe for rock</span><p>Test holes are dug along planned trench and footing lines so that rock is found before the price is set.</p></li>
 <li><span class="step-label">Step 3</span><span class="step-title">Design to the inland water figure</span><p>Plants are grouped by water need, lawn is limited to used areas, and drip irrigation is sized for 57 inches of yearly demand.</p></li>
 <li><span class="step-label">Step 4</span><span class="step-title">Build in order</span><p>Drainage and walls come first, followed by paving, irrigation, planting and mulch outside the first five feet.</p></li>
 </ol>
@@ -87,7 +87,7 @@ City of San Diego [water-use restrictions](https://www.sandiego.gov/public-utili
 
 ## Neighborhoods, landmarks and routes
 
-Quailstone Landscaping serves the whole community on both sides of Interstate 15.
+Rancho Bernardo landscaping work is arranged across the whole community on both sides of Interstate 15.
 
 ### Neighborhoods
 

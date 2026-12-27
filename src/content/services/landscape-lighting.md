@@ -8,7 +8,7 @@ h1: Landscape Lighting
 searchPhrase: landscape lighting san diego
 entity: Landscape Lighting
 blurb: Low-voltage LED lighting for paths, steps, trees and patios, laid out to the City of San Diego's outdoor lighting rules.
-lead: '<a href="/">Quailstone Landscaping</a> installs low-voltage landscape lighting that steps household 120-volt power down to about 12 volts, within City of San Diego code that caps outdoor lighting at 4,000 Kelvin and allows no direct beam to leave the premises.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges low-voltage landscape lighting that steps household 120-volt power down to about 12 volts, within City of San Diego code that caps outdoor lighting at 4,000 Kelvin and allows no direct beam to leave the premises.'
 prompt: "Landscape lighting in San Diego: call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 standards:
@@ -123,7 +123,7 @@ Solar stake lights need no wiring and suit a rented home or a trial layout, but 
 ## How a landscape lighting job runs
 
 <ol class="steps">
-<li><span class="step-label">Step 1</span><span class="step-title">Night walk and layout</span><p>Quailstone marks what should be lit, where the transformer and outlet sit, and which neighbors and windows a beam could reach.</p></li>
+<li><span class="step-label">Step 1</span><span class="step-title">Night walk and layout</span><p>The layout marks what should be lit, where the transformer and outlet sit, and which neighbors and windows a beam could reach.</p></li>
 <li><span class="step-label">Step 2</span><span class="step-title">Load and cable plan</span><p>The scope lists each fixture with its wattage and color temperature, the cable runs, the transformer size and any electrical permit.</p></li>
 <li><span class="step-label">Step 3</span><span class="step-title">Install and connect</span><p>Cable is buried along bed edges and through sleeves under paving, fixtures are set, and each run is connected to the tap that suits its length.</p></li>
 <li><span class="step-label">Step 4</span><span class="step-title">Voltage check and aiming after dark</span><p>Voltage is read at the last fixture on each run, the lights are aimed at night, and the timer is set to the City's hours.</p></li>

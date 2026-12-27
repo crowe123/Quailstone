@@ -8,7 +8,7 @@ h1: Artificial Turf Cleaning
 searchPhrase: turf cleaning san diego
 entity: artificial turf cleaning
 blurb: Cleaning, deodorizing, brushing and small repairs for existing synthetic lawns, following manufacturer care sheets.
-lead: '<a href="/">Quailstone Landscaping</a> provides artificial turf cleaning for San Diego County synthetic lawns, following the City of Santee''s guidance not to power wash, which displaces infill, and ForeverLawn''s instruction to treat pet areas with a bacterial enzyme cleaner.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges artificial turf cleaning for San Diego County synthetic lawns, a service that follows the City of Santee''s guidance not to power wash, which displaces infill, and ForeverLawn''s instruction to treat pet areas with a bacterial enzyme cleaner.'
 prompt: "Artificial turf cleaning in San Diego, from a rinse and brush to seam repair: call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 standards:
@@ -41,7 +41,7 @@ sources:
 
 ## What artificial turf cleaning covers
 
-Quailstone Landscaping cleans synthetic lawns that are already installed, and every step below follows a care sheet published by a manufacturer or a public agency. Artificial turf needs no mowing or irrigation, yet the City of Santee's fact sheet is direct that it [requires regular maintenance](https://www.cityofsanteeca.gov/documents/engineering/storm-water/residents/artifical-grass.pdf) to prevent pollution and to last.
+Artificial turf cleaning applies to synthetic lawns that are already installed, and every step below follows a care sheet published by a manufacturer or a public agency. Artificial turf needs no mowing or irrigation, yet the City of Santee's fact sheet is direct that it [requires regular maintenance](https://www.cityofsanteeca.gov/documents/engineering/storm-water/residents/artifical-grass.pdf) to prevent pollution and to last.
 
 ### Debris removal
 
@@ -65,7 +65,7 @@ ForeverLawn's guidelines call for a bacterial enzyme cleaner, described as an od
 
 ### Where the care sheets disagree
 
-Vinegar is the clearest disagreement between sources. The City of Santee suggests a mix of half water and half vinegar for spot cleaning and odor. Realturf lists vinegar beside bleach and harsh chemicals among products to avoid, on the ground that they can discolor turf or degrade the backing. Quailstone therefore follows the care sheet for the installed brand where it is known, and uses an enzyme product where it is not. Owners who still hold their warranty paperwork should check it before any cleaner is applied.
+Vinegar is the clearest disagreement between sources. The City of Santee suggests a mix of half water and half vinegar for spot cleaning and odor. Realturf lists vinegar beside bleach and harsh chemicals among products to avoid, on the ground that they can discolor turf or degrade the backing. The care sheet for the installed brand is therefore followed where it is known, and an enzyme product is used where it is not. Owners who still hold their warranty paperwork should check it before any cleaner is applied.
 
 ### Infill top-ups
 
@@ -73,12 +73,12 @@ Turf infill shifts and compresses with use, and Realturf lists high-traffic area
 
 ### Why a pressure washer is the wrong tool
 
-The City of Santee states plainly: do not power wash synthetic grass, because it will **displace the infill material**. Realturf allows a wide fan at low pressure with caution, and warns against aiming at seams. Quailstone rinses with a hose and reserves any pressure equipment for the conditions Realturf describes.
+The City of Santee states plainly: do not power wash synthetic grass, because it will **displace the infill material**. Realturf allows a wide fan at low pressure with caution, and warns against aiming at seams. Turf is rinsed with a hose, and any pressure equipment is reserved for the conditions Realturf describes.
 
 ## How turf cleaning San Diego visits are carried out
 
 <ol class="steps">
-<li><span class="step-label">Step 1</span><span class="step-title">Inspect</span><p>Quailstone checks seams, edges, drainage and infill depth, and asks which brand was installed.</p></li>
+<li><span class="step-label">Step 1</span><span class="step-title">Inspect</span><p>Seams, edges, drainage and infill depth are checked, and the installed brand is identified.</p></li>
 <li><span class="step-label">Step 2</span><span class="step-title">Clear and rinse</span><p>Debris is raked, blown or vacuumed off, and the surface is rinsed without sending water to the street.</p></li>
 <li><span class="step-label">Step 3</span><span class="step-title">Treat and brush</span><p>Pet areas receive an enzyme treatment, infill is leveled, and the fibers are brushed against the grain.</p></li>
 <li><span class="step-label">Step 4</span><span class="step-title">Report</span><p>The owner receives a note of any loose seam, lifted edge or worn area found during the visit.</p></li>
@@ -100,7 +100,7 @@ Realturf's guide names loose seams, lifted edges and settling as the faults to l
 
 ### What a repair involves
 
-Quailstone's repair scope covers loose seams, lifted edges and areas that have settled. ForeverLawn directs owners of its products to an authorized dealer for a loose edge or a tear, so a lawn still under a brand warranty goes to that dealer first. SYNLawn includes a drainage check in its maintenance description to prevent water pooling, and persistent pooling is a matter for [yard drainage](/services/yard-drainage/).
+Turf repair covers loose seams, lifted edges and areas that have settled. ForeverLawn directs owners of its products to an authorized dealer for a loose edge or a tear, so a lawn still under a brand warranty goes to that dealer first. SYNLawn includes a drainage check in its maintenance description to prevent water pooling, and persistent pooling is a matter for [yard drainage](/services/yard-drainage/).
 
 ### Heat damage
 
@@ -112,7 +112,7 @@ Cleaning and repair have limits, and the manufacturers' own warranty pages show 
 
 ### Age and wear
 
-Realturf advertises warranty coverage of [up to 15 years on residential installations](https://realturf.com/us/warranty/), which gives a sense of the service life a maker will stand behind. SYNLawn's [warranty page](https://www.synlawn.com/resources/warranty/) treats slight fading and normal wear as expected, and excludes damage from improper installation, misuse or neglect. Quailstone's view is that a lawn with failed backing or repeated seam failures is a replacement decision and not a cleaning one.
+Realturf advertises warranty coverage of [up to 15 years on residential installations](https://realturf.com/us/warranty/), which gives a sense of the service life a maker will stand behind. SYNLawn's [warranty page](https://www.synlawn.com/resources/warranty/) treats slight fading and normal wear as expected, and excludes damage from improper installation, misuse or neglect. Turf with failed backing or repeated seam failures is a replacement decision and not a cleaning one.
 
 ### What replacement costs and what it does not earn
 

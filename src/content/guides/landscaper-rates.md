@@ -7,7 +7,7 @@ description: "Landscaper hourly rates explained: national labor bands of $50 to 
 h1: Landscaper Hourly Rates
 searchPhrase: landscaper hourly rate san diego
 entity: landscaper hourly rates
-lead: '<a href="/">Quailstone Landscaping</a> reads landscaper hourly rates against two California rules: the Contractors State License Board requires a license for any landscaping job of $1,000 or more, and the same board caps a down payment at ten percent or $1,000, whichever is less.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes landscaper hourly rates alongside two California rules: the Contractors State License Board requires a license for any landscaping job of $1,000 or more, and the same board caps a down payment at ten percent or $1,000, whichever is less.'
 prompt: "For a written price on landscape work in San Diego, call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 siblings:
@@ -36,7 +36,7 @@ sources:
 
 ## What published hourly figures say
 
-Hourly pricing is common for small landscape jobs and rare for construction, and the published figures are thinner than most homeowners expect. Quailstone Landscaping sets out below what each named source reports, which trade it covers, and whether the figure is national or local.
+Hourly pricing is common for small landscape jobs and rare for construction, and the published figures are thinner than most homeowners expect. Quailstone Landscaping publishes below what each named source reports, which trade it covers, and whether the figure is national or local.
 
 ### Landscaper hourly rate San Diego: the honest gap
 
@@ -86,7 +86,7 @@ Hourly pricing suits work whose extent cannot be known until it starts. Finding 
 
 ### Where a fixed unit price fits
 
-Construction can be measured, so it can be priced by quantity. Pavers are priced per square foot, drain pipe per linear foot and a wall by its face area. **A fixed unit price puts the risk of slow work on the contractor**, while an hourly price puts it on the homeowner. Quailstone Landscaping prices construction by measured quantity and reserves time-based pricing for diagnostic and cleanup work. The [landscaping service page](/services/landscaping/) describes what a written scope contains.
+Construction can be measured, so it can be priced by quantity. Pavers are priced per square foot, drain pipe per linear foot and a wall by its face area. **A fixed unit price puts the risk of slow work on the contractor**, while an hourly price puts it on the homeowner. Construction is therefore priced by measured quantity, with time-based pricing reserved for diagnostic and cleanup work. The [landscaping service page](/services/landscaping/) describes what a written scope contains.
 
 ### What makes the hours climb
 
@@ -119,7 +119,7 @@ CSLB's fact sheet limits a down payment to ten percent of the contract or $1,000
 
 ## Bottom line and common questions
 
-Landscaper hourly rates are published as national bands, and no survey isolates San Diego. A fair rate depends on the trade, on whether it describes one worker or a crew, and on what else is billed. Quailstone Landscaping gives a written price by measured quantity for construction and a written ceiling for time-based work.
+Landscaper hourly rates are published as national bands, and no survey isolates San Diego. A fair rate depends on the trade, on whether it describes one worker or a crew, and on what else is billed. A written price by measured quantity suits construction, and a written ceiling suits time-based work.
 
 [[phone]]
 

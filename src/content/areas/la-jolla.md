@@ -9,7 +9,7 @@ h1: Landscaping
 searchPhrase: landscaping la jolla
 entity: landscaping
 blurb: Coastal bluff planting rules, Mount Soledad slopes and the lowest water demand in the city.
-lead: '<a href="/">Quailstone Landscaping</a> provides landscaping in La Jolla, where City code allows only native or drought-tolerant plants on coastal bluffs and the Landscape Standards set water demand at 40 inches a year, the lowest in San Diego.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges landscaping in La Jolla, where City code allows only native or drought-tolerant plants on coastal bluffs and the Landscape Standards set water demand at 40 inches a year, the lowest in San Diego.'
 prompt: "Landscaping in La Jolla, from Bird Rock to the Shores: call Quailstone Landscaping."
 lat: 32.84
 lng: -117.277
@@ -19,7 +19,7 @@ neighborhoods: [La Jolla Shores, Bird Rock, Muirlands, La Jolla Farms, The Villa
 landmarks: [La Jolla Cove, "Children's Pool Beach", Mount Soledad, Torrey Pines State Natural Reserve, Torrey Pines Golf Course, Scripps Institution of Oceanography, Salk Institute, Birch Aquarium]
 routes: [Interstate 5, La Jolla Boulevard, Torrey Pines Road, La Jolla Parkway, Prospect Street, Genesee Avenue]
 transit: "Blue Line trolley, with stops at Nobel Drive and UC San Diego"
-nearby: []
+nearby: [clairemont, encinitas, rancho-santa-fe]
 services: [landscaping]
 related:
   - { href: /services/landscaping/, label: "Landscaping services and price ranges" }
@@ -60,9 +60,9 @@ At 822 feet, Mount Soledad is the high point on the eastern edge of the communit
 
 La Jolla is assigned a reference evapotranspiration of **40 inches a year** in the City's [Landscape Standards](https://www.sandiego.gov/sites/default/files/dsdldc_landscapestandards_2016-04-05.pdf), against 57 inches in Rancho Bernardo. Because of marine layer cloud and cool afternoons, plants here lose far less water than the same plants do inland. Irrigation schedules copied from an inland yard will overwater a La Jolla garden, which wastes money everywhere and adds slide risk on a bluff.
 
-## How Quailstone handles a La Jolla job
+## How a La Jolla job runs
 
-Quailstone Landscaping begins a La Jolla project by placing the lot in one of the three settings, because that decides which rules apply before any design choice is made.
+A La Jolla project begins once the lot is placed in one of the three settings, because that decides which rules apply before any design choice is made.
 
 <ol class="steps">
 <li><span class="step-label">Step 1</span><span class="step-title">Locate the lot in the City's overlays</span><p>The address is checked against the Coastal Overlay Zone, the sensitive coastal bluff rules and the brush management map.</p></li>
@@ -85,7 +85,7 @@ Lots in the Village and the Shores are compact and often shaded by neighboring b
 
 ## Neighborhoods, landmarks and routes
 
-Quailstone Landscaping serves every part of the community, and the setting changes block by block.
+La Jolla landscaping work is arranged in every part of the community, and the setting changes block by block.
 
 ### Neighborhoods
 

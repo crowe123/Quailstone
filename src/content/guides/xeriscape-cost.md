@@ -7,7 +7,7 @@ description: "Xeriscape cost in San Diego from published local planting and drip
 h1: Xeriscape Cost
 searchPhrase: xeriscape cost san diego
 entity: xeriscape cost
-lead: '<a href="/">Quailstone Landscaping</a> builds a xeriscape cost from planting area, drip zones and removal, set against a SoCal Water$mart rebate of $2.00 per square foot and a California ordinance that requires a three-inch mulch layer on covered projects.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes this xeriscape cost guide on planting area, drip zones and removal, set against a SoCal Water$mart rebate of $2.00 per square foot and a California ordinance that requires a three-inch mulch layer on covered projects.'
 prompt: "For a written xeriscape price on a San Diego yard, call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 siblings: [landscaping-cost, turf-rebate, rain-barrel-rebate, sod-cost, turf-cost]
@@ -33,7 +33,7 @@ sources:
 
 ## Xeriscape cost San Diego: the published local lines
 
-Xeriscape is a design approach and not a single product, so no contractor publishes one price for it. [Staples Landscaping](https://stapleslandscaping.com/cost-calculator) publishes San Diego County ranges for the parts a conversion is made of, which are planting, drip irrigation and removal of what was there. Quailstone Landscaping lists those lines below, then the rebate that offsets them, then the national totals with their label.
+Xeriscape is a design approach and not a single product, so no contractor publishes one price for it. [Staples Landscaping](https://stapleslandscaping.com/cost-calculator) publishes San Diego County ranges for the parts a conversion is made of, which are planting, drip irrigation and removal of what was there. Quailstone Landscaping publishes those lines below, then the rebate that offsets them, then the national totals with their label.
 
 ### Staples ranges for the parts of a conversion
 
@@ -49,7 +49,7 @@ Staples notes that drip retrofits cost less than new mainline runs, so a yard wi
 
 ### The honest gap
 
-No reliable published source gives a San Diego price per square foot for a complete lawn-to-xeriscape conversion. The three Staples lines can be added together for a particular yard, but the sum is arithmetic and not a published figure, and it would overstate jobs that reuse existing irrigation. Quailstone Landscaping does not print a local conversion total for that reason.
+No reliable published source gives a San Diego price per square foot for a complete lawn-to-xeriscape conversion. The three Staples lines can be added together for a particular yard, but the sum is arithmetic and not a published figure, and it would overstate jobs that reuse existing irrigation. No local conversion total is printed here for that reason.
 
 ## The rebate as an offset
 
@@ -139,7 +139,7 @@ Xeriscape does not mean zero water, because new plants need regular irrigation w
 
 ## Bottom line and common questions
 
-Published San Diego ranges put planting and mulch at $8 to $20 per square foot and new drip at $3 to $6, and the regional rebate of $2.00 per square foot offsets part of that. No reliable local total for a complete conversion is published. Quailstone Landscaping gives a written, line-item price with the rebate shown separately.
+Published San Diego ranges put planting and mulch at $8 to $20 per square foot and new drip at $3 to $6, and the regional rebate of $2.00 per square foot offsets part of that. No reliable local total for a complete conversion is published. A written, line-item price for a conversion shows the rebate on its own line.
 
 [[phone]]
 

@@ -7,7 +7,7 @@ description: "City of San Diego brush management: Zone One at 35 feet, Zone Two 
 h1: Brush Management Zones
 searchPhrase: brush management zones san diego
 entity: brush management zones
-lead: '<a href="/">Quailstone Landscaping</a> explains the brush management zones in San Diego Municipal Code section 142.0412, which sets Zone One at 35 feet and Zone Two at 65 feet from a structure, within the 100 feet that Government Code section 51182 requires.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes this guide to the brush management zones in San Diego Municipal Code section 142.0412, which sets Zone One at 35 feet and Zone Two at 65 feet from a structure, within the 100 feet that Government Code section 51182 requires.'
 prompt: "For brush management on a San Diego canyon lot, call Quailstone Landscaping."
 mapQuery: San Diego, CA
 siblings:
@@ -137,7 +137,7 @@ Clearing to bare ground is not what the City code asks for, and it invites erosi
 
 ## Bottom line and common questions
 
-City of San Diego code divides the 100 feet around a structure into an irrigated Zone One of 35 feet and a thinned Zone Two of 65 feet. Quailstone Landscaping measures both zones before pricing any [brush clearing](/services/brush-clearing/), and the [cost guide](/guide/brush-clearing-cost/) explains what moves the price. Replanting ideas for the inner zone are on the [native gardens page](/services/native-gardens/).
+City of San Diego code divides the 100 feet around a structure into an irrigated Zone One of 35 feet and a thinned Zone Two of 65 feet. Zone One and Zone Two are both measured before any [brush clearing](/services/brush-clearing/) is priced, and the [cost guide](/guide/brush-clearing-cost/) explains what moves the price. Replanting ideas for the inner zone are on the [native gardens page](/services/native-gardens/).
 
 [[phone]]
 

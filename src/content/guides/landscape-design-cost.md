@@ -7,7 +7,7 @@ description: "Landscape design cost explained: national fees of $2,200 to $6,180
 h1: Landscape Design Cost
 searchPhrase: landscape design cost san diego
 entity: landscape design cost
-lead: '<a href="/">Quailstone Landscaping</a> ties landscape design cost to two state rules: California''s water-efficient landscape ordinance covers new landscapes of 500 square feet or more, and the Landscape Architects Technical Committee states that unlicensed designers may not prepare grading or drainage plans.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes a guide that ties landscape design cost to two state rules: California''s water-efficient landscape ordinance covers new landscapes of 500 square feet or more, and the Landscape Architects Technical Committee states that unlicensed designers may not prepare grading or drainage plans.'
 prompt: "For landscape design in San Diego, call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 siblings:
@@ -36,7 +36,7 @@ sources:
 
 ## How landscape design is priced
 
-Design fees are quoted in three ways, and the same plan can look cheap or expensive depending on the method. Quailstone Landscaping lists each method below with the published figure behind it and a label showing whether that figure is national or local.
+Design fees are quoted in three ways, and the same plan can look cheap or expensive depending on the method. Quailstone Landscaping publishes each method below with the published figure behind it and a label showing whether that figure is national or local.
 
 ### The three pricing methods
 
@@ -49,7 +49,7 @@ Design fees are quoted in three ways, and the same plan can look cheap or expens
 
 ### Landscape design cost San Diego firms publish
 
-**Published San Diego design fees are scarce, and only one sits on a page that can be opened and checked.** [Staples Landscaping](https://stapleslandscaping.com/cost-calculator/) states that design is a paid phase on its projects, typically $2,500 to $9,500 depending on scope, and that the fee is credited toward construction when the client builds with the firm. Staples is a single design-build contractor describing its own fee, so the range is not a market average. Other local figures appear on directory pages that state no method, and Quailstone Landscaping leaves those out here.
+**Published San Diego design fees are scarce, and only one sits on a page that can be opened and checked.** [Staples Landscaping](https://stapleslandscaping.com/cost-calculator/) states that design is a paid phase on its projects, typically $2,500 to $9,500 depending on scope, and that the fee is credited toward construction when the client builds with the firm. Staples is a single design-build contractor describing its own fee, so the range is not a market average. Other local figures appear on directory pages that state no method, and those are left out here.
 
 ### How to read the national figures
 
@@ -93,7 +93,7 @@ Staples credits its design fee toward the build, as noted above, and [Install-It
 
 ### Which option fits which yard
 
-Planting-only projects on flat ground suit a designer paid by the plan, or a homeowner working from a nursery consultation. Yards with slopes, walls or drainage problems suit a landscape architect or a licensed design-build contractor, since those plans are restricted by state law. Phased projects benefit from a complete plan at the start, and Install-It-Direct advises finishing the full design before the first phase so that drainage and utility runs are planned once. The [landscape design page](/services/landscape-design/) describes how Quailstone Landscaping structures a plan.
+Planting-only projects on flat ground suit a designer paid by the plan, or a homeowner working from a nursery consultation. Yards with slopes, walls or drainage problems suit a landscape architect or a licensed design-build contractor, since those plans are restricted by state law. Phased projects benefit from a complete plan at the start, and Install-It-Direct advises finishing the full design before the first phase so that drainage and utility runs are planned once. The [landscape design page](/services/landscape-design/) describes how a plan is structured.
 
 ### Four steps to a comparable design quote
 
@@ -118,7 +118,7 @@ LawnStarter's own example applies its percentage range to a $30,000 project and 
 
 ## Bottom line and common questions
 
-Landscape design is priced by the hour, by the plan or as a share of construction, and the published figures are mostly national. Slope, drainage and the state water ordinance raise the fee because they restrict who may draw the plan and add documents to it. Quailstone Landscaping states the deliverable and the fee in writing before design starts.
+Landscape design is priced by the hour, by the plan or as a share of construction, and the published figures are mostly national. Slope, drainage and the state water ordinance raise the fee because they restrict who may draw the plan and add documents to it. The deliverable and the fee are stated in writing before design starts.
 
 [[phone]]
 

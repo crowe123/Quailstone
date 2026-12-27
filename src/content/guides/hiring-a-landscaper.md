@@ -7,7 +7,7 @@ description: "Choosing a landscaper in San Diego: a six-point checklist covering
 h1: Choosing a Landscaper
 searchPhrase: how to choose a landscaper san diego
 entity: choosing a landscaper
-lead: '<a href="/">Quailstone Landscaping</a> reduces choosing a landscaper to six paper checks: the Contractors State License Board requires a license for landscaping jobs of $1,000 or more, and Business and Professions Code section 7159.5 caps the down payment at $1,000 or 10 percent.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes six paper checks for choosing a landscaper: the Contractors State License Board requires a license for landscaping jobs of $1,000 or more, and Business and Professions Code section 7159.5 caps the down payment at $1,000 or 10 percent.'
 prompt: "Choosing a landscaper in San Diego: call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 siblings: [landscaper-license, contractor-deposit, landscaper-ghosted, who-to-hire, landscaping-cost]
@@ -74,11 +74,11 @@ Scope and payment terms decide what is delivered and who carries the risk while 
 
 ### A scope with quantities
 
-CSLB recommends at least three written bids and says to compare them on identical plans, specifications and scope of work. The board's landscaping sheet says the contract should specify the variety and quantity of plants, their placement, soil amendments, and all fixtures and equipment with brand names. **Quantities are what make two bids comparable.** A bid that lists 400 square feet of pavers on a stated depth of base rock can be checked with a tape measure, and a lump sum cannot. Quailstone Landscaping writes its scopes in measured quantities, as the [landscaping page](/services/landscaping/) sets out, and the [cost guide](/guide/landscaping-cost/) gives published local unit prices to test a bid against.
+CSLB recommends at least three written bids and says to compare them on identical plans, specifications and scope of work. CSLB's landscaping sheet says the contract should specify the variety and quantity of plants, their placement, soil amendments, and all fixtures and equipment with brand names. **Quantities are what make two bids comparable.** A bid that lists 400 square feet of pavers on a stated depth of base rock can be checked with a tape measure, and a lump sum cannot. A scope written in measured quantities, as the [landscaping page](/services/landscaping/) sets out, meets that test, and the [cost guide](/guide/landscaping-cost/) gives published local unit prices to test a bid against.
 
 ### The low bid
 
-CSLB tells homeowners to **beware of any bid substantially lower than the others**. The board's explanation is that such a bid probably contains a mistake or leaves out work the other bidders included. Low landscape bids often save money underground, in base depth, drain pipe and irrigation parts that cannot be inspected once covered.
+CSLB tells homeowners to **beware of any bid substantially lower than the others**. CSLB's explanation is that such a bid probably contains a mistake or leaves out work the other bidders included. Low landscape bids often save money underground, in base depth, drain pipe and irrigation parts that cannot be inspected once covered.
 
 ### Deposit and progress payments
 
@@ -120,7 +120,7 @@ References are the slowest check and the easiest to stage, so they work best aft
 
 ### Whom to ask
 
-CSLB's hiring checklist says to check references and view recently completed jobs. The board also names local customers, material suppliers and subcontractors as good sources on whether a contractor is financially responsible. Suppliers know who pays on time, which matters because an unpaid supplier can record a lien against the homeowner's property. CSLB further suggests confirming that the contractor has a current business address and telephone number.
+CSLB's hiring checklist says to check references and view recently completed jobs. CSLB also names local customers, material suppliers and subcontractors as good sources on whether a contractor is financially responsible. Suppliers know who pays on time, which matters because an unpaid supplier can record a lien against the homeowner's property. CSLB further suggests confirming that the contractor has a current business address and telephone number.
 
 ### What to look for in finished work
 
@@ -136,7 +136,7 @@ A checklist lowers risk and cannot remove it. Licensed, insured contractors with
 
 ## Bottom line and common questions
 
-Choosing a landscaper in San Diego comes down to six checks: the license, a written scope with quantities, a legal deposit, insurance certificates, permits for the address and references. The first five can be confirmed from records and documents before a contract is signed. Quailstone Landscaping gives a written, line-item scope after a site visit, so that every one of those checks can be made against it.
+Choosing a landscaper in San Diego comes down to six checks: the license, a written scope with quantities, a legal deposit, insurance certificates, permits for the address and references. The first five can be confirmed from records and documents before a contract is signed. A written, line-item scope prepared after a site visit lets every one of those checks be made against it.
 
 [[phone]]
 

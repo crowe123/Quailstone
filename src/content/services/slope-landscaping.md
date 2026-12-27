@@ -8,7 +8,7 @@ h1: Slope Landscaping
 searchPhrase: hillside landscaping san diego
 entity: Slope Landscaping
 blurb: Planting, erosion netting, terraces and drainage for banks and hillsides, designed around City grading and steep hillside rules.
-lead: '<a href="/">Quailstone Landscaping</a> plans slope landscaping around two City of San Diego rules: Landscape Standards that put deep-rooting groundcovers on at least 50 percent of a revegetated slope, and a grading permit for cut or fill deeper than 5 feet.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges slope landscaping planned around two City of San Diego rules: Landscape Standards that put deep-rooting groundcovers on at least 50 percent of a revegetated slope, and a grading permit for cut or fill deeper than 5 feet.'
 prompt: "Hillside landscaping in San Diego: call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 standards:
@@ -106,7 +106,7 @@ No San Diego source publishes a price for slope planting with netting as a singl
 ## How a slope landscaping job runs
 
 <ol class="steps">
-<li><span class="step-label">Step 1</span><span class="step-title">Measure the slope and trace the water</span><p>Quailstone measures rise over run and slope height, then follows where water enters the bank from above and where it leaves at the toe.</p></li>
+<li><span class="step-label">Step 1</span><span class="step-title">Measure the slope and trace the water</span><p>Rise over run and slope height are measured, then the water is traced from where it enters the bank above to where it leaves at the toe.</p></li>
 <li><span class="step-label">Step 2</span><span class="step-title">Permit check and written scope</span><p>The scope states whether any cut, fill or wall crosses a City threshold, and lists drains, netting, plants and irrigation by quantity.</p></li>
 <li><span class="step-label">Step 3</span><span class="step-title">Drainage, then netting and planting</span><p>Water is intercepted at the top first, the surface is smoothed and netted, and plants go in through cuts in the fabric.</p></li>
 <li><span class="step-label">Step 4</span><span class="step-title">Establishment watering</span><p>Irrigation runs in short cycles through the first dry season, and bare patches are replanted before the next rains.</p></li>

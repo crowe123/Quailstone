@@ -8,7 +8,7 @@ h1: Turf Removal
 searchPhrase: turf removal san diego
 entity: turf removal
 blurb: Removal of a natural lawn by the method that suits its grass, with haul-off, irrigation changes and the rebate paperwork kept in the required order.
-lead: '<a href="/">Quailstone Landscaping</a> handles turf removal for San Diego County lawns in the order SoCal Water$mart requires, with rebate funds reserved before any living grass is cut and 180 days to finish, using removal methods that UC Master Gardeners match to the grass type.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges turf removal for San Diego County lawns in the order SoCal Water$mart requires, with rebate funds reserved before any living grass is cut and 180 days to finish, by removal methods that UC Master Gardeners match to the grass type.'
 prompt: "Turf removal in San Diego, with the rebate steps in the right order: call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 standards:
@@ -42,7 +42,7 @@ sources:
 
 ## What turf removal covers
 
-Quailstone Landscaping treats turf removal as two jobs that have to stay in step: taking out a living lawn, and keeping the rebate paperwork ahead of the work. The replanting that follows belongs to [drought-tolerant landscaping](/services/drought-tolerant/), which has its own page on plants, mulch and irrigation design.
+SoCal Water$mart rules turn turf removal into two jobs that have to stay in step: taking out a living lawn, and keeping the rebate paperwork ahead of the work. The replanting that follows belongs to [drought-tolerant landscaping](/services/drought-tolerant/), which has its own page on plants, mulch and irrigation design.
 
 ### Identifying the grass first
 
@@ -79,7 +79,7 @@ Three methods need no herbicide, and each one fits a different lawn and a differ
 
 ### Sod cutter
 
-Sod cutters slice the lawn off at the root line and leave bare soil at once, which suits a project with a short rebate window. UC Master Gardeners advise against the method where a lawn has many surface tree roots, since the blade damages them. Cutting a bermudagrass lawn leaves living rhizomes behind, so Quailstone pairs cutting with a second method on those lawns.
+Sod cutters slice the lawn off at the root line and leave bare soil at once, which suits a project with a short rebate window. UC Master Gardeners advise against the method where a lawn has many surface tree roots, since the blade damages them. Cutting a bermudagrass lawn leaves living rhizomes behind, so cutting is paired with a second method on those lawns.
 
 ### Sheet mulching
 
@@ -91,7 +91,7 @@ Solarization traps heat under clear plastic, and [UC IPM calls for four to six w
 
 ### Where herbicide fits
 
-UC Master Gardeners list a non-selective herbicide as the option for persistent grasses, and note that warm-season lawns may need three applications during active growth. In the written scope, Quailstone states whether any herbicide is proposed, so the homeowner decides before work starts.
+UC Master Gardeners list a non-selective herbicide as the option for persistent grasses, and note that warm-season lawns may need three applications during active growth. The written scope states whether any herbicide is proposed, so the homeowner decides before work starts.
 
 ## How turf removal San Diego rebate rules set the order of work
 
@@ -135,11 +135,11 @@ Because sod leaves with a layer of soil attached, it is heavy, and the volume gr
 
 ### The sprinkler system
 
-Before any method begins the spray heads are marked, a step UC Master Gardeners list so that the heads are not damaged. The rebate requires overhead spray in the converted area to be replaced or modified, and drip tubing, micro-spray and rotating nozzles all satisfy it. Quailstone keeps valves and buried pipe in service where they are sound, capping the spray heads and running drip line from an old riser. SoCal Water$mart rebates for rotating nozzles [start at $2 a nozzle](https://socalwatersmart.com/en/residential/rebates/available-rebates/sprinkler-nozzles/), with a minimum of 15. [Sprinkler repair](/services/sprinkler-repair/) covers the conversion in detail, and the [drip comparison](/guide/drip-vs-sprinklers/) explains which beds suit each method.
+Before any method begins the spray heads are marked, a step UC Master Gardeners list so that the heads are not damaged. The rebate requires overhead spray in the converted area to be replaced or modified, and drip tubing, micro-spray and rotating nozzles all satisfy it. Drip line runs from an old riser once the spray heads are capped, and valves and buried pipe stay in service where they are sound. SoCal Water$mart rebates for rotating nozzles [start at $2 a nozzle](https://socalwatersmart.com/en/residential/rebates/available-rebates/sprinkler-nozzles/), with a minimum of 15. [Sprinkler repair](/services/sprinkler-repair/) covers the conversion in detail, and the [drip comparison](/guide/drip-vs-sprinklers/) explains which beds suit each method.
 
 ### What comes next
 
-Quailstone schedules the planting stage in the same written scope, whether the new yard is a [native plant garden](/services/native-gardens/) or a mixed low-water design. Artificial turf is a separate choice that forfeits the rebate, and the [artificial turf page](/services/artificial-turf/) sets out its trade-offs. The [landscaping service page](/services/landscaping/) shows how removal fits into a larger project.
+The planting stage is scheduled in the same written scope, whether the new yard is a [native plant garden](/services/native-gardens/) or a mixed low-water design. Artificial turf is a separate choice that forfeits the rebate, and the [artificial turf page](/services/artificial-turf/) sets out its trade-offs. The [landscaping service page](/services/landscaping/) shows how removal fits into a larger project.
 
 ## Questions about turf removal
 

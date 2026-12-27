@@ -9,7 +9,7 @@ h1: Landscaping
 searchPhrase: landscaping ramona
 entity: landscaping
 blurb: Frost and heat in the same yard, soils weathered from granite and County rules in place of city ones.
-lead: '<a href="/">Quailstone Landscaping</a> provides landscaping in Ramona, where USDA maps hardiness zone 9b with winter lows of 25 to 30 degrees and the National Weather Service records a normal 16.04 inches of rain a year at Ramona Airport.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges landscaping in Ramona, where USDA maps hardiness zone 9b with winter lows of 25 to 30 degrees and the National Weather Service records a normal 16.04 inches of rain a year at Ramona Airport.'
 prompt: "Landscaping in Ramona, from the Santa Maria Valley to the Country Estates: call Quailstone Landscaping."
 lat: 33.03583
 lng: -116.87056
@@ -80,9 +80,9 @@ The County's [landscape design manual](https://www.sandiegocounty.gov/content/da
 
 Water inside its boundaries comes from the Ramona Municipal Water District. County [Waterscape rebates](https://www.sandiegocounty.gov/content/sdc/dpw/watersheds/RebatesIncentives/Turf_Replacement.html) list the district's customers as eligible for turf replacement at the SoCal WaterSmart rate of $2 per square foot. The same County page describes a separate rebate for unincorporated properties that do not qualify for that program. The district sets its own watering rules, which should be confirmed with it directly.
 
-## How Quailstone handles a Ramona job
+## How a Ramona job runs
 
-Quailstone Landscaping plans a Ramona project around the three hazards first and appearance second.
+A Ramona project is planned around the three hazards first and appearance second.
 
 <ol class="steps">
 <li><span class="step-label">Step 1</span><span class="step-title">Walk the fuel zones</span><p>The 50-foot and 100-foot bands are measured from every building, and plants on the County's undesirable list are marked.</p></li>
@@ -93,7 +93,7 @@ Quailstone Landscaping plans a Ramona project around the three hazards first and
 
 ## Neighborhoods, landmarks and routes
 
-Quailstone Landscaping serves the town center and the valleys around it.
+Ramona landscaping work is arranged in the town center and the valleys around it.
 
 ### Neighborhoods
 

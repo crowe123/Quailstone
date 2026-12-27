@@ -7,7 +7,7 @@ description: "Sod installation cost in San Diego: no reliable local figure is pu
 h1: Sod Installation Cost
 searchPhrase: sod installation cost san diego
 entity: sod installation cost
-lead: '<a href="/">Quailstone Landscaping</a> builds a sod installation cost from area, soil preparation and irrigation repairs, under a California model ordinance whose prescriptive option caps residential turf at 25 percent and a City of San Diego rule that bans watering between 10 a.m. and 6 p.m.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes sod installation cost guidance on area, soil preparation and irrigation repairs, under a California model ordinance whose prescriptive option caps residential turf at 25 percent and a City of San Diego rule that bans watering between 10 a.m. and 6 p.m.'
 prompt: "For a written sod installation price on a San Diego yard, call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 siblings: [landscaping-cost, turf-cost, gardener-cost, sprinkler-repair-cost, xeriscape-cost]
@@ -32,7 +32,7 @@ sources:
 
 ## Sod installation cost San Diego: what is published and what is not
 
-No reliable published price exists for laying sod in San Diego. The local contractors that post their numbers, such as [Staples Landscaping](https://stapleslandscaping.com/cost-calculator), publish ranges for paving, planting and artificial turf, and none of them lists a line for natural sod. LawnStarter publishes the most detailed public figures, and those are national averages that do not describe local labor. Quailstone Landscaping therefore prints the national numbers below with their label and explains what moves a real bid.
+No reliable published price exists for laying sod in San Diego. The local contractors that post their numbers, such as [Staples Landscaping](https://stapleslandscaping.com/cost-calculator), publish ranges for paving, planting and artificial turf, and none of them lists a line for natural sod. LawnStarter publishes the most detailed public figures, and those are national averages that do not describe local labor. Quailstone Landscaping publishes the national numbers below with their label for that reason, together with what moves a real bid.
 
 ### National figures, labelled as national
 
@@ -63,7 +63,7 @@ New sod cannot be laid over old grass, so the existing lawn and its weeds are st
 
 ### Irrigation fixes
 
-Fresh sod has no deep roots on the day it is laid, so it depends completely on even sprinkler coverage. Spray heads that are tilted, sunken, blocked or mismatched leave dry strips that brown within days in warm weather. The City of San Diego [prohibits irrigation that causes runoff](https://www.sandiego.gov/public-utilities/sustainability/water-conservation/water-use-restrictions) onto walkways, roads and neighboring property, allows landscape watering only before 10 a.m. or after 6 p.m., and bans watering within 48 hours after measurable rain. A system has to deliver the frequent, short cycles new sod needs inside those hours without flooding the sidewalk. Quailstone Landscaping tests each zone before pricing, because head replacement and pressure correction belong in the written scope and not in a change order. The [sprinkler repair page](/services/sprinkler-repair/) covers that work.
+Fresh sod has no deep roots on the day it is laid, so it depends completely on even sprinkler coverage. Spray heads that are tilted, sunken, blocked or mismatched leave dry strips that brown within days in warm weather. The City of San Diego [prohibits irrigation that causes runoff](https://www.sandiego.gov/public-utilities/sustainability/water-conservation/water-use-restrictions) onto walkways, roads and neighboring property, allows landscape watering only before 10 a.m. or after 6 p.m., and bans watering within 48 hours after measurable rain. A system has to deliver the frequent, short cycles new sod needs inside those hours without flooding the sidewalk. Spray heads are tested zone by zone before pricing, because head replacement and pressure correction belong in the written scope and not in a change order. The [sprinkler repair page](/services/sprinkler-repair/) covers that work.
 
 ### Sod type
 
@@ -129,7 +129,7 @@ A sod job is not finished when the rolls are laid, because the first weeks of wa
 
 ## Bottom line and common questions
 
-No reliable published local price exists for sod installation in San Diego, and the national average of well under two dollars per square foot understates local work. Removal, soil preparation and irrigation fixes drive the bid more than the grass does. Quailstone Landscaping gives a written, line-item price after measuring the lawn and testing the sprinklers.
+No reliable published local price exists for sod installation in San Diego, and the national average of well under two dollars per square foot understates local work. Removal, soil preparation and irrigation fixes drive the bid more than the grass does. Sod installation arranged through Quailstone Landscaping is priced in a written, line-item scope once the lawn is measured and the sprinklers are tested.
 
 [[phone]]
 

@@ -8,7 +8,7 @@ h1: Native Plant Gardens
 searchPhrase: native plant landscaping san diego
 entity: native plant gardens
 blurb: California native planting for San Diego County yards, chosen from published local lists and watered through establishment.
-lead: '<a href="/">Quailstone Landscaping</a> plants native plant gardens across San Diego County using the County of San Diego''s native list, where toyon and Cleveland sage carry very low WUCOLS water ratings, with establishment watering that UC puts at one to two years.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges native plant gardens across San Diego County planted from the County of San Diego''s native list, where toyon and Cleveland sage carry very low WUCOLS water ratings, with establishment watering that UC puts at one to two years.'
 prompt: "Native plant landscaping in San Diego, planned from local plant lists: call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 standards:
@@ -43,11 +43,11 @@ sources:
 
 ## What counts as a native plant garden
 
-Quailstone Landscaping builds native gardens from species that published local lists identify as California natives, and treats the word as a claim that has to be checked plant by plant.
+A native garden is built from species that published local lists identify as California natives, and the word is treated as a claim that has to be checked plant by plant.
 
 ### Native to where
 
-In City of San Diego landscape code the term is defined narrowly: [native plants shall be locally indigenous](https://docs.sandiego.gov/municode/MuniCodeChapter14/Ch14Art02Division04.pdf). A plant from the Sierra foothills is a California native, yet it is not indigenous to a La Jolla canyon rim. The practical reason appears in UC's [fall planting notes](https://ucanr.edu/blog/garden-notes/article/fall-planting-california-natives), which is that locally adapted natives support the pollinators and other wildlife that evolved alongside them. Each species on a Quailstone plant schedule is marked as local or as a California native from elsewhere, so the distinction is visible before anything is ordered.
+In City of San Diego landscape code the term is defined narrowly: [native plants shall be locally indigenous](https://docs.sandiego.gov/municode/MuniCodeChapter14/Ch14Art02Division04.pdf). A plant from the Sierra foothills is a California native, yet it is not indigenous to a La Jolla canyon rim. The practical reason appears in UC's [fall planting notes](https://ucanr.edu/blog/garden-notes/article/fall-planting-california-natives), which is that locally adapted natives support the pollinators and other wildlife that evolved alongside them. Each species on the plant schedule is marked as local or as a California native from elsewhere, so the distinction is visible before anything is ordered.
 
 ### Native does not always mean low-water
 
@@ -67,7 +67,7 @@ One public reference is the County of San Diego's [list of California natives](h
 
 ### Mature size is the first design decision
 
-Toyon is listed at **10 to 15 feet tall and 15 to 20 feet wide**, which is larger than most front-yard beds allow. Both Cleveland sage and white sage are listed at four to five feet in both directions. By contrast, dwarf coyote bush stays about two feet tall and spreads to eight, so a single plant can cover a wide bank. Quailstone spaces every plant for its listed width, which leaves a new garden looking open for its first seasons.
+Toyon is listed at **10 to 15 feet tall and 15 to 20 feet wide**, which is larger than most front-yard beds allow. Both Cleveland sage and white sage are listed at four to five feet in both directions. By contrast, dwarf coyote bush stays about two feet tall and spreads to eight, so a single plant can cover a wide bank. Every plant is spaced for its listed width, which leaves a new garden looking open for its first seasons.
 
 ### What the lists do not settle
 
@@ -116,7 +116,7 @@ City code requires Zone One plants to be low-fuel, fire-resistive and mostly und
 ## How a native garden project runs
 
 <ol class="steps">
-<li><span class="step-label">Step 1</span><span class="step-title">Site reading</span><p>Quailstone records sun, slope, soil and existing irrigation for each bed, and notes any fire zone that applies.</p></li>
+<li><span class="step-label">Step 1</span><span class="step-title">Site reading</span><p>Sun, slope, soil and existing irrigation are recorded for each bed, and any fire zone that applies is noted.</p></li>
 <li><span class="step-label">Step 2</span><span class="step-title">Plant schedule</span><p>Each species is listed with its botanical name, mature size and water rating, grouped into hydrozones.</p></li>
 <li><span class="step-label">Step 3</span><span class="step-title">Planting and mulch</span><p>Plants go into unamended soil at their mature spacing, and mulch is laid clear of every crown.</p></li>
 <li><span class="step-label">Step 4</span><span class="step-title">Establishment schedule</span><p>The homeowner receives a written watering plan for each year, ending in the summer-dry routine.</p></li>

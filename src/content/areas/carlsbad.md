@@ -9,7 +9,7 @@ h1: Landscaping
 searchPhrase: landscaping carlsbad
 entity: landscaping
 blurb: Three lagoons, a coastal zone with steep-slope limits, sandy terrace soil over hardpan and a city landscape manual.
-lead: '<a href="/">Quailstone Landscaping</a> provides landscaping in Carlsbad, where Municipal Code Chapter 18.50 applies water-efficient landscape rules to new landscapes of 500 square feet or more and the USDA Carlsbad soil series places a cemented hardpan about 38 inches down.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges landscaping in Carlsbad, where Municipal Code Chapter 18.50 applies water-efficient landscape rules to new landscapes of 500 square feet or more and the USDA Carlsbad soil series places a cemented hardpan about 38 inches down.'
 prompt: "Landscaping in Carlsbad, from the Village to La Costa: call Quailstone Landscaping."
 lat: 33.12194
 lng: -117.29694
@@ -60,13 +60,13 @@ Carlsbad applies a [Coastal Resource Protection Overlay Zone](https://ecode360.c
 
 The USDA named a soil series for the city. The [Carlsbad series](https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CARLSBAD.html) is a gravelly loamy sand formed on marine terraces that run almost parallel to the coast, at elevations of 30 to 300 feet. Water moves through the upper sand quickly, but a weakly cemented hardpan at **about 38 inches** is slowly or very slowly permeable. The USDA description records that the soil was used to grow truck crops and flowers, a use that the city's best-known garden attraction, The Flower Fields, still reflects. Sand over hardpan drains fast at the surface and then stalls, so heavy irrigation can leave water perched above the pan. Soil varies across the city, and a test hole on the lot is the only reliable guide.
 
-## How Quailstone handles a Carlsbad job
+## How a Carlsbad job runs
 
-Quailstone Landscaping begins a Carlsbad project by checking the address against the coastal zone and the slope rules, since those decide what may be graded.
+A Carlsbad project begins with a check of the address against the coastal zone and the slope rules, since those decide what may be graded.
 
 <ol class="steps">
 <li><span class="step-label">Step 1</span><span class="step-title">Place the lot in the City's overlays</span><p>The address is checked for the coastal zone, steep slopes and any mapped fire hazard zone before a plan is drawn.</p></li>
-<li><span class="step-label">Step 2</span><span class="step-title">Dig below the topsoil</span><p>Quailstone opens test holes to find the depth of any hardpan, because that depth sets how trees are planted and how drains are laid.</p></li>
+<li><span class="step-label">Step 2</span><span class="step-title">Dig below the topsoil</span><p>Test holes are opened to find the depth of any hardpan, because that depth sets how trees are planted and how drains are laid.</p></li>
 <li><span class="step-label">Step 3</span><span class="step-title">Design to the 2,500-square-foot line</span><p>The landscaped area is measured so the plan follows either the Landscape Manual's prescriptive list or a full water budget.</p></li>
 <li><span class="step-label">Step 4</span><span class="step-title">Build in order</span><p>Drainage and walls go in first, followed by paving, drip irrigation, planting and mulch.</p></li>
 </ol>
@@ -85,7 +85,7 @@ Carlsbad is among the cities where at least 10% more land moved into the very hi
 
 ## Neighborhoods, landmarks and routes
 
-Quailstone Landscaping serves all four quadrants of the city, from the Village streets near the beach to the hills of La Costa.
+Carlsbad landscaping work is arranged in all four quadrants of the city, from the Village streets near the beach to the hills of La Costa.
 
 ### Neighborhoods
 

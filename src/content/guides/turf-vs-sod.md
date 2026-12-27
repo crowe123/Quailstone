@@ -7,7 +7,7 @@ description: "Artificial turf vs real grass in San Diego: installed prices, wate
 h1: Artificial Turf vs Real Grass
 searchPhrase: artificial turf vs real grass
 entity: artificial turf vs real grass
-lead: '<a href="/">Quailstone Landscaping</a> sets artificial turf vs real grass against two local facts: SoCal Water$mart lists synthetic turf as not approved for its turf rebate, and the City of San Diego assigns inland Rancho Bernardo 57 inches of yearly evapotranspiration.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes this artificial turf vs real grass guide around two local facts: SoCal Water$mart lists synthetic turf as not approved for its turf rebate, and the City of San Diego assigns inland Rancho Bernardo 57 inches of yearly evapotranspiration.'
 prompt: "Artificial turf or real grass in San Diego: call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 siblings:
@@ -155,7 +155,7 @@ Sourced reasons fall into three groups: heat, chemistry and disposal. CalMatters
 
 ## Bottom line and common questions
 
-Artificial turf costs far more to install, saves the lawn's whole water bill and earns no rebate. Real grass is cheap to lay, cool underfoot and thirsty for life. Quailstone Landscaping installs both, and the [artificial turf page](/services/artificial-turf/) and the [sod installation page](/services/sod-installation/) describe each job.
+Artificial turf costs far more to install, saves the lawn's whole water bill and earns no rebate. Real grass is cheap to lay, cool underfoot and thirsty for life. Quailstone Landscaping arranges both, and the [artificial turf page](/services/artificial-turf/) and the [sod installation page](/services/sod-installation/) describe each job.
 
 [[phone]]
 

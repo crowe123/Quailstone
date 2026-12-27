@@ -9,7 +9,7 @@ h1: Landscaping
 searchPhrase: landscaping encinitas
 entity: landscaping
 blurb: Five communities on a coastal terrace, a bluff overlay that limits irrigation and a ban on gas leaf blowers.
-lead: '<a href="/">Quailstone Landscaping</a> provides landscaping in Encinitas, where the Coastal Bluff Overlay Zone allows no permanent irrigation system within 40 feet of the bluff edge and the Leaf Blower Ordinance prohibits gasoline-powered blowers across the city.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges landscaping in Encinitas, where the Coastal Bluff Overlay Zone allows no permanent irrigation system within 40 feet of the bluff edge and the Leaf Blower Ordinance prohibits gasoline-powered blowers across the city.'
 prompt: "Landscaping in Encinitas, from Leucadia to Olivenhain: call Quailstone Landscaping."
 lat: 33.04444
 lng: -117.27167
@@ -55,13 +55,13 @@ Encinitas Municipal Code Chapter 11.28, the [Leaf Blower Ordinance](https://ecod
 
 Two USDA soil series show how much the ground changes across the city. The [Carlsbad series](https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CARLSBAD.html), mapped on marine terraces that parallel the coast, is a gravelly loamy sand over a cemented hardpan, and the USDA records its use for truck crops and flowers. The [Olivenhain series](https://soilseries.sc.egov.usda.gov/OSD_Docs/O/OLIVENHAIN.html), which shares its name with the city's eastern community, is a very cobbly loam over very cobbly clay with very slow permeability. Sand drains quickly and needs frequent, light irrigation, while cobbly clay holds water and is slow to dig. A test hole on the lot settles which condition applies.
 
-## How Quailstone handles an Encinitas job
+## How an Encinitas job runs
 
-Quailstone Landscaping begins an Encinitas project by placing the lot on the coastal side or the inland side of the ridge, and then checking for the bluff overlay.
+An Encinitas project begins with the lot placed on the coastal side or the inland side of the ridge, followed by a check for the bluff overlay.
 
 <ol class="steps">
 <li><span class="step-label">Step 1</span><span class="step-title">Check the overlay zones</span><p>The address is checked against the Coastal Bluff Overlay Zone, and distances from the bluff edge are measured where it applies.</p></li>
-<li><span class="step-label">Step 2</span><span class="step-title">Test the soil</span><p>Quailstone digs test holes to see whether the lot sits on terrace sand, hardpan or cobbly clay.</p></li>
+<li><span class="step-label">Step 2</span><span class="step-title">Test the soil</span><p>Test holes are dug to see whether the lot sits on terrace sand, hardpan or cobbly clay.</p></li>
 <li><span class="step-label">Step 3</span><span class="step-title">Design planting and irrigation together</span><p>Plants are grouped by water need, with native and drought-tolerant species nearest any bluff and no fixed irrigation inside the 40-foot line.</p></li>
 <li><span class="step-label">Step 4</span><span class="step-title">Build in sequence</span><p>Drainage comes first, followed by hardscape, drip irrigation, planting and mulch.</p></li>
 </ol>
@@ -76,7 +76,7 @@ Encinitas averages 12.16 inches of rain a year in the station table on Wikipedia
 
 ## Neighborhoods, landmarks and routes
 
-Quailstone Landscaping serves all five communities, from the coast at Leucadia to semi-rural Olivenhain.
+Encinitas landscaping work is arranged in all five communities, from the coast at Leucadia to semi-rural Olivenhain.
 
 ### Neighborhoods
 

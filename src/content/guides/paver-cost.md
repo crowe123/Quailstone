@@ -7,7 +7,7 @@ description: "Paver patio cost from published San Diego sources: $18 to $35 per 
 h1: Paver Patio Cost
 searchPhrase: paver patio cost san diego
 entity: paver patio cost
-lead: '<a href="/">Quailstone Landscaping</a> sets paver patio cost beside two checkable rules: the Contractors State License Board lists patios among projects needing a licensed contractor at $1,000 or more, and SoCal Water$mart accepts only permeable hardscape inside a rebated turf conversion.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes paver patio cost figures beside two checkable rules: the Contractors State License Board lists patios among projects needing a licensed contractor at $1,000 or more, and SoCal Water$mart accepts only permeable hardscape inside a rebated turf conversion.'
 prompt: "For a paver patio price in San Diego, call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 siblings:
@@ -36,7 +36,7 @@ sources:
 
 ## What published sources say a paver patio costs
 
-Two San Diego County contractors publish paver prices that can be opened and checked, and one national guide gives a wider comparison. Quailstone Landscaping lists each figure below with its source, and none of them is a Quailstone price.
+Two San Diego County contractors publish paver prices that can be opened and checked, and one national guide gives a wider comparison. Quailstone Landscaping publishes each figure below with its source, and none of them is a price set by this site.
 
 ### Paver patio cost San Diego contractors publish
 
@@ -118,7 +118,7 @@ CSLB's [landscaping fact sheet](https://www.cslb.ca.gov/Resources/GuidesAndPubli
 
 ## Bottom line and common questions
 
-Published San Diego paver prices run from $18 to $35 per square foot installed, and they come from two contractors describing their own work. Base depth, access, soil and demolition explain most of the spread. Quailstone Landscaping measures the area and writes the base specification into the price.
+Published San Diego paver prices run from $18 to $35 per square foot installed, and they come from two contractors describing their own work. Base depth, access, soil and demolition explain most of the spread. Paver installation arranged through Quailstone Landscaping is priced from the measured area, with the base specification written into the price.
 
 [[phone]]
 

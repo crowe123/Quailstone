@@ -7,7 +7,7 @@ description: "Brush clearing cost in San Diego: no reliable local price is publi
 h1: Brush Clearing Cost
 searchPhrase: brush clearing cost san diego
 entity: brush clearing cost
-lead: '<a href="/">Quailstone Landscaping</a> prices a brush clearing cost from area, slope, access and haul-off under City of San Diego code that sets brush zones of 35 and 65 feet and a County rule that thins native plants by 50 percent between 50 and 100 feet.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes a brush clearing cost guide on area, slope, access and haul-off, under City of San Diego code that sets brush zones of 35 and 65 feet and a County rule thinning native plants by 50 percent between 50 and 100 feet.'
 prompt: "For a written brush clearing price on a San Diego property, call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 siblings: [brush-management, zone-0-rules, landscaping-cost, gardener-cost, landscaper-license]
@@ -31,7 +31,7 @@ sources:
 
 ## Brush clearing cost San Diego: why no reliable figure is published
 
-San Diego has no reliable published price for brush clearing. The local contractors that post unit prices cover paving, walls, planting and drains, and none lists clearing by the square foot or by the acre. LawnStarter and other national cost guides price yard cleanup, which is a different and much lighter job. Quailstone Landscaping therefore prints only the few verified figures that touch this work and explains what drives a real bid.
+San Diego has no reliable published price for brush clearing. The local contractors that post unit prices cover paving, walls, planting and drains, and none lists clearing by the square foot or by the acre. LawnStarter and other national cost guides price yard cleanup, which is a different and much lighter job. Quailstone Landscaping publishes only the few verified figures that touch this work for that reason, with an account of what drives a real bid.
 
 ### The verified figures, and what each one covers
 
@@ -138,7 +138,7 @@ Fire hazard zoning shows where the work is unavoidable. Poway is the clearest ca
 
 ## Bottom line and common questions
 
-San Diego has no reliable published price for brush clearing. Area, slope, access, haul-off and the selective method the City requires decide a bid, and the season and habitat rules can add a survey. Quailstone Landscaping gives a written price after measuring the zones on site.
+San Diego has no reliable published price for brush clearing. Area, slope, access, haul-off and the selective method the City requires decide a bid, and the season and habitat rules can add a survey. A written price follows once the zones have been measured on site.
 
 [[phone]]
 

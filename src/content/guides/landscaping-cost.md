@@ -7,7 +7,7 @@ description: "Published San Diego landscaping cost by job: pavers $20 to $35 per
 h1: Landscaping Cost
 searchPhrase: how much does landscaping cost in san diego
 entity: landscaping cost
-lead: '<a href="/">Quailstone Landscaping</a> explains landscaping cost in San Diego from published local contractor figures and two checkable rules: SoCal Water$mart lists a turf rebate of $2.00 per square foot, and the Contractors State License Board requires a license for landscaping jobs of $1,000 or more.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes landscaping cost figures for San Diego from local contractor sources and two checkable rules: SoCal Water$mart lists a turf rebate of $2.00 per square foot, and the Contractors State License Board requires a license for landscaping jobs of $1,000 or more.'
 prompt: "For a written, line-item price on a San Diego yard, call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 siblings: []
@@ -51,7 +51,7 @@ sources:
 
 ## How much does landscaping cost in San Diego, job by job
 
-San Diego landscaping is priced by the unit: square feet of paving or planting, linear feet of drain, and the face area of a wall. Published local unit prices are rare, and the two best sets come from contractors who post their own numbers. [Staples Landscaping](https://stapleslandscaping.com/cost-calculator/) publishes installed ranges for San Diego County in its cost calculator, and [Install-It-Direct](https://www.installitdirect.com/pricing/) publishes figures drawn from its own signed contracts. Quailstone Landscaping uses both sets below, with the source named on each line.
+San Diego landscaping is priced by the unit: square feet of paving or planting, linear feet of drain, and the face area of a wall. Published local unit prices are rare, and the two best sets come from contractors who post their own numbers. [Staples Landscaping](https://stapleslandscaping.com/cost-calculator/) publishes installed ranges for San Diego County in its cost calculator, and [Install-It-Direct](https://www.installitdirect.com/pricing/) publishes figures drawn from its own signed contracts. Quailstone Landscaping publishes both sets below, with the source named on each line.
 
 ### Published San Diego unit prices
 
@@ -74,7 +74,7 @@ Paver prices only compare fairly when the base is the same, because the visible 
 
 ### A worked example
 
-Consider a front yard where a homeowner removes an old lawn and replaces it with low-water planting, drip irrigation and a short paver path. Planting and mulch form the largest line, because they cover most of the area. Drip irrigation is priced on the same area at a much lower rate, which Staples publishes alongside its other figures, and the paver path is a small area at the highest rate. Demolition and haul-off of the old lawn is a separate line, and the turf rebate is subtracted at the end. Quailstone Landscaping writes a scope in exactly this form, so that each quantity can be checked with a tape measure. The [cost calculator](/tools/cost-calculator/) runs the same arithmetic for any yard size, and the landscaping page lists what a written scope includes; [read more](/services/landscaping/).
+Consider a front yard where a homeowner removes an old lawn and replaces it with low-water planting, drip irrigation and a short paver path. Planting and mulch form the largest line, because they cover most of the area. Drip irrigation is priced on the same area at a much lower rate, which Staples publishes alongside its other figures, and the paver path is a small area at the highest rate. Demolition and haul-off of the old lawn is a separate line, and the turf rebate is subtracted at the end. A scope is written in exactly this form, so that each quantity can be checked with a tape measure. The [cost calculator](/tools/cost-calculator/) runs the same arithmetic for any yard size, and the landscaping page lists what a written scope includes; [read more](/services/landscaping/).
 
 ## What published whole-project totals show
 
@@ -98,7 +98,7 @@ Two yards of the same size can differ in price by half, and the reasons are near
 
 ### Demolition and haul-off
 
-Removing what is already there costs money before anything new is built. Staples prices demolition at $3 to $9 per square foot removed, with reinforced slabs and poor access at the top. Lawn is the cheapest surface to remove and concrete the most expensive. Disposal fees are charged by weight, so a thick old patio costs more to haul than its area suggests.
+Removing what is already there costs money before anything new is built. Staples prices demolition at $3 to $9 per square foot removed, with reinforced slabs and poor access at the top. Concrete is the most expensive surface to remove and lawn the cheapest. Disposal fees are charged by weight, so a thick old patio costs more to haul than its area suggests.
 
 ### Slope and soil
 
@@ -106,15 +106,15 @@ Slope adds retaining, drainage and erosion control to a job that would otherwise
 
 ### Distance to water and power
 
-Irrigation mainline, drain pipe and lighting cable are all priced by length. Yards where the water meter, the hose bib and the electrical panel sit far from the work area need longer runs and more trenching. Sleeves laid under new paving for future pipe and cable cost very little at the time and save a great deal later.
+Drain pipe, irrigation mainline and lighting cable are all priced by length. Yards where the water meter, the hose bib and the electrical panel sit far from the work area need longer runs and more trenching. Sleeves laid under new paving for future pipe and cable cost very little at the time and save a great deal later.
 
 ### Finish level
 
-Finish level is the one factor a homeowner controls completely. Broom-finished concrete and stamped concrete share a base and differ mainly in labor. Paver prices rise with thicker units, tumbled finishes and intricate patterns that need more cuts. The [Concrete Masonry and Hardscapes Association](https://www.cmha.org/) publishes the installation guidance that governs the base and edge restraint whichever paver is chosen. Plants priced by container size follow the same logic, because a large specimen tree costs many times what a young one does and takes years off the wait.
+Finish level is the one factor a homeowner controls completely. Concrete with a broom finish and stamped concrete share a base and differ mainly in labor. Paver prices rise with thicker units, tumbled finishes and intricate patterns that need more cuts. The [Concrete Masonry and Hardscapes Association](https://www.cmha.org/) publishes the installation guidance that governs the base and edge restraint whichever paver is chosen. Plants priced by container size follow the same logic, because a large specimen tree costs many times what a young one does and takes years off the wait.
 
 ### The condition of the existing irrigation
 
-Irrigation is the line most often underestimated on a renovation, because the old system looks serviceable until it is tested. Valves that stick, pipe that has been cut by earlier work and heads of mixed types all surface during a zone-by-zone test, and each adds parts and labor. Converting a lawn zone to drip for new planting reuses the valve and the pipe but needs a pressure regulator and a filter, which is why conversion costs less than a new system and more than a simple repair. Quailstone Landscaping tests every valve at the first visit so that this line is priced from what was found and not from a guess.
+Irrigation is the line most often underestimated on a renovation, because the old system looks serviceable until it is tested. Valves that stick, pipe that has been cut by earlier work and heads of mixed types all surface during a zone-by-zone test, and each adds parts and labor. Converting a lawn zone to drip for new planting reuses the valve and the pipe but needs a pressure regulator and a filter, which is why conversion costs less than a new system and more than a simple repair. Valves are each tested at the first visit so that this line is priced from what was found and not from a guess.
 
 ### Season and schedule
 
@@ -122,7 +122,7 @@ Season changes price less in San Diego than in colder regions, since work contin
 
 ### Permits and engineering
 
-Permits add fees, drawings and time. The City of San Diego requires a permit for a [retaining wall more than three feet above its footing](https://www.sandiego.gov/sites/default/files/2025-02/when-is-a-permit-required.pdf), and the [grading regulations](https://docs.sandiego.gov/municode/MuniCodeChapter12/Ch12Art09Division06.pdf) apply to deep cut and fill. Coastal bluff and steep hillside lots fall under the [Environmentally Sensitive Lands Regulations](https://docs.sandiego.gov/municode/MuniCodeChapter14/Ch14Art03Division01.pdf), which can require a geology report. California's water-efficient landscape ordinance applies to [larger new and rehabilitated landscapes](https://www.law.cornell.edu/regulations/california/23-CCR-491) and brings a water budget calculation with it. Quailstone Landscaping names each requirement in the scope so that the fee is not a surprise.
+Permits add fees, drawings and time. The City of San Diego requires a permit for a [retaining wall more than three feet above its footing](https://www.sandiego.gov/sites/default/files/2025-02/when-is-a-permit-required.pdf), and the [grading regulations](https://docs.sandiego.gov/municode/MuniCodeChapter12/Ch12Art09Division06.pdf) apply to deep cut and fill. Coastal bluff and steep hillside lots fall under the [Environmentally Sensitive Lands Regulations](https://docs.sandiego.gov/municode/MuniCodeChapter14/Ch14Art03Division01.pdf), which can require a geology report. California's water-efficient landscape ordinance applies to [larger new and rehabilitated landscapes](https://www.law.cornell.edu/regulations/california/23-CCR-491) and brings a water budget calculation with it. Each requirement is named in the scope so that the fee is not a surprise.
 
 ## Labor rates and maintenance prices
 
@@ -130,7 +130,7 @@ Hourly rates are the most searched and least useful way to price landscape work,
 
 ### What an hour of landscape labor costs
 
-Fixr reports that the physical labor of landscaping costs **$50 to $100 an hour** nationally, while design and consultation time is billed at a higher rate. No published survey gives a San Diego-only hourly figure. A crew rate also covers a truck, tools, insurance and disposal, so it cannot be compared with a wage. Quailstone Landscaping prices construction by measured quantity and not by the hour, since a fixed unit price puts the risk of slow work on the contractor.
+Fixr reports that the physical labor of landscaping costs **$50 to $100 an hour** nationally, while design and consultation time is billed at a higher rate. No published survey gives a San Diego-only hourly figure. A crew rate also covers a truck, tools, insurance and disposal, so it cannot be compared with a wage. Construction is priced by measured quantity and not by the hour, since a fixed unit price puts the risk of slow work on the contractor.
 
 ### Mowing and routine garden care
 
@@ -146,7 +146,7 @@ Rebates and operating savings change the real cost of a landscape, and they favo
 
 ### The turf replacement rebate
 
-SoCal Water$mart's [turf replacement program](https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/) pays a rebate that starts at $2.00 per square foot for replacing living grass with low-water planting, up to a yearly cap on area. SoCal Water$mart requires applicants to reserve rebate funds before the project starts, so **the application must come before removal**. The [San Diego County Water Authority](https://www.sdcwa.org/wp-content/uploads/2026/04/Turf-Removal-Rebate-Process-Flyer-Spring-2026-1.pdf) explains the local process. **Synthetic turf is not an approved conversion**, so the rebate cannot be combined with an artificial lawn on the same area. [Read more](/guide/turf-rebate/) in the turf rebate guide.
+SoCal Water$mart's [turf replacement program](https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/) pays a rebate that starts at $2.00 per square foot for replacing living grass with low-water planting, up to a yearly cap on area. SoCal Water$mart requires applicants to reserve rebate funds before the project starts, so **the application must come before removal**. The [San Diego County Water Authority](https://www.sdcwa.org/wp-content/uploads/2026/04/Turf-Removal-Rebate-Process-Flyer-Spring-2026-1.pdf) explains the local process. **Artificial turf is not an approved conversion**, so the rebate cannot be combined with an artificial lawn on the same area. [Read more](/guide/turf-rebate/) in the turf rebate guide.
 
 ### Equipment rebates and free mulch
 
@@ -187,7 +187,7 @@ California's [C-27 classification](https://www.law.cornell.edu/regulations/calif
 
 ### Why the lowest bid can cost more
 
-**Low bids usually reach their price by leaving something out**, and the missing item is nearly always underground. Thin base rock under pavers saves money on the day and shows up as settlement and ponding within a few seasons. Drain pipe omitted behind a wall saves a small sum and shortens the life of the wall. Spray heads reused on a planting bed keep the irrigation line low and keep the water bill high for as long as the garden exists. A homeowner comparing bids should therefore ask what each price assumes below the surface, which is the part that cannot be inspected once the work is finished.
+**Low bids usually reach their price by leaving something out**, and the missing item is nearly always underground. Base rock laid thin under pavers saves money on the day and shows up as settlement and ponding within a few seasons. Drain pipe omitted behind a wall saves a small sum and shortens the life of the wall. Spray heads reused on a planting bed keep the irrigation line low and keep the water bill high for as long as the garden exists. A homeowner comparing bids should therefore ask what each price assumes below the surface, which is the part that cannot be inspected once the work is finished.
 
 ### Payment schedules
 
@@ -219,7 +219,7 @@ Published prices age, and the sources used here are revised by their owners. Mat
 
 ## Bottom line and common questions
 
-Landscaping in San Diego is priced by measured quantity, and the published local ranges run from single digits per square foot for irrigation to the mid thirties for pavers. Access, demolition, slope and soil move a bid more than plants do, and the turf rebate and a lower water bill offset low-water work. Quailstone Landscaping gives a written, line-item price after a site visit.
+Landscaping in San Diego is priced by measured quantity, and the published local ranges run from single digits per square foot for irrigation to the mid thirties for pavers. Access, demolition, slope and soil move a bid more than plants do, and the turf rebate and a lower water bill offset low-water work. A written, line-item price follows a site visit.
 
 [[phone]]
 

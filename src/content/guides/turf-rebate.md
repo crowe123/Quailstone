@@ -7,7 +7,7 @@ description: "San Diego turf replacement rebate, step by step: $2.00 per square 
 h1: Turf Replacement Rebate
 searchPhrase: san diego turf replacement rebate
 entity: turf replacement rebate
-lead: '<a href="/">Quailstone Landscaping</a> follows the turf replacement rebate rules of SoCal Water$mart, which pays $2.00 per square foot on up to 5,000 square feet a year, and of the San Diego County Water Authority, whose flyer requires living grass and bars plastic turf.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes the turf replacement rebate rules of SoCal Water$mart, which pays $2.00 per square foot on up to 5,000 square feet a year, and of the San Diego County Water Authority, whose flyer requires living grass and bars plastic turf.'
 prompt: "For turf removal that follows the San Diego rebate rules, call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 siblings: [rain-barrel-rebate, xeriscape-cost, landscaping-cost, watering-rules, hoa-landscape-rules]
@@ -31,7 +31,7 @@ sources:
 
 ## San Diego turf replacement rebate: the program and who runs it
 
-One regional program is the starting point for a turf rebate anywhere in San Diego County. SoCal Water$mart administers it for the Metropolitan Water District, and its [program page](https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/) states a rebate of **$2.00 per square foot for up to 5,000 square feet** of converted yard per year. The San Diego County Water Authority explains the same program in a local [flyer](https://www.sdcwa.org/wp-content/uploads/2026/04/Turf-Removal-Rebate-Process-Flyer-Spring-2026-1.pdf), and the City of San Diego's [rebates page](https://www.sandiego.gov/public-utilities/sustainability/water-conservation/rebates) sends its residents there. Quailstone Landscaping sets out the rules below as the agencies state them.
+One regional program is the starting point for a turf rebate anywhere in San Diego County. SoCal Water$mart administers it for the Metropolitan Water District, and its [program page](https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/) states a rebate of **$2.00 per square foot for up to 5,000 square feet** of converted yard per year. The San Diego County Water Authority explains the same program in a local [flyer](https://www.sdcwa.org/wp-content/uploads/2026/04/Turf-Removal-Rebate-Process-Flyer-Spring-2026-1.pdf), and the City of San Diego's [rebates page](https://www.sandiego.gov/public-utilities/sustainability/water-conservation/rebates) sends its residents there. Quailstone Landscaping publishes the rules below as the agencies state them.
 
 ### The amount and its limits
 
@@ -160,7 +160,7 @@ A larger converted area earns more and costs more, and the base rebate sits well
 
 ## Bottom line and common questions
 
-The regional rebate pays a base of $2.00 per square foot on up to 5,000 square feet a year, and only for projects reserved before the lawn comes out. Living grass, three plants per 100 square feet, a stormwater feature, converted sprinklers and no synthetic turf are the conditions. Quailstone Landscaping plans turf removal around those rules and the 180-day window.
+The regional rebate pays a base of $2.00 per square foot on up to 5,000 square feet a year, and only for projects reserved before the lawn comes out. Living grass, three plants per 100 square feet, a stormwater feature, converted sprinklers and no synthetic turf are the conditions. Turf removal is planned around those rules and the 180-day window.
 
 [[phone]]
 

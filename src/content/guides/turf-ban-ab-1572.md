@@ -7,7 +7,7 @@ description: "AB 1572 and Water Code 10608.14: no potable water on non-functiona
 h1: Non-Functional Turf Ban
 searchPhrase: ab 1572 non functional turf
 entity: non-functional turf ban
-lead: '<a href="/">Quailstone Landscaping</a> explains the non-functional turf ban in California Water Code section 10608.14, added by AB 1572, which ends potable irrigation of decorative grass on commercial properties from January 1, 2028 and in HOA common areas from January 1, 2029.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes this guide to the non-functional turf ban in California Water Code section 10608.14, added by AB 1572, which ends potable irrigation of decorative grass on commercial properties from January 1, 2028 and in HOA common areas from January 1, 2029.'
 prompt: "For turf conversion on a San Diego commercial or HOA property, call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 siblings:
@@ -126,7 +126,7 @@ Stopping irrigation costs least and leaves dormant or dead grass, which suits ar
 
 ### Rebates
 
-The City of San Diego describes a commercial turf replacement rebate of [$2.00 per square foot](https://www.sandiego.gov/public-utilities/sustainability/water-conservation/rebates) for up to 50,000 square feet of conversion per meter. SDCWA states that rebates for commercial projects, [including HOAs](https://www.sdcwa.org/wp-content/uploads/2026/04/Turf-Removal-Rebate-Process-Flyer-Spring-2026-1.pdf), start at the same figure and that artificial grass is not allowed. SoCal Water$mart requires rebate funds to be [reserved before a project starts](https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/). Quailstone Landscaping maps turf and irrigation zones as the first stage of [turf removal](/services/turf-removal/) and of ongoing [grounds maintenance](/services/gardening/).
+The City of San Diego describes a commercial turf replacement rebate of [$2.00 per square foot](https://www.sandiego.gov/public-utilities/sustainability/water-conservation/rebates) for up to 50,000 square feet of conversion per meter. SDCWA states that rebates for commercial projects, [including HOAs](https://www.sdcwa.org/wp-content/uploads/2026/04/Turf-Removal-Rebate-Process-Flyer-Spring-2026-1.pdf), start at the same figure and that artificial grass is not allowed. SoCal Water$mart requires rebate funds to be [reserved before a project starts](https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/). Turf and irrigation zones are mapped as the first stage of [turf removal](/services/turf-removal/) and of ongoing [grounds maintenance](/services/gardening/).
 
 ## Limits of this page and common misunderstandings
 

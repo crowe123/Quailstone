@@ -9,7 +9,7 @@ h1: Landscaping
 searchPhrase: landscaping chula vista
 entity: landscaping
 blurb: An older west side, a master-planned east side, two water agencies and about nine inches of rain a year.
-lead: '<a href="/">Quailstone Landscaping</a> provides landscaping in Chula Vista, where the climate normal is 9.20 inches of rain a year and two agencies split the water service: Sweetwater Authority in the west and center, Otay Water District in the east.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges landscaping in Chula Vista, where the climate normal is 9.20 inches of rain a year and two agencies split the water service: Sweetwater Authority in the west and center, Otay Water District in the east.'
 prompt: "Landscaping in Chula Vista, from the bayfront to Otay Ranch: call Quailstone Landscaping."
 lat: 32.62778
 lng: -117.04806
@@ -62,13 +62,13 @@ Sweetwater Authority [serves about 200,000 people](https://www.sweetwater.org/27
 
 One San Diego contractor's [published cost calculator](https://stapleslandscaping.com/cost-calculator/) lists expansive clay as a separate pricing condition and notes that it is common in Chula Vista, Eastlake and the inland valleys. Clay swells when wet and shrinks when dry, which is why the same calculator ties it to deeper base sections under paving and to added drainage. The USDA describes one widespread California clay, the [Diablo series](https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DIABLO.html), as slowly permeable, and water that cannot soak in has to be carried away by grading or pipe. Soil differs from lot to lot, so the [Web Soil Survey](https://websoilsurvey.nrcs.usda.gov/) and a simple percolation test are worth more than any citywide generalization.
 
-## How Quailstone handles a Chula Vista job
+## How a Chula Vista job runs
 
-Quailstone Landscaping starts a Chula Vista project by establishing which side of the city the lot is on, because that settles the water agency, the likely soil and whether an association has a say.
+A Chula Vista project starts with the side of the city the lot is on, because that settles the water agency, the likely soil and whether an association has a say.
 
 <ol class="steps">
 <li><span class="step-label">Step 1</span><span class="step-title">Confirm the agency and any association</span><p>The water bill identifies Sweetwater Authority or Otay Water District, and the property records show whether association approval is needed before work begins.</p></li>
-<li><span class="step-label">Step 2</span><span class="step-title">Test the soil and the drainage</span><p>Quailstone digs test holes, fills them with water and times how fast they empty, since clay changes the base depth and the drain layout.</p></li>
+<li><span class="step-label">Step 2</span><span class="step-title">Test the soil and the drainage</span><p>Test holes are dug, filled with water and timed as they empty, since clay changes the base depth and the drain layout.</p></li>
 <li><span class="step-label">Step 3</span><span class="step-title">Design for nine inches of rain</span><p>Plants are grouped by water need, lawn is kept to the area that is actually used, and spray irrigation gives way to drip wherever beds allow.</p></li>
 <li><span class="step-label">Step 4</span><span class="step-title">Build from the ground up</span><p>Drainage and grading come first, followed by paving, irrigation, planting and a layer of mulch.</p></li>
 </ol>
@@ -87,7 +87,7 @@ Residents of both water agencies can apply to the regional [turf replacement pro
 
 ## Neighborhoods, landmarks and routes
 
-Quailstone Landscaping serves both halves of the city, from the older streets near the bay to the planned communities along State Route 125.
+Chula Vista landscaping work is arranged in both halves of the city, from the older streets near the bay to the planned communities along State Route 125.
 
 ### Neighborhoods
 

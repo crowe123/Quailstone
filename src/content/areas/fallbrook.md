@@ -9,7 +9,7 @@ h1: Landscaping
 searchPhrase: landscaping fallbrook
 entity: landscaping
 blurb: Avocado trees that punish overwatering, hill soils weathered from granite and County rules in place of city ones.
-lead: '<a href="/">Quailstone Landscaping</a> provides landscaping in Fallbrook, where USDA described the Fallbrook soil series from a site two miles south of town and San Diego County Fire calls for fuel modification within 100 feet of buildings.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges landscaping in Fallbrook, where USDA described the Fallbrook soil series from a site two miles south of town and San Diego County Fire calls for fuel modification within 100 feet of buildings.'
 prompt: "Landscaping in Fallbrook, from Main Avenue to the groves: call Quailstone Landscaping."
 lat: 33.37167
 lng: -117.23611
@@ -84,9 +84,9 @@ The Fallbrook Public Utility District [switched wholesalers](https://www.fpud.co
 
 Rebates survived the change. County [Waterscape rebates](https://www.sandiegocounty.gov/content/sdc/dpw/watersheds/RebatesIncentives/Turf_Replacement.html) still list both districts as eligible, and the Fallbrook district [directs customers](https://www.fpud.com/rebates-to-help-conserve-water-available-through-socal-water-mart) to SoCal Water$mart for turf removal. The rate on the County page is **$2 per square foot**, and artificial turf does not qualify. Each district sets its own watering rules, which should be confirmed with it directly.
 
-## How Quailstone handles a Fallbrook job
+## How a Fallbrook job runs
 
-Quailstone Landscaping starts a Fallbrook project with the trees and the soil, because both limit where water can go.
+A Fallbrook project starts with the trees and the soil, because both limit where water can go.
 
 <ol class="steps">
 <li><span class="step-label">Step 1</span><span class="step-title">Record the trees worth keeping</span><p>Avocado, citrus and native oak trees are mapped with their canopies, and their current irrigation is traced.</p></li>
@@ -97,7 +97,7 @@ Quailstone Landscaping starts a Fallbrook project with the trees and the soil, b
 
 ## Neighborhoods, landmarks and routes
 
-Quailstone Landscaping serves the village center and the grove country around it.
+Fallbrook landscaping work is arranged in the village center and the grove country around it.
 
 ### Neighborhoods
 

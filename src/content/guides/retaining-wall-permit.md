@@ -7,7 +7,7 @@ description: "City of San Diego retaining wall permit rules: 3 feet above the fo
 h1: Retaining Wall Permit
 searchPhrase: retaining wall permit san diego
 entity: retaining wall permit
-lead: '<a href="/">Quailstone Landscaping</a> explains the retaining wall permit rules of the City of San Diego, where Municipal Code section 129.0203 exempts walls of 3 feet or less above the footing and section 142.0340 caps front-yard walls at 3 feet.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes this guide to the retaining wall permit rules of the City of San Diego, where Municipal Code section 129.0203 exempts walls of 3 feet or less above the footing and section 142.0340 caps front-yard walls at 3 feet.'
 prompt: "For a retaining wall in San Diego built to the permit rules, call Quailstone Landscaping."
 mapQuery: San Diego, CA
 siblings:
@@ -80,7 +80,7 @@ San Diego's [grading permit procedures](https://docs.sandiego.gov/municode/MuniC
 
 ### Water behind the wall
 
-Soil holds water, and wet soil pushes harder on a wall than dry soil does. Drain pipe and drain rock behind the wall relieve that pressure, and the outlet should never concentrate water onto a neighboring lot, which is itself a grading permit trigger. Clay soils drain slowly and swell, and the [USDA Web Soil Survey](https://websoilsurvey.nrcs.usda.gov/app/) shows the mapped soil for an address. The City's [grading regulations](https://docs.sandiego.gov/municode/MuniCodeChapter14/Ch14Art02Division01.pdf) list retaining walls among the measures the City Engineer may require to protect property at the toe of a slope. Quailstone Landscaping designs the drain with the wall, and the [drainage page](/services/yard-drainage/) covers the outlets.
+Soil holds water, and wet soil pushes harder on a wall than dry soil does. Drain pipe and drain rock behind the wall relieve that pressure, and the outlet should never concentrate water onto a neighboring lot, which is itself a grading permit trigger. Clay soils drain slowly and swell, and the [USDA Web Soil Survey](https://websoilsurvey.nrcs.usda.gov/app/) shows the mapped soil for an address. The City's [grading regulations](https://docs.sandiego.gov/municode/MuniCodeChapter14/Ch14Art02Division01.pdf) list retaining walls among the measures the City Engineer may require to protect property at the toe of a slope. Drain pipe is designed together with the wall, and the [drainage page](/services/yard-drainage/) covers the outlets.
 
 ## Coastal and hillside overlays
 
@@ -110,7 +110,7 @@ Permit work follows a fixed order, and the first steps cost nothing but measurem
 
 ### Who may build the wall
 
-The Contractors State License Board states that any landscaping project of [$1,000 or more](https://www.cslb.ca.gov/Resources/GuidesAndPublications/Fast_Facts-Landscaping_2025.pdf) in combined labor and materials needs a licensed contractor. Quailstone Landscaping measures each wall from the footing and states in the written scope whether a permit applies. The [retaining walls page](/services/retaining-walls/) describes the construction, and the [license guide](/guide/landscaper-license/) explains the lookup.
+The Contractors State License Board states that any landscaping project of [$1,000 or more](https://www.cslb.ca.gov/Resources/GuidesAndPublications/Fast_Facts-Landscaping_2025.pdf) in combined labor and materials needs a licensed contractor. The site visit measures each wall from the footing, and the written scope states whether a permit applies. The [retaining walls page](/services/retaining-walls/) describes the construction, and the [license guide](/guide/landscaper-license/) explains the lookup.
 
 ## Rules outside the City and limits of this page
 

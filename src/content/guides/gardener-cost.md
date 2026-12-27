@@ -7,7 +7,7 @@ description: "Gardener cost in San Diego: the one published local mowing average
 h1: Gardener Cost
 searchPhrase: gardener cost san diego
 entity: gardener cost
-lead: '<a href="/">Quailstone Landscaping</a> sets a gardener cost from visit frequency and yard size, inside a Contractors State License Board rule that licenses extras and repairs of $1,000 or more and a City of San Diego rule that bans watering between 10 a.m. and 6 p.m.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes a gardener cost guide by visit frequency and yard size, inside a Contractors State License Board rule that licenses extras and repairs of $1,000 or more and a City of San Diego ban on watering between 10 a.m. and 6 p.m.'
 prompt: "For a written monthly gardening price on a San Diego yard, call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 siblings: [landscaper-rates, landscaping-cost, sod-cost, sprinkler-repair-cost, landscaper-license]
@@ -31,7 +31,7 @@ sources:
 
 ## Gardener cost San Diego: the one local figure
 
-Published local data on gardener prices is thin, and only one source reports a figure for the city itself. [LawnStarter](https://www.lawnstarter.com/san-diego-ca-lawn-care), a booking platform, reports an **average mowing price of $48.59** per visit in San Diego, on an average yard of 8,991 square feet. No public survey gives a San Diego monthly price for full garden care, so every other figure on this page is national and labelled that way. Quailstone Landscaping prints the numbers with their limits so that a monthly quote can be read against something.
+Published local data on gardener prices is thin, and only one source reports a figure for the city itself. [LawnStarter](https://www.lawnstarter.com/san-diego-ca-lawn-care), a booking platform, reports an **average mowing price of $48.59** per visit in San Diego, on an average yard of 8,991 square feet. No public survey gives a San Diego monthly price for full garden care, so every other figure on this page is national and labelled that way. Quailstone Landscaping publishes the numbers with their limits so that a monthly quote can be read against something.
 
 ### What LawnStarter's San Diego page reports
 
@@ -70,7 +70,7 @@ Hedge reduction, tree work, fertilizing, mulch, seasonal color, irrigation repai
 
 ### Why irrigation belongs on the list
 
-Watering mistakes cost more than a missed mowing, both on the water bill and in plants lost. The City of San Diego [allows landscape watering only before 10 a.m. or after 6 p.m.](https://www.sandiego.gov/public-utilities/sustainability/water-conservation/water-use-restrictions), prohibits irrigation that runs off onto walkways and streets, and requires leaks to be repaired on discovery or within 72 hours of a City notice. A gardener who checks the controller and the heads each month keeps a property inside those rules. Quailstone Landscaping includes an irrigation check in routine visits and quotes repairs as their own line; [read more](/services/sprinkler-repair/) on the repair page.
+Watering mistakes cost more than a missed mowing, both on the water bill and in plants lost. The City of San Diego [allows landscape watering only before 10 a.m. or after 6 p.m.](https://www.sandiego.gov/public-utilities/sustainability/water-conservation/water-use-restrictions), prohibits irrigation that runs off onto walkways and streets, and requires leaks to be repaired on discovery or within 72 hours of a City notice. A gardener who checks the controller and the heads each month keeps a property inside those rules. Routine visits include an irrigation check, and repairs are quoted as their own line; [read more](/services/sprinkler-repair/) on the repair page.
 
 ## What moves a monthly price
 
@@ -125,11 +125,11 @@ LawnStarter's local average covers mowing alone, and its national monthly band c
 
 ### Misunderstandings worth correcting
 
-A lower price per visit is not a lower yearly cost when half the tasks are extras. Monthly service does not always mean one visit a month, since many services bill monthly for weekly visits. A gardener's regular upkeep needs no state license, but the same person installing a new irrigation system above the threshold does. The [gardening page](/services/gardening/) lists what Quailstone Landscaping includes in a visit.
+A lower price per visit is not a lower yearly cost when half the tasks are extras. Monthly service does not always mean one visit a month, since many services bill monthly for weekly visits. A gardener's regular upkeep needs no state license, but the same person installing a new irrigation system above the threshold does. The [gardening page](/services/gardening/) lists what a visit includes.
 
 ## Bottom line and common questions
 
-San Diego has one published local figure for garden care, a mowing average just under fifty dollars a visit, and national guides put monthly lawn maintenance in the low hundreds. Frequency, lawn area and the list of included tasks decide the real price. Quailstone Landscaping gives a written monthly price with the task list attached.
+San Diego has one published local figure for garden care, a mowing average just under fifty dollars a visit, and national guides put monthly lawn maintenance in the low hundreds. Frequency, lawn area and the list of included tasks decide the real price. A written monthly price comes with the task list attached.
 
 [[phone]]
 

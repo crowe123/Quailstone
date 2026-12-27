@@ -9,7 +9,7 @@ h1: Landscaping
 searchPhrase: landscaping escondido
 entity: landscaping
 blurb: An inland valley city with record heat and hard frost, a 100-foot defensible space standard and old orchard soil.
-lead: '<a href="/">Quailstone Landscaping</a> provides landscaping in Escondido, where the Escondido Fire Department requires 100 feet of defensible space around every structure and City water rules allow landscape irrigation only between 6 p.m. and 10 a.m.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges landscaping in Escondido, where the Escondido Fire Department requires 100 feet of defensible space around every structure and City water rules allow landscape irrigation only between 6 p.m. and 10 a.m.'
 prompt: "Landscaping in Escondido, from Old Escondido to the San Pasqual Valley: call Quailstone Landscaping."
 lat: 33.12472
 lng: -117.08083
@@ -56,13 +56,13 @@ Escondido began as a farming town that grew muscat grapes, then oranges and lemo
 
 The USDA describes an [Escondido soil series](https://soilseries.sc.egov.usda.gov/OSD_Docs/E/ESCONDIDO.html), and the profile it uses as the standard was dug in an irrigated avocado orchard. The series is a very fine sandy loam, well drained and moderately permeable, resting on hard bedrock at **about 29 inches**. Soil of that kind is mapped on gently rolling to hilly foothills between 400 and 2,800 feet. Shallow rock limits how deep a footing, a tree pit or a drain trench can go without a breaker, and the valley floor can be different again, since one San Diego contractor's [cost calculator](https://stapleslandscaping.com/cost-calculator/) notes that expansive clay is common in the inland valleys.
 
-## How Quailstone handles an Escondido job
+## How an Escondido job runs
 
-Quailstone Landscaping starts an Escondido project with the fire standard and the frost exposure, because both shape the plan before any material is chosen.
+An Escondido project starts with the fire standard and the frost exposure, because both shape the plan before any material is chosen.
 
 <ol class="steps">
 <li><span class="step-label">Step 1</span><span class="step-title">Measure the defensible space</span><p>Distances of 5, 50 and 100 feet from each structure are marked on the plan, since the Fire Department's standard treats each band differently.</p></li>
-<li><span class="step-label">Step 2</span><span class="step-title">Probe the soil depth</span><p>Quailstone digs test holes to find rock or clay before pricing walls, footings and tree planting.</p></li>
+<li><span class="step-label">Step 2</span><span class="step-title">Probe the soil depth</span><p>Test holes are dug to find rock or clay before walls, footings and tree planting are priced.</p></li>
 <li><span class="step-label">Step 3</span><span class="step-title">Match plants to heat and frost</span><p>Plants are grouped by water need and placed by exposure, with tender species kept to protected positions.</p></li>
 <li><span class="step-label">Step 4</span><span class="step-title">Build in sequence</span><p>Grading and drainage come first, followed by hardscape, drip irrigation, planting and mulch outside the first five feet.</p></li>
 </ol>
@@ -87,7 +87,7 @@ The City's [water use efficiency page](https://escondido.gov/747/Water-Use-Effic
 
 ## Neighborhoods, landmarks and routes
 
-Quailstone Landscaping serves the whole city, from the historic streets near Grand Avenue to the rural edges toward Lake Wohlford.
+Escondido landscaping work is arranged across the whole city, from the historic streets near Grand Avenue to the rural edges toward Lake Wohlford.
 
 ### Neighborhoods
 

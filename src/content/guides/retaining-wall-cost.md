@@ -7,7 +7,7 @@ description: "Retaining wall cost from published San Diego sources: $45 to $136 
 h1: Retaining Wall Cost
 searchPhrase: retaining wall cost san diego
 entity: retaining wall cost
-lead: '<a href="/">Quailstone Landscaping</a> frames retaining wall cost with two City of San Diego rules: a permit is needed for walls more than three feet above the footing, and Municipal Code section 142.0340 limits walls in a required front yard to three feet each.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes this retaining wall cost guide beside two City of San Diego rules: a permit is needed for walls more than three feet above the footing, and Municipal Code section 142.0340 limits walls in a required front yard to three feet each.'
 prompt: "For a retaining wall price in San Diego, call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 siblings:
@@ -36,7 +36,7 @@ sources:
 
 ## What published sources say a retaining wall costs
 
-Retaining walls are priced by the square foot of wall face, which is the length multiplied by the height. Quailstone Landscaping lists the published figures below with the source of each, and none of them is a Quailstone price.
+Retaining walls are priced by the square foot of wall face, which is the length multiplied by the height. Quailstone Landscaping publishes the figures below with the source of each, and none of them is a price set by this site.
 
 ### Retaining wall cost San Diego contractors publish
 
@@ -91,7 +91,7 @@ Permit and engineering costs are real, and they depend on the jurisdiction and o
 
 ### The City of San Diego permit threshold
 
-The City of San Diego states that a permit is needed for [retaining walls more than three feet above the footing](https://www.sandiego.gov/sites/default/files/2025-02/when-is-a-permit-required.pdf), or when the wall supports a surcharge. **Height is measured from the footing, so a wall that shows under three feet can still need a permit.** City fees are set by the City's own schedule and change, and Quailstone Landscaping does not reproduce them here. Other cities in San Diego County and the unincorporated area have their own thresholds, which differ. The [permit guide](/guide/retaining-wall-permit/) covers the City rule in detail.
+The City of San Diego states that a permit is needed for [retaining walls more than three feet above the footing](https://www.sandiego.gov/sites/default/files/2025-02/when-is-a-permit-required.pdf), or when the wall supports a surcharge. **Height is measured from the footing, so a wall that shows under three feet can still need a permit.** City fees are set by the City's own schedule and change, and this guide does not reproduce them. Other cities in San Diego County and the unincorporated area have their own thresholds, which differ. The [permit guide](/guide/retaining-wall-permit/) covers the City rule in detail.
 
 ### Height limits by yard
 
@@ -112,7 +112,7 @@ Install-It-Direct lists engineering with stamped calculations, a soils report wh
 
 ### Who may build the wall
 
-CSLB's [landscaping fact sheet](https://www.cslb.ca.gov/Resources/GuidesAndPublications/Fast_Facts-Landscaping_2025.pdf) lists retaining walls among projects that require a licensed contractor at $1,000 or more in labor and materials. CSLB adds that any project needing a permit requires a licensed contractor, which covers every wall above the City's threshold. The [retaining wall page](/services/retaining-walls/) describes how Quailstone Landscaping scopes a wall.
+CSLB's [landscaping fact sheet](https://www.cslb.ca.gov/Resources/GuidesAndPublications/Fast_Facts-Landscaping_2025.pdf) lists retaining walls among projects that require a licensed contractor at $1,000 or more in labor and materials. CSLB adds that any project needing a permit requires a licensed contractor, which covers every wall above the City's threshold. The [retaining wall page](/services/retaining-walls/) describes how a wall is scoped.
 
 ## Limits of these figures
 
@@ -128,7 +128,7 @@ Short garden walls on level ground with no load above them are the simplest case
 
 ## Bottom line and common questions
 
-Published San Diego retaining wall prices run from $45 to $136 per square foot of wall face, and taller engineered walls are quoted higher. Height, surcharge, drainage and access decide where a wall falls in that range, and permits and engineering are added on top. Quailstone Landscaping prices a wall from its measured face and writes the drainage into the scope.
+Published San Diego retaining wall prices run from $45 to $136 per square foot of wall face, and taller engineered walls are quoted higher. Height, surcharge, drainage and access decide where a wall falls in that range, and permits and engineering are added on top. A wall is priced from its measured face, and the drainage is written into the scope.
 
 [[phone]]
 

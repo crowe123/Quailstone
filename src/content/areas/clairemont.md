@@ -9,7 +9,7 @@ h1: Landscaping
 searchPhrase: landscaping clairemont
 entity: landscaping
 blurb: Canyon-rim lots from the 1950s, City brush management zones and mesa-top water demand.
-lead: '<a href="/">Quailstone Landscaping</a> provides landscaping in Clairemont, where the City of San Diego sets brush management Zone One at 35 feet on canyon-rim lots and its Landscape Standards assign Clairemont Mesa 47 inches of yearly water demand.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges landscaping in Clairemont, where the City of San Diego sets brush management Zone One at 35 feet on canyon-rim lots and its Landscape Standards assign Clairemont Mesa 47 inches of yearly water demand.'
 prompt: "Landscaping in Clairemont, from Bay Park to North Clairemont: call Quailstone Landscaping."
 lat: 32.82046
 lng: -117.19013
@@ -74,9 +74,9 @@ USDA describes the [Chesterton series](https://soilseries.sc.egov.usda.gov/OSD_D
 
 Clairemont Mesa is assigned **47 inches** of reference evapotranspiration a year in the City's [Landscape Standards](https://www.sandiego.gov/sites/default/files/dsdldc_landscapestandards_2016-04-05.pdf), seven inches above La Jolla's figure and ten below Rancho Bernardo's. City [water-use restrictions](https://www.sandiego.gov/public-utilities/sustainability/water-conservation/water-use-restrictions) allow irrigation only before 10 a.m. or after 6 p.m. and bar it for 48 hours after measurable rain. USDA maps the 92117 ZIP code in [hardiness zone 10b](https://planthardiness.ars.usda.gov/), so frost seldom limits plant choice. Lawn replaced with qualifying plants is eligible for the regional [turf rebate](https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/), which SoCal Water$mart lists at $2 per square foot for up to 5,000 square feet.
 
-## How Quailstone handles a Clairemont job
+## How a Clairemont job runs
 
-Quailstone Landscaping begins a Clairemont project at the back fence, because the distance from the house to canyon vegetation decides which rules govern the yard.
+A Clairemont project begins at the back fence, because the distance from the house to canyon vegetation decides which rules govern the yard.
 
 <ol class="steps">
 <li><span class="step-label">Step 1</span><span class="step-title">Measure to the vegetation</span><p>The distance from each structure to native or naturalized vegetation is measured, and the 35-foot and 100-foot lines are marked on the plan.</p></li>
@@ -91,7 +91,7 @@ Coast live oak and California sycamore are the native trees of these canyons, an
 
 ## Neighborhoods, landmarks and routes
 
-Quailstone Landscaping serves all five Clairemont neighborhoods.
+Clairemont landscaping work is arranged in all five neighborhoods.
 
 ### Neighborhoods
 

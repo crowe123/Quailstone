@@ -7,7 +7,7 @@ description: "French drain cost in San Diego from two published local sources, w
 h1: French Drain Cost
 searchPhrase: french drain cost san diego
 entity: french drain cost
-lead: '<a href="/">Quailstone Landscaping</a> works out a french drain cost from trench length, depth and outlet, in a region where the National Weather Service records a 9.79-inch rainfall normal and the City of San Diego requires a right-of-way permit for a curb outlet.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes a french drain cost guide built on trench length, depth and outlet, in a region where the National Weather Service records a 9.79-inch rainfall normal and the City of San Diego requires a right-of-way permit for a curb outlet.'
 prompt: "For a written French drain price on a San Diego yard, call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 siblings: [landscaping-cost, retaining-wall-cost, paver-cost, grading-permit, sprinkler-repair-cost]
@@ -33,7 +33,7 @@ sources:
 
 ## French drain cost San Diego: two published local sources
 
-Two San Diego contractors publish drainage prices, and their numbers differ because they describe different work. [Staples Landscaping](https://stapleslandscaping.com/cost-calculator) lists a single range for drainage systems across San Diego County. [Install-It-Direct](https://www.installitdirect.com/learn/yard-drainage-stormwater-san-diego/) separates French drains from surface drains and states that its figures are component prices inside projects at or above its $25,000 minimum. Quailstone Landscaping shows both sets below with the source on each line.
+Two San Diego contractors publish drainage prices, and their numbers differ because they describe different work. [Staples Landscaping](https://stapleslandscaping.com/cost-calculator) lists a single range for drainage systems across San Diego County. [Install-It-Direct](https://www.installitdirect.com/learn/yard-drainage-stormwater-san-diego/) separates French drains from surface drains and states that its figures are component prices inside projects at or above its $25,000 minimum. Quailstone Landscaping publishes both sets below with the source on each line.
 
 ### Published local prices per linear foot
 
@@ -148,7 +148,7 @@ A longer drain is not always a better drain, since water that never reaches the 
 
 ## Bottom line and common questions
 
-Published San Diego prices put drainage at $28 to $65 per linear foot from one contractor and French drains at $55 to $120 from another, whose figure applies inside large projects. Outlet, depth, soil and access move the price more than length alone. Quailstone Landscaping gives a written, line-item price after tracing the water on site.
+Published San Diego prices put drainage at $28 to $65 per linear foot from one contractor and French drains at $55 to $120 from another, whose figure applies inside large projects. Outlet, depth, soil and access move the price more than length alone. A written, line-item price follows once the water has been traced on site.
 
 [[phone]]
 

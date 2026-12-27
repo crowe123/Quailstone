@@ -7,7 +7,7 @@ description: "City of San Diego grading permit triggers: cut or fill over 5 feet
 h1: Grading Permit
 searchPhrase: grading permit san diego
 entity: grading permit
-lead: '<a href="/">Quailstone Landscaping</a> sets out the grading permit triggers in San Diego Municipal Code section 129.0602, which include cut or fill deeper than 5 feet and graded areas over 1 acre, alongside the County threshold of 200 cubic yards.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes this guide to the grading permit triggers in San Diego Municipal Code section 129.0602, which include cut or fill deeper than 5 feet and graded areas over 1 acre, alongside the County threshold of 200 cubic yards.'
 prompt: "For slope and drainage work in San Diego planned around the grading rules, call Quailstone Landscaping."
 mapQuery: San Diego, CA
 siblings:
@@ -86,7 +86,7 @@ Slope gradients are written as percentages in City code, and the conversion to a
 
 ### Revegetation and soil
 
-Section 142.0147 requires all graded areas, including manufactured slopes, to be revegetated under the City's landscape regulations. Soil type decides how a new slope behaves, and the [USDA Web Soil Survey](https://websoilsurvey.nrcs.usda.gov/app/) maps the soil series for any address. Clay holds a steep face when dry and slumps when saturated, while sandy fill erodes in rills from the first storm. Quailstone Landscaping plans planting and temporary cover with the earthwork, as the [slope landscaping page](/services/slope-landscaping/) describes.
+Section 142.0147 requires all graded areas, including manufactured slopes, to be revegetated under the City's landscape regulations. Soil type decides how a new slope behaves, and the [USDA Web Soil Survey](https://websoilsurvey.nrcs.usda.gov/app/) maps the soil series for any address. Clay holds a steep face when dry and slumps when saturated, while sandy fill erodes in rills from the first storm. Planting and temporary cover are planned with the earthwork, as the [slope landscaping page](/services/slope-landscaping/) describes.
 
 ## Environmentally sensitive lands
 
@@ -132,7 +132,7 @@ Depth is not the only test, since drainage, debris in the fill and sensitive lan
 
 ## Bottom line and common questions
 
-City of San Diego code requires a Grading Permit for cut or fill over 5 feet, for new slopes of 25 percent over 5 feet high, and for any grading that worsens drainage onto a neighbor. Quailstone Landscaping measures each of those before pricing slope, wall or [drainage work](/services/yard-drainage/). The [retaining wall permit guide](/guide/retaining-wall-permit/) covers the wall itself.
+City of San Diego code requires a Grading Permit for cut or fill over 5 feet, for new slopes of 25 percent over 5 feet high, and for any grading that worsens drainage onto a neighbor. Each of those is measured on site before slope, wall or [drainage work](/services/yard-drainage/) is priced. The [retaining wall permit guide](/guide/retaining-wall-permit/) covers the wall itself.
 
 [[phone]]
 

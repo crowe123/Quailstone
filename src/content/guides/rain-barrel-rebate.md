@@ -7,7 +7,7 @@ description: "Rain barrel rebate in San Diego: SoCal Water$mart amounts for barr
 h1: Rain Barrel Rebate
 searchPhrase: rain barrel rebate san diego
 entity: rain barrel rebate
-lead: '<a href="/">Quailstone Landscaping</a> sets out the rain barrel rebate as two agencies state it: SoCal Water$mart rebates start at $35 per barrel and $250 per cistern, and the City of San Diego reports that its own rainwater harvesting rebate program is temporarily paused.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes the rain barrel rebate rules as two agencies state them: SoCal Water$mart rebates start at $35 per barrel and $250 per cistern, and the City of San Diego reports that its own rainwater harvesting rebate program is temporarily paused.'
 prompt: "For a low-water landscape planned around rain capture in San Diego, call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 siblings: [turf-rebate, xeriscape-cost, watering-rules, landscaping-cost, french-drain-cost]
@@ -30,7 +30,7 @@ sources:
 
 ## Rain barrel rebate San Diego: which programs pay
 
-Three programs are named in searches for this rebate, and only some of them are paying. SoCal Water$mart, the regional program of the Metropolitan Water District, lists [rain barrel and cistern rebates](https://socalwatersmart.com/en/residential/rebates/available-rebates/rain-barrels-cisterns/) on its site. The City of San Diego states that its own [Rainwater Harvesting Rebate Program is temporarily paused](https://www.sandiego.gov/public-utilities/sustainability/water-conservation/rebates). The County of San Diego runs a separate program that applies only to unincorporated areas. Quailstone Landscaping sets out each one below as its own agency describes it.
+Three programs are named in searches for this rebate, and only some of them are paying. SoCal Water$mart, the regional program of the Metropolitan Water District, lists [rain barrel and cistern rebates](https://socalwatersmart.com/en/residential/rebates/available-rebates/rain-barrels-cisterns/) on its site. The City of San Diego states that its own [Rainwater Harvesting Rebate Program is temporarily paused](https://www.sandiego.gov/public-utilities/sustainability/water-conservation/rebates). The County of San Diego runs a separate program that applies only to unincorporated areas. Each one is set out below as its own agency describes it.
 
 ### SoCal Water$mart amounts
 
@@ -143,7 +143,7 @@ A barrel does not lower a water bill by much, because it holds little and fills 
 
 ## Bottom line and common questions
 
-SoCal Water$mart rebates start at $35 per barrel and $250 per cistern, and the City of San Diego's own rainwater rebate is paused. Full gutters, a covered and raised container, and a single application are the conditions that decide eligibility. Quailstone Landscaping plans the overflow, the planting and the mulch around whichever container is chosen.
+SoCal Water$mart rebates start at $35 per barrel and $250 per cistern, and the City of San Diego's own rainwater rebate is paused. Full gutters, a covered and raised container, and a single application are the conditions that decide eligibility. The overflow, the planting and the mulch are planned around whichever container is chosen.
 
 [[phone]]
 

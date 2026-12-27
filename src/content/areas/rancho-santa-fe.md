@@ -9,7 +9,7 @@ h1: Landscaping
 searchPhrase: landscaping rancho santa fe
 entity: landscaping
 blurb: Association review inside the Covenant, a eucalyptus canopy with its own fire rules, and County permits in place of city ones.
-lead: '<a href="/">Quailstone Landscaping</a> provides landscaping in Rancho Santa Fe, where the Covenant is California Historical Landmark 982 and the Rancho Santa Fe Fire Protection District divides 100 feet of defensible space around every home into three zones.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges landscaping in Rancho Santa Fe, where the Covenant is California Historical Landmark 982 and the Rancho Santa Fe Fire Protection District divides 100 feet of defensible space around every home into three zones.'
 prompt: "Landscaping in Rancho Santa Fe, inside the Covenant and beyond: call Quailstone Landscaping."
 lat: 33.02389
 lng: -117.2
@@ -52,7 +52,7 @@ The Santa Fe Railway bought the old land grant in 1906 and planted about 3.5 mil
 
 ### The Covenant and the Association
 
-California lists the historic planned community as [Landmark No. 982](https://ohp.parks.ca.gov/?page_id=21478), noting the single Spanish Colonial Revival theme that architect Lilian Rice supervised in the 1920s. The Rancho Santa Fe Association administers that Covenant today. Any Association review is a separate step from a County permit, and it applies only to lots inside the Covenant boundary. Lots outside it, such as those in the neighboring Fairbanks Ranch gated community, answer to whatever association documents apply there. Quailstone reads the current Association text with the owner before design starts, since this page does not restate its details.
+California lists the historic planned community as [Landmark No. 982](https://ohp.parks.ca.gov/?page_id=21478), noting the single Spanish Colonial Revival theme that architect Lilian Rice supervised in the 1920s. The Rancho Santa Fe Association administers that Covenant today. Any Association review is a separate step from a County permit, and it applies only to lots inside the Covenant boundary. Lots outside it, such as those in the neighboring Fairbanks Ranch gated community, answer to whatever association documents apply there. The current Association text is read with the owner before design starts, since this page does not restate its details.
 
 ### Fire district rules, zone by zone
 
@@ -70,9 +70,9 @@ Here, County rules replace City of San Diego rules. The County's [landscape desi
 
 Water comes from the [Santa Fe Irrigation District](https://www.sfidwater.org/27/About-Us), which draws on Lake Hodges and the San Diego County Water Authority. The district's [watering guide](https://www.sfidwater.org/309/Watering-Guide) encourages one watering day a week from November to March and three from April to October. On the USDA map, the 92067 ZIP code falls in [hardiness zone 10a](https://planthardiness.ars.usda.gov/), where the coldest night averages 30 to 35 degrees.
 
-## How Quailstone handles a Rancho Santa Fe job
+## How a Rancho Santa Fe job runs
 
-Quailstone Landscaping begins a Rancho Santa Fe project by sorting out which approvals the lot needs, because the answer differs on each side of the Covenant line.
+A Rancho Santa Fe project begins with a list of the approvals the lot needs, because the answer differs on each side of the Covenant line.
 
 <ol class="steps">
 <li><span class="step-label">Step 1</span><span class="step-title">Place the lot</span><p>The parcel is confirmed as inside or outside the Covenant, and the governing association documents are gathered.</p></li>
@@ -87,7 +87,7 @@ The district's [rebate page](https://www.sfidwater.org/202/Rebates) points custo
 
 ## Neighborhoods, landmarks and routes
 
-Quailstone Landscaping serves the Covenant and the communities around it.
+Rancho Santa Fe landscaping work is arranged in the Covenant and the communities around it.
 
 ### Neighborhoods
 

@@ -6,3 +6,4 @@ dist/
 .image-cache/
 .astro-cache/
 __pycache__/
+.deploy-manifest.json

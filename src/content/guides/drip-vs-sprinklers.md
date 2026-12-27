@@ -7,7 +7,7 @@ description: "Drip irrigation vs sprinklers: where each fits, EPA and UC efficie
 h1: Drip Irrigation vs Sprinklers
 searchPhrase: drip irrigation vs sprinklers
 entity: drip irrigation vs sprinklers
-lead: '<a href="/">Quailstone Landscaping</a> compares drip irrigation vs sprinklers on two published points: EPA WaterSense reports that microirrigation uses 20 to 50 percent less water than conventional sprinklers, and California’s landscape ordinance bars overspray on planted areas under 10 feet wide.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes this comparison of drip irrigation vs sprinklers on two published points: EPA WaterSense reports that microirrigation uses 20 to 50 percent less water than conventional sprinklers, and California’s landscape ordinance bars overspray on planted areas under 10 feet wide.'
 prompt: "Drip or sprinklers for a San Diego yard: call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 siblings:
@@ -63,7 +63,7 @@ Both systems are tools for different plants, and most San Diego yards need one o
 
 ### How each one applies water
 
-A drip zone runs at low pressure and low flow for a long time. [EPA WaterSense](https://www.epa.gov/watersense/microirrigation) describes microirrigation as delivering water directly to the root zone, slowly enough to prevent runoff and reduce evaporation. Fixed spray applies water faster than heavy soil can absorb it, which is why short, repeated cycles suit clay. Heavy soil takes water in slowly, so fast application turns into runoff before the root zone is wet.
+Drip zones run at low pressure and low flow for a long time. [EPA WaterSense](https://www.epa.gov/watersense/microirrigation) describes microirrigation as delivering water directly to the root zone, slowly enough to prevent runoff and reduce evaporation. Fixed spray applies water faster than heavy soil can absorb it, which is why short, repeated cycles suit clay. Heavy soil takes water in slowly, so fast application turns into runoff before the root zone is wet.
 
 ## Where each one fits
 
@@ -71,7 +71,7 @@ Plant type, slope and the width of the planted area settle most zones without mu
 
 ### Beds, slopes and narrow strips
 
-Any planting made of separate plants with bare soil or mulch between them is a candidate for drip. UC Master Gardeners in Butte County [recommend drip for steep terrain](https://ucanr.edu/blog/real-dirt/article/drip-irrigation), because slowly applied water soaks in instead of running downhill. Tubing laid under mulch loses even less water to evaporation, according to the same UC article. Narrow strips beside driveways and walks are the third clear case, since no spray pattern stays inside a strip a few feet wide.
+Any planting made of separate plants with bare soil or mulch between them is a candidate for drip. UC Master Gardeners in Butte County [recommend drip for steep terrain](https://ucanr.edu/blog/real-dirt/article/drip-irrigation), because slowly applied water soaks in instead of running downhill. Drip tubing laid under mulch loses even less water to evaporation, according to the same UC article. Narrow strips beside driveways and walks are the third clear case, since no spray pattern stays inside a strip a few feet wide.
 
 ### Lawn
 
@@ -94,7 +94,7 @@ Three published figures are quoted most often, and each measures something sligh
 
 ### What the numbers leave out
 
-All four figures are national or statewide generalizations, and none was measured in San Diego. Much of the saving comes from wetting less ground, so it shrinks when a bed is planted densely. An emitter line that runs too long wastes water out of sight, below the roots, where no puddle gives the problem away. Sprinklers that are well designed, pressure-regulated and scheduled by the weather sit well above the bottom of UC's range. Quailstone Landscaping treats the published percentages as a direction and measures each zone before promising a saving.
+All four figures are national or statewide generalizations, and none was measured in San Diego. Much of the saving comes from wetting less ground, so it shrinks when a bed is planted densely. An emitter line that runs too long wastes water out of sight, below the roots, where no puddle gives the problem away. Sprinklers that are well designed, pressure-regulated and scheduled by the weather sit well above the bottom of UC's range. The published percentages give a direction only, and each zone is measured before any saving is estimated.
 
 ## Rules that decide the question
 
@@ -131,7 +131,7 @@ Conversion reuses the valve and the buried pipe, which is why it costs less than
 ### The steps in a conversion
 
 <ol class="steps">
-<li><span class="step-label">Step 1</span><span class="step-title">Test the zone</span><p>Quailstone runs the valve, checks pressure and marks every head, so that leaks and stuck valves are found before any parts are bought.</p></li>
+<li><span class="step-label">Step 1</span><span class="step-title">Test the zone</span><p>The valve is run, pressure is checked and every head is marked, so that leaks and stuck valves are found before any parts are bought.</p></li>
 <li><span class="step-label">Step 2</span><span class="step-title">Add a filter and pressure regulator</span><p>UC Master Gardeners note that most emitters cannot withstand more than 40 pounds per square inch, so regulation at the valve comes first.</p></li>
 <li><span class="step-label">Step 3</span><span class="step-title">Cap or convert the heads</span><p>Unneeded heads are capped below grade, and the remaining risers are fitted with adapters that feed the drip tubing.</p></li>
 <li><span class="step-label">Step 4</span><span class="step-title">Lay tubing and reset the controller</span><p>Tubing is laid through the bed, pinned, flushed and covered with mulch, and the run time is lengthened to suit the lower flow.</p></li>
@@ -143,7 +143,7 @@ Conversion reuses the valve and the buried pipe, which is why it costs less than
 
 ## Bottom line and common questions
 
-Drip belongs under shrubs, trees and groundcover, on slopes and in every strip under 10 feet wide. Sprinklers belong on lawn, with pressure regulation, rotating nozzles and a weather-based controller. Quailstone Landscaping sets out both options zone by zone in a written scope.
+Drip belongs under shrubs, trees and groundcover, on slopes and in every strip under 10 feet wide. Sprinklers belong on lawn, with pressure regulation, rotating nozzles and a weather-based controller. Drip and sprinkler options are both set out zone by zone in a written scope.
 
 [[phone]]
 

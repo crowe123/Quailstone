@@ -7,7 +7,7 @@ description: "California Civil Code 4735 on HOA landscaping: low-water plants an
 h1: HOA Landscaping Rules
 searchPhrase: hoa drought tolerant landscaping california
 entity: hoa landscaping rules
-lead: '<a href="/">Quailstone Landscaping</a> sets out the HOA landscaping rules in California Civil Code section 4735, which voids association bans on low water-using plants and on artificial turf, and Water Code section 10608.14, which stops potable irrigation of non-functional common-area turf in 2029.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes this guide to the HOA landscaping rules in California Civil Code section 4735, which voids association bans on low water-using plants and on artificial turf, and Water Code section 10608.14, which stops potable irrigation of non-functional common-area turf in 2029.'
 prompt: "For a drought-tolerant yard in a San Diego HOA community, call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 siblings:
@@ -115,7 +115,7 @@ Work that starts before the paperwork is hard to defend afterward, so the order 
 
 ### Which design fits which community
 
-Planted conversions with full coverage and drip irrigation fit communities that care most about a green, finished look from the street. Artificial turf fits small, shaded or heavily used areas where plants struggle, at the cost of the rebate and with a setback from walls in fire zones. Mixed designs with a small lawn fit families who use the grass and want the rest of the yard in low-water planting. Quailstone Landscaping prepares the plant list and layout drawing for the association file as part of [drought-tolerant landscaping](/services/drought-tolerant/) and of [turf removal](/services/turf-removal/).
+Planted conversions with full coverage and drip irrigation fit communities that care most about a green, finished look from the street. Artificial turf fits small, shaded or heavily used areas where plants struggle, at the cost of the rebate and with a setback from walls in fire zones. Mixed designs with a small lawn fit families who use the grass and want the rest of the yard in low-water planting. The plant list and layout drawing for the association file are prepared as part of [drought-tolerant landscaping](/services/drought-tolerant/) and of [turf removal](/services/turf-removal/).
 
 ## Limits of this page and common misunderstandings
 
@@ -131,7 +131,7 @@ Section 4735 does not remove the need for approval, because an association may s
 
 ## Bottom line and common questions
 
-California law voids association rules that prohibit low water-using plants or artificial turf, and it leaves associations free to apply conforming landscape rules through a fair written procedure. Common-area turf that is non-functional loses potable irrigation in 2029. Quailstone Landscaping designs conversions to the community's guidelines and to the state rules together.
+California law voids association rules that prohibit low water-using plants or artificial turf, and it leaves associations free to apply conforming landscape rules through a fair written procedure. Common-area turf that is non-functional loses potable irrigation in 2029. A conversion is designed to the community's guidelines and to the state rules together.
 
 [[phone]]
 

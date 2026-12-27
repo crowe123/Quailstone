@@ -8,7 +8,7 @@ h1: Brush Clearing
 searchPhrase: brush clearing san diego
 entity: Brush Clearing
 blurb: Thinning, pruning and weed abatement on canyon and hillside lots, done to the brush management zones in City and County fire rules.
-lead: '<a href="/">Quailstone Landscaping</a> carries out brush clearing on canyon and hillside lots, where San Diego Municipal Code section 142.0412 sets a 35-foot Zone One and a 65-foot Zone Two, and County guidance thins native growth between 50 and 100 feet.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges brush clearing on canyon and hillside lots, where San Diego Municipal Code section 142.0412 sets a 35-foot Zone One and a 65-foot Zone Two, and County guidance thins native growth between 50 and 100 feet.'
 prompt: "Brush clearing in San Diego: call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 standards:
@@ -114,7 +114,7 @@ No agency or contractor has published a reliable San Diego price for brush clear
 ## How a brush clearing job runs
 
 <ol class="steps">
-<li><span class="step-label">Step 1</span><span class="step-title">Zone layout and habitat check</span><p>Quailstone measures Zone One and Zone Two from the structure, notes any open-space or habitat boundary, and confirms the season allows the work.</p></li>
+<li><span class="step-label">Step 1</span><span class="step-title">Zone layout and habitat check</span><p>Zone One and Zone Two are measured from the structure, any open-space or habitat boundary is noted, and the season is confirmed to allow the work.</p></li>
 <li><span class="step-label">Step 2</span><span class="step-title">Written scope</span><p>The scope names the plants to be removed, the share to be thinned in each zone, and where the cuttings go.</p></li>
 <li><span class="step-label">Step 3</span><span class="step-title">Remove, thin and prune</span><p>Invasive species and dead wood come out first, then half of the taller plants in Zone Two are cut down and the rest are pruned.</p></li>
 <li><span class="step-label">Step 4</span><span class="step-title">Haul-off and photographs</span><p>Cuttings are hauled to a green waste facility, and dated photographs record the finished zones for an inspection or a sale.</p></li>

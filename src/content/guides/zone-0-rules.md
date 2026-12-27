@@ -7,7 +7,7 @@ description: "Zone 0 in the City of San Diego: the 5-foot ember-resistant zone, 
 h1: Zone 0 Rules
 searchPhrase: zone 0 rules san diego
 entity: zone 0 rules
-lead: '<a href="/">Quailstone Landscaping</a> summarizes the Zone 0 rules for the City of San Diego, where the ember-resistant zone covers the first 5 feet around a structure and Government Code section 51182 requires 100 feet of defensible space in very high fire hazard zones.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes this Zone 0 rules guide for the City of San Diego, where the ember-resistant zone covers the first 5 feet around a structure and Government Code section 51182 requires 100 feet of defensible space in very high fire hazard zones.'
 prompt: "For Zone 0 work on a San Diego home, call Quailstone Landscaping."
 mapQuery: San Diego, CA
 siblings:
@@ -89,7 +89,7 @@ Different City documents give different dates for the same schedule, and this se
 
 ### How the statements differ
 
-The release and the [Wildfire Prevention page](https://www.sandiego.gov/fire/community-risk-reduction/wildfire-prevention) are 16 days apart on the start date for new structures. Their verbs differ as well, since one says owners "must" act, one says they "will need to", and one says they "should aim" to. The guidelines add that property owners are not required to take any action now and that the dates are subject to change at the discretion of the Fire Code Official. Quailstone Landscaping does not resolve the difference, and a reader with a deadline in mind should confirm the date with San Diego Fire-Rescue.
+The release and the [Wildfire Prevention page](https://www.sandiego.gov/fire/community-risk-reduction/wildfire-prevention) are 16 days apart on the start date for new structures. Their verbs differ as well, since one says owners "must" act, one says they "will need to", and one says they "should aim" to. The guidelines add that property owners are not required to take any action now and that the dates are subject to change at the discretion of the Fire Code Official. This guide does not resolve the difference, and a reader with a deadline in mind should confirm the date with San Diego Fire-Rescue.
 
 ### The phased plan in the guidelines
 
@@ -128,7 +128,7 @@ Most Zone 0 work is removal and resurfacing, and the order below follows the Cit
 
 ### Which surface fits which house
 
-Gravel needs the least construction and drains freely, although leaves collect in it and have to be blown out. Pavers and concrete shed debris easily and double as a path for maintenance. Bare soil appears on the City's list but grows weeds, which become dry fuel by summer. San Diego Fire-Rescue offers a home risk assessment for a fee of $163, which the City describes as educational and not a pass or fail inspection. The [Zone 0 landscaping page](/services/zone-0-landscaping/) describes how Quailstone Landscaping measures and resurfaces the strip, and [pavers](/services/pavers/) are one of the surfaces the City names.
+Gravel needs the least construction and drains freely, although leaves collect in it and have to be blown out. Pavers and concrete shed debris easily and double as a path for maintenance. Bare soil appears on the City's list but grows weeds, which become dry fuel by summer. San Diego Fire-Rescue offers a home risk assessment for a fee of $163, which the City describes as educational and not a pass or fail inspection. The [Zone 0 landscaping page](/services/zone-0-landscaping/) describes how the strip is measured and resurfaced, and [pavers](/services/pavers/) are one of the surfaces the City names.
 
 ## Limits and common misunderstandings
 

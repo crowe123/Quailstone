@@ -9,7 +9,7 @@ h1: Landscaping
 searchPhrase: landscaping oceanside
 entity: landscaping
 blurb: Slow-draining terrace soils, salt air on the coastal strip and a city that writes its own permit and watering rules.
-lead: '<a href="/">Quailstone Landscaping</a> provides landscaping in Oceanside, where the National Weather Service records a normal 11.86 inches of rain a year at Oceanside Airport and USDA maps the coastal ZIP code in hardiness zone 10a.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges landscaping in Oceanside, where the National Weather Service records a normal 11.86 inches of rain a year at Oceanside Airport and USDA maps the coastal ZIP code in hardiness zone 10a.'
 prompt: "Landscaping in Oceanside, from the Strand to San Luis Rey: call Quailstone Landscaping."
 lat: 33.21167
 lng: -117.32583
@@ -81,9 +81,9 @@ California's [Model Water Efficient Landscape Ordinance](https://www.law.cornell
 
 Civil Code [section 4735](https://california.public.law/codes/civil_code_section_4735) voids any homeowner association rule that prohibits low-water plants or artificial turf as a replacement for lawn. CSLB's [landscaping fact sheet](https://www.cslb.ca.gov/Resources/GuidesAndPublications/Fast_Facts-Landscaping_2025.pdf) states that any project of $1,000 or more in combined labor and materials requires a licensed contractor.
 
-## How Quailstone handles an Oceanside job
+## How an Oceanside job runs
 
-Quailstone Landscaping starts an Oceanside project by confirming which rules and which soil apply to the address, since both change across the city.
+An Oceanside project starts with a check of which rules and which soil apply to the address, since both change across the city.
 
 <ol class="steps">
 <li><span class="step-label">Step 1</span><span class="step-title">Confirm the jurisdiction and the maps</span><p>The address is confirmed as inside Oceanside city limits, and its fire hazard zone and soil map unit are looked up.</p></li>
@@ -94,7 +94,7 @@ Quailstone Landscaping starts an Oceanside project by confirming which rules and
 
 ## Neighborhoods, landmarks and routes
 
-Quailstone Landscaping serves every part of the city.
+Oceanside landscaping work is arranged in every part of the city.
 
 ### Neighborhoods
 

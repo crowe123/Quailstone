@@ -7,7 +7,7 @@ description: "California contractor deposit limit: a down payment capped at 10% 
 h1: Contractor Deposit Limit
 searchPhrase: california contractor deposit limit
 entity: contractor deposit limit
-lead: '<a href="/">Quailstone Landscaping</a> explains the contractor deposit limit as written in state law: Business and Professions Code section 7159.5 caps a home improvement down payment at the lesser of $1,000 or 10 percent, and the Contractors State License Board allows no exception for special-order materials.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes the contractor deposit limit as written in state law: Business and Professions Code section 7159.5 caps a home improvement down payment at the lesser of $1,000 or 10 percent, and the Contractors State License Board allows no exception for special-order materials.'
 prompt: "Questions about deposits and payment schedules on a San Diego yard: call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 siblings: [landscaper-license, hiring-a-landscaper, landscaper-ghosted, landscaping-cost]
@@ -94,7 +94,7 @@ California's [section 7159](https://california.public.law/codes/business_and_pro
 
 ### Landscaping details worth adding
 
-CSLB's landscaping sheet goes further than the statute on detail. The board says a landscaping contract should specify the variety and quantity of plants, their placement, soil amendments, and all fixtures and equipment with brand names. CSLB also lists a statement that underground utilities will be checked and permits obtained, provisions for cleanup and debris removal, and any follow-up maintenance plan and guarantees. Quailstone Landscaping writes scopes in measured quantities for the same reason, and the [landscaping page](/services/landscaping/) shows what such a scope includes.
+CSLB's landscaping sheet goes further than the statute on detail. The board says a landscaping contract should specify the variety and quantity of plants, their placement, soil amendments, and all fixtures and equipment with brand names. CSLB also lists a statement that underground utilities will be checked and permits obtained, provisions for cleanup and debris removal, and any follow-up maintenance plan and guarantees. A scope written in measured quantities serves the same purpose, and the [landscaping page](/services/landscaping/) shows what such a scope includes.
 
 ### The right to cancel
 
@@ -122,7 +122,7 @@ Small jobs finished in a day or two suit a single payment on completion, with no
 
 ## Bottom line and common questions
 
-California limits a home improvement down payment to $1,000 or 10 percent of the contract, whichever is less, and every later payment must match work done or materials delivered. The contract must print that rule, the payment schedule and the license number. Quailstone Landscaping sets out payment stages in the written scope, so that each payment can be checked against finished work.
+California limits a home improvement down payment to $1,000 or 10 percent of the contract, whichever is less, and every later payment must match work done or materials delivered. The contract must print that rule, the payment schedule and the license number. Payment stages set out in the written scope allow each payment to be checked against finished work.
 
 [[phone]]
 
