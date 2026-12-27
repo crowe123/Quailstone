@@ -10,7 +10,7 @@ const core = services.filter((s) => s.data.tier === 'core');
 const more = services.filter((s) => s.data.tier === 'longtail');
 const card = (s: any) => (images as any)[`services/${s.id}`]?.card;
 ---
-<Base title={`Landscaping Services in San Diego County | ${site.brand}`} description={`Every ${site.brand} service in one place: design, hardscape, turf, irrigation, lawns, garden care and fire-zone work across San Diego County. {phone}`} path="/services/">
+<Base title={`Landscaping Services in San Diego County | ${site.brand}`} description={`Every ${site.brand} service: design, hardscape, turf, irrigation, lawns, garden care and fire-zone work across San Diego County. {phone}`} path="/services/">
 <div class="wrap page-head">
 <Breadcrumbs trail={[{ label: 'Services' }]} />
 <p class="eyebrow" style="margin-top:1.75rem">{site.county}</p>

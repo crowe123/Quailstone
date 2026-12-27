@@ -77,7 +77,7 @@ const sources = [
   { name: 'Staples Landscaping cost calculator', url: 'https://stapleslandscaping.com/cost-calculator/', fact: 'planting and mulch price range' },
 ];
 ---
-<Base title={title} description={description} path="/" localBusiness preloadImage={hero?.src}>
+<Base title={title} description={description} path="/" localBusiness preloadImage={hero?.src} preloadSrcset={hero?.srcset}>
 <section class="hero"><div class="wrap cols">
 <div>
 <p class="eyebrow">{site.brand} · {site.county}</p>
@@ -87,7 +87,7 @@ const sources = [
 <p class="tel-note">{site.hours.display}</p>
 <ul class="tiles"><li>Serving {site.county}</li><li>Published price ranges</li><li>Line-item written scopes</li><li>Permit and rebate rules checked by address</li></ul>
 </div>
-{hero && <div class="hero-img"><img src={hero.src} srcset={hero.srcset} sizes="(min-width: 1000px) 600px, 100vw" alt={hero.alt} width={hero.width} height={hero.height} loading="eager" fetchpriority="high" decoding="async" /><p class="caption-tab">{hero.caption}</p></div>}
+{hero && <div class="hero-img"><img src={hero.src} srcset={hero.srcset} sizes="(min-width: 1000px) 560px, 100vw" alt={hero.alt} width={hero.width} height={hero.height} loading="eager" fetchpriority="high" decoding="async" /><p class="caption-tab">Example image</p></div>}
 </div></section>
 
 <div class="ticker"><div class="wrap"><ul>{ticker.map((t) => <li>{t}</li>)}</ul></div></div>

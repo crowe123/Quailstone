@@ -18,6 +18,9 @@ const priority = (url) => {
 export default defineConfig({
   site: 'https://quailstonelandscaping.com',
   trailingSlash: 'always',
+  // Keep the build cache inside the project folder, never in node_modules, so that parallel
+  // working copies that share node_modules do not share (and corrupt) one content cache.
+  cacheDir: './.astro-cache',
   build: { format: 'directory', inlineStylesheets: 'never' },
   compressHTML: true,
   markdown: { rehypePlugins: [rehypeSlots], smartypants: false },

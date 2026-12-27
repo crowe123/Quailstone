@@ -8,7 +8,7 @@ const guides = (await getCollection('guides')).filter((e) => e.id).sort((a, b) =
 const services = (await getCollection('services')).filter((e) => e.id).sort((a, b) => a.data.order - b.data.order);
 const blocks = services.map((s) => ({ s, list: guides.filter((g) => g.data.parentService === s.id) })).filter((b) => b.list.length > 0);
 ---
-<Base title={`San Diego Landscaping Guides: Costs, Permits, Rebates | ${site.brand}`} description={`${guides.length} San Diego landscaping guides on costs, permits, rebates, licensing and material choices, each with its sources named. {phone}`} path="/guide/">
+<Base title={`San Diego Landscaping Guides: Costs, Permits and Rebates`} description={`${guides.length} San Diego landscaping guides on costs, permits, rebates, licensing and material choices, each one with its own sources named. {phone}`} path="/guide/">
 <div class="wrap page-head">
 <Breadcrumbs trail={[{ label: 'Guides' }]} />
 <p class="eyebrow" style="margin-top:1.75rem">Costs · Permits · Rebates · Hiring</p>

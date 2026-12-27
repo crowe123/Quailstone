@@ -8,7 +8,7 @@ const articles = (await getCollection('articles')).filter((e) => e.id).sort((a, 
 const cats = ['Seasonal', 'Walkthrough', 'News', 'Events'] as const;
 // Listing is paginated in principle (guide: pagination, not infinite scroll); eight seed articles fit one page.
 ---
-<Base title={`Articles on San Diego Landscaping | ${site.brand}`} description={`Articles from ${site.brand}: seasonal yard work, step-by-step job walkthroughs, rule changes and local garden events in San Diego County. {phone}`} path="/articles/">
+<Base title={`Articles on San Diego Landscaping | ${site.brand}`} description={`Articles from ${site.brand}: seasonal yard work, step-by-step job walkthroughs, rule changes and garden events in San Diego County. {phone}`} path="/articles/">
 <div class="wrap page-head">
 <Breadcrumbs trail={[{ label: 'Articles' }]} />
 <p class="eyebrow" style="margin-top:1.75rem">Seasonal · Walkthroughs · News · Events</p>

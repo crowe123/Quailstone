@@ -3,7 +3,7 @@ import Simple from '../layouts/Simple.astro';
 import { site, telHref } from '../config';
 const analytics = site.analytics.provider === 'ga4' ? 'Google Analytics 4' : site.analytics.provider === 'plausible' ? 'Plausible Analytics' : '';
 ---
-<Simple title={`Privacy Policy | ${site.brand}`} description={`How ${site.brand} handles the information sent through this website's forms, what is collected automatically, and how to ask for it to be removed. {phone}`} path="/privacy/" h1="Privacy Policy" trail={[{ label: 'Privacy' }]} showTel={false}>
+<Simple title={`Privacy Policy | ${site.brand}`} description={`How ${site.brand} handles information sent through this website's forms, what is collected automatically, and how to have it removed. {phone}`} path="/privacy/" h1="Privacy Policy" trail={[{ label: 'Privacy' }]} showTel={false}>
 <section class="section" style="padding-top:1rem"><div class="wrap"><div class="prose">
 <h2>What this site collects</h2>
 <p>This website collects information in two ways: what a visitor types into a form, and basic technical data about a visit.</p>

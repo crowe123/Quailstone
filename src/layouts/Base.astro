@@ -10,10 +10,11 @@ interface Props {
   path: string;
   image?: string;
   preloadImage?: string;
+  preloadSrcset?: string;
   localBusiness?: boolean;
   video?: { name: string; description: string; thumbnailUrl: string; uploadDate: string; embedUrl: string };
 }
-const { title, description: rawDescription, path, image = '/og-default.jpg', preloadImage, localBusiness = false, video } = Astro.props;
+const { title, description: rawDescription, path, image = '/og-default.jpg', preloadImage, preloadSrcset, localBusiness = false, video } = Astro.props;
 const canonical = abs(path);
 // Descriptions end with the phone number; the token keeps NAP in config.ts only.
 const description = rawDescription.replace('{phone}', site.phone.display);
@@ -47,7 +48,7 @@ const jsonLd = graph.length ? JSON.stringify({ '@context': 'https://schema.org',
 <link rel="canonical" href={canonical} />
 <link rel="preload" href="/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="preload" href="/fonts/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-{preloadImage && <link rel="preload" as="image" href={preloadImage} fetchpriority="high" />}
+{preloadImage && <link rel="preload" as="image" href={preloadImage} imagesrcset={preloadSrcset} imagesizes={preloadSrcset ? "(min-width: 1000px) 560px, 100vw" : undefined} fetchpriority="high" />}
 <meta name="theme-color" content={site.theme.primary} />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png" />

@@ -10,7 +10,7 @@ const areas = (await getCollection('areas')).filter((e) => e.id).sort((a, b) => 
 const groups = [['primary', 'City communities and larger cities'], ['secondary', 'More service areas'], ['town', 'Smaller towns']] as const;
 const card = (a: any) => (images as any)[`areas/${a.id}`]?.card;
 ---
-<Base title={`Service Areas in San Diego County | ${site.brand}`} description={`Where ${site.brand} works in San Diego County, with what changes from the coast to the inland valleys: water demand, soil, slope and fire rules. {phone}`} path="/areas/">
+<Base title={`Service Areas in San Diego County | ${site.brand}`} description={`Where ${site.brand} works in San Diego County, and what changes from coast to inland: water demand, soil, slope and fire rules. {phone}`} path="/areas/">
 <div class="wrap page-head">
 <Breadcrumbs trail={[{ label: 'Service Areas' }]} />
 <p class="eyebrow" style="margin-top:1.75rem">{site.county}</p>

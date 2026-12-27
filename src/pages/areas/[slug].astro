@@ -6,6 +6,7 @@ import SourcesList from '../../components/SourcesList.astro';
 import SalesPrompt from '../../components/SalesPrompt.astro';
 import { site, telHref } from '../../config';
 import { staticPages } from '../../lib/nav';
+import images from '../../data/images.json';
 
 export async function getStaticPaths() {
   const entries = (await getCollection('areas')).filter((e) => e.id);
@@ -14,17 +15,21 @@ export async function getStaticPaths() {
 const { entry, all } = Astro.props;
 const d = entry.data;
 const { Content } = await render(entry);
+const hero = (images as any)[`areas/${entry.id}`]?.hero;
 const hub = staticPages.hubs.find((l) => l.href === '/areas/');
 const nearby = d.nearby.map((id) => all.find((a) => a.id === id)).filter(Boolean);
 ---
-<Base title={d.title} description={d.description} path={`/areas/${entry.id}/`}>
-<div class="wrap page-head" data-phrase={d.searchPhrase} data-entity={d.entity}>
+<Base title={d.title} description={d.description} path={`/areas/${entry.id}/`} preloadImage={hero?.src} preloadSrcset={hero?.srcset}>
+<div class:list={["wrap", "page-head", { "has-hero": hero }]} data-phrase={d.searchPhrase} data-entity={d.entity}>
+<div class="head-text">
 <Breadcrumbs trail={[hub ? { href: '/areas/', label: 'Service Areas' } : { label: 'Service Areas' }, { label: d.place }]} />
 <p class="eyebrow" style="margin-top:1.75rem">{d.place}, {d.county}</p>
 <h1>{d.h1}</h1>
 <p class="lead" set:html={d.lead} />
 <a class="tel-lg" href={telHref}>{site.phone.display}</a>
 <p class="tel-note">{site.hours.display}</p>
+</div>
+{hero && <div class="hero-img"><img src={hero.src} srcset={hero.srcset} sizes="(min-width: 1000px) 560px, 100vw" alt={hero.alt} width={hero.width} height={hero.height} loading="eager" fetchpriority="high" decoding="async" /><p class="caption-tab">Example image</p></div>}
 </div>
 <div class="wrap article-cols">
 <article class="prose" data-prose>

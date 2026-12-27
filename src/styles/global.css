@@ -324,3 +324,8 @@ ul.checks li::before { content: ''; position: absolute; left: .1rem; top: .5em; 
 .prose ol { list-style: decimal; }
 .prose ul.checks, .prose ul.chips, .prose ul.linklist, .prose ul.sources, .prose ol.steps { list-style: none; }
 .prose ul.sources { padding-left: 0; }
+
+/* Interior page head with a hero image: text left, image right */
+.page-head.has-hero { display: grid; gap: 1.75rem; align-items: center; }
+@media (min-width: 1000px) { .page-head.has-hero { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 3.5rem; } }
+.page-head .hero-img img { aspect-ratio: 3 / 2; }

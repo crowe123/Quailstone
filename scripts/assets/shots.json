@@ -1,0 +1,612 @@
+{
+ "services/landscaping": [
+  {
+   "role": "hero",
+   "scene": "finished residential backyard with a paver patio, low-water planting beds of agave and sage, a small lawn panel and a stucco house, late afternoon light"
+  },
+  {
+   "role": "g",
+   "scene": "landscape worker seen from behind raking a decomposed granite path between newly planted shrubs in a front yard"
+  },
+  {
+   "role": "g",
+   "scene": "brown drip irrigation tubing laid in rows across a freshly planted bed before mulch is spread"
+  },
+  {
+   "role": "g",
+   "scene": "compacted gravel base with screed rails and a partly laid paver patio in progress behind a house"
+  },
+  {
+   "role": "g",
+   "scene": "newly mulched front yard with agaves, sages and boulders in front of a single-story stucco house"
+  },
+  {
+   "role": "i",
+   "scene": "gloved hands holding a tape measure and clipboard over a planting bed during a site visit"
+  },
+  {
+   "role": "i",
+   "scene": "brass water pressure gauge threaded onto a hose bib on a stucco wall"
+  },
+  {
+   "role": "i",
+   "scene": "canyon-rim backyard with a planted slope dropping toward native chaparral, inland hills beyond"
+  },
+  {
+   "role": "before",
+   "scene": "tired patchy lawn with brown spots in the front yard of a 1970s ranch house, overhead sprinklers visible"
+  },
+  {
+   "role": "after",
+   "scene": "low-water front yard with gravel mulch, succulents, lavender and a curving path in front of a 1970s ranch house"
+  }
+ ],
+ "services/landscape-design": [
+  {
+   "role": "hero",
+   "scene": "landscape plan drawing unrolled on an outdoor table with a scale ruler and plant samples, a garden under construction blurred behind"
+  },
+  {
+   "role": "g",
+   "scene": "hand-drawn planting plan with colored plant symbols and a scale ruler, close view, no readable lettering"
+  },
+  {
+   "role": "g",
+   "scene": "row of nursery plants in black containers set out on bare soil in the positions they will be planted"
+  },
+  {
+   "role": "g",
+   "scene": "spray-paint layout lines marking a curved patio edge on bare graded soil in a backyard"
+  },
+  {
+   "role": "g",
+   "scene": "completed courtyard garden with gravel, potted citrus and a small water bowl beside a stucco wall"
+  },
+  {
+   "role": "i",
+   "scene": "surveying a sloped backyard with a builder level on a tripod"
+  },
+  {
+   "role": "i",
+   "scene": "material sample board with paver pieces, gravel and stone swatches laid on a table outdoors"
+  },
+  {
+   "role": "i",
+   "scene": "stakes and string lines setting out a future retaining wall on a slope"
+  },
+  {
+   "role": "i",
+   "scene": "mature drought-tolerant front garden with layered planting heights and a flagstone path"
+  },
+  {
+   "role": "i",
+   "scene": "backyard seen from a second-story window showing patio, planting beds and lawn layout"
+  }
+ ],
+ "services/artificial-turf": [
+  {
+   "role": "hero",
+   "scene": "backyard with a neat artificial turf lawn bordered by pavers and planting beds, stucco house, bright overcast light"
+  },
+  {
+   "role": "g",
+   "scene": "compacted decomposed granite base graded smooth before artificial turf is rolled out"
+  },
+  {
+   "role": "g",
+   "scene": "roll of artificial turf being unrolled across a prepared base by a worker seen from behind"
+  },
+  {
+   "role": "g",
+   "scene": "close view of artificial turf blades with sand infill being brushed in with a stiff broom"
+  },
+  {
+   "role": "g",
+   "scene": "small putting green of short artificial turf with a fringe of longer turf in a backyard"
+  },
+  {
+   "role": "i",
+   "scene": "seam between two pieces of artificial turf being joined with seaming tape"
+  },
+  {
+   "role": "i",
+   "scene": "galvanized gopher wire mesh laid over a compacted base before turf installation"
+  },
+  {
+   "role": "i",
+   "scene": "dog lying on artificial turf in a side yard beside a wooden fence"
+  },
+  {
+   "role": "before",
+   "scene": "worn patchy natural lawn in a small backyard with bare dirt areas"
+  },
+  {
+   "role": "after",
+   "scene": "small backyard with fresh artificial turf, a paver border and potted plants"
+  }
+ ],
+ "services/pavers": [
+  {
+   "role": "hero",
+   "scene": "interlocking concrete paver patio in warm gray and tan tones behind a stucco house, with a table and planting beds at the edges"
+  },
+  {
+   "role": "g",
+   "scene": "worker seen from behind laying concrete pavers along a string line on a bed of screeded sand"
+  },
+  {
+   "role": "g",
+   "scene": "plate compactor resting on a compacted aggregate base for a paver driveway"
+  },
+  {
+   "role": "g",
+   "scene": "close view of paver edge restraint spiked into the base along a curved border"
+  },
+  {
+   "role": "g",
+   "scene": "paver driveway in a herringbone pattern leading to a two-car garage"
+  },
+  {
+   "role": "i",
+   "scene": "polymeric joint sand being swept into paver joints with a push broom"
+  },
+  {
+   "role": "i",
+   "scene": "wet saw cutting a concrete paver, water spray visible, operator hands only"
+  },
+  {
+   "role": "i",
+   "scene": "permeable pavers with wide gravel-filled joints on a walkway after rain"
+  },
+  {
+   "role": "before",
+   "scene": "cracked and stained old concrete patio slab behind a house"
+  },
+  {
+   "role": "after",
+   "scene": "new paver patio with a contrasting border replacing an old slab behind a house"
+  }
+ ],
+ "services/hardscaping": [
+  {
+   "role": "hero",
+   "scene": "backyard with a broom-finished concrete patio, a low stucco seat wall and a gas fire pit, hills in the distance at dusk"
+  },
+  {
+   "role": "g",
+   "scene": "fresh concrete patio slab being finished with a broom by a worker seen from behind"
+  },
+  {
+   "role": "g",
+   "scene": "flagstone path with planted joints winding through a garden"
+  },
+  {
+   "role": "g",
+   "scene": "stabilized decomposed granite patio with steel edging and two chairs"
+  },
+  {
+   "role": "g",
+   "scene": "wooden pergola casting striped shade over an outdoor dining area"
+  },
+  {
+   "role": "i",
+   "scene": "wooden concrete forms and rebar grid set up for a patio pour"
+  },
+  {
+   "role": "i",
+   "scene": "built-in outdoor kitchen counter with a grill and stucco base under construction"
+  },
+  {
+   "role": "i",
+   "scene": "wide concrete garden steps with stone treads climbing a short slope"
+  },
+  {
+   "role": "i",
+   "scene": "close view of stamped concrete texture with a slate pattern"
+  },
+  {
+   "role": "i",
+   "scene": "low masonry seat wall with a stone cap curving around a patio"
+  }
+ ],
+ "services/retaining-walls": [
+  {
+   "role": "hero",
+   "scene": "terraced backyard slope held by two tan segmental block retaining walls with planting on each level"
+  },
+  {
+   "role": "g",
+   "scene": "first course of segmental retaining wall blocks set level on a compacted gravel footing"
+  },
+  {
+   "role": "g",
+   "scene": "perforated drain pipe and clean drain rock placed behind a block wall under construction"
+  },
+  {
+   "role": "g",
+   "scene": "geogrid reinforcement fabric laid between courses of a retaining wall and pulled back into the soil"
+  },
+  {
+   "role": "g",
+   "scene": "finished curved retaining wall with cap blocks and a planted bed above"
+  },
+  {
+   "role": "i",
+   "scene": "concrete masonry unit wall with vertical rebar being built on a concrete footing"
+  },
+  {
+   "role": "i",
+   "scene": "old leaning timber retaining wall bowing outward on a slope"
+  },
+  {
+   "role": "i",
+   "scene": "boulder retaining wall of large natural stones stacked against a hillside"
+  },
+  {
+   "role": "i",
+   "scene": "weep holes and drain outlets at the base of a stucco-faced retaining wall"
+  },
+  {
+   "role": "i",
+   "scene": "hand level resting on a course of wall blocks during construction"
+  }
+ ],
+ "services/sprinkler-repair": [
+  {
+   "role": "hero",
+   "scene": "irrigation technician kneeling at an open green valve box in a lawn, seen from behind, tools laid out on the grass"
+  },
+  {
+   "role": "g",
+   "scene": "broken pop-up sprinkler head spraying water sideways at the edge of a lawn"
+  },
+  {
+   "role": "g",
+   "scene": "open irrigation valve box showing three valves with wire connectors"
+  },
+  {
+   "role": "g",
+   "scene": "hands replacing a pop-up spray head with a new rotating nozzle"
+  },
+  {
+   "role": "g",
+   "scene": "weather-based irrigation controller mounted on a garage wall with its door open, screen without readable text"
+  },
+  {
+   "role": "i",
+   "scene": "cracked white PVC irrigation pipe exposed in a trench"
+  },
+  {
+   "role": "i",
+   "scene": "drip irrigation pressure regulator and filter assembly attached to a valve"
+  },
+  {
+   "role": "i",
+   "scene": "backflow preventer assembly of brass and copper beside a house wall"
+  },
+  {
+   "role": "i",
+   "scene": "overspray from a sprinkler wetting a sidewalk and running to the gutter"
+  },
+  {
+   "role": "i",
+   "scene": "multimeter probes testing a sprinkler valve solenoid wire"
+  }
+ ],
+ "services/sod-installation": [
+  {
+   "role": "hero",
+   "scene": "freshly laid sod lawn with visible seams in a front yard, rolls of sod stacked on a pallet at the curb"
+  },
+  {
+   "role": "g",
+   "scene": "worker seen from behind unrolling a strip of sod onto raked soil"
+  },
+  {
+   "role": "g",
+   "scene": "bare front yard soil graded and raked smooth, ready for sod"
+  },
+  {
+   "role": "g",
+   "scene": "pallet of rolled sod delivered on a driveway"
+  },
+  {
+   "role": "g",
+   "scene": "water-filled lawn roller pressing new sod"
+  },
+  {
+   "role": "i",
+   "scene": "close view of staggered sod seams butted tightly together"
+  },
+  {
+   "role": "i",
+   "scene": "rototiller mixing compost into soil before lawn installation"
+  },
+  {
+   "role": "i",
+   "scene": "sprinklers watering a newly laid sod lawn in early morning"
+  },
+  {
+   "role": "before",
+   "scene": "weedy bare-dirt backyard with a few tufts of dead grass"
+  },
+  {
+   "role": "after",
+   "scene": "even green new lawn in a backyard bordered by a concrete mow strip"
+  }
+ ],
+ "services/gardening": [
+  {
+   "role": "hero",
+   "scene": "gardener seen from behind pruning a hedge with hand shears in a tidy front garden, a wheelbarrow nearby"
+  },
+  {
+   "role": "g",
+   "scene": "battery-powered lawn mower cutting a small front lawn, operator from behind"
+  },
+  {
+   "role": "g",
+   "scene": "gloved hands pulling weeds from a mulched planting bed"
+  },
+  {
+   "role": "g",
+   "scene": "freshly edged lawn border along a concrete walkway"
+  },
+  {
+   "role": "g",
+   "scene": "green waste bin filled with clippings beside garden tools on a driveway"
+  },
+  {
+   "role": "i",
+   "scene": "hand adjusting a drip emitter at the base of a shrub"
+  },
+  {
+   "role": "i",
+   "scene": "rose bush being pruned with bypass pruners, close view"
+  },
+  {
+   "role": "i",
+   "scene": "fresh bark mulch being spread around shrubs with a rake"
+  },
+  {
+   "role": "i",
+   "scene": "battery leaf blower clearing a patio, operator seen from behind"
+  },
+  {
+   "role": "i",
+   "scene": "neatly maintained side yard with gravel, stepping stones and trimmed shrubs"
+  }
+ ],
+ "services/drought-tolerant": [
+  {
+   "role": "hero",
+   "scene": "mature drought-tolerant front garden with agaves, sages, ornamental grasses and gravel mulch in front of a Spanish-style house"
+  },
+  {
+   "role": "g",
+   "scene": "dry creek bed of rounded river rock crossing a planted front yard"
+  },
+  {
+   "role": "g",
+   "scene": "cluster of succulents including aeonium and aloe with gravel mulch"
+  },
+  {
+   "role": "g",
+   "scene": "drip irrigation line with emitters running to newly planted lavender"
+  },
+  {
+   "role": "g",
+   "scene": "flowering Cleveland sage and California buckwheat beside a decomposed granite path"
+  },
+  {
+   "role": "i",
+   "scene": "three-inch layer of shredded bark mulch around a young shrub with a ruler-free natural view"
+  },
+  {
+   "role": "i",
+   "scene": "shallow planted swale that collects rainwater at the low point of a yard"
+  },
+  {
+   "role": "i",
+   "scene": "kangaroo paw and lavender in bloom against a stucco wall"
+  },
+  {
+   "role": "before",
+   "scene": "brown dormant lawn in a front yard during summer"
+  },
+  {
+   "role": "after",
+   "scene": "front yard converted to low-water planting with boulders, gravel and flowering perennials"
+  }
+ ],
+ "services/turf-removal": [
+  {
+   "role": "hero",
+   "scene": "sod cutter machine slicing strips of old lawn in a front yard, rolled strips of turf piled nearby"
+  },
+  {
+   "role": "g",
+   "scene": "cardboard sheet mulching covered with wood chips over a former lawn"
+  },
+  {
+   "role": "g",
+   "scene": "bare soil front yard after lawn removal with capped sprinkler risers"
+  }
+ ],
+ "services/zone-0-landscaping": [
+  {
+   "role": "hero",
+   "scene": "five-foot band of gravel and concrete pavers against a house wall with plants kept beyond it, hillside brush in the distance"
+  },
+  {
+   "role": "g",
+   "scene": "wood mulch being raked away from the base of a stucco house wall"
+  },
+  {
+   "role": "g",
+   "scene": "metal gate and noncombustible fence section where a wooden fence meets a house"
+  }
+ ],
+ "services/brush-clearing": [
+  {
+   "role": "hero",
+   "scene": "thinned native brush on a canyon slope below a house, with cut branches stacked for removal"
+  },
+  {
+   "role": "g",
+   "scene": "worker seen from behind using a brush cutter on dry weeds on a slope"
+  },
+  {
+   "role": "g",
+   "scene": "cleared defensible space zone with low irrigated plants near a house and thinned shrubs beyond"
+  }
+ ],
+ "services/native-gardens": [
+  {
+   "role": "hero",
+   "scene": "California native garden with flowering ceanothus, sages and buckwheat and a bench on a decomposed granite path"
+  },
+  {
+   "role": "g",
+   "scene": "hummingbird feeding at red tubular flowers in a garden"
+  },
+  {
+   "role": "g",
+   "scene": "young toyon and manzanita shrubs planted in basins on a slope with mulch"
+  }
+ ],
+ "services/slope-landscaping": [
+  {
+   "role": "hero",
+   "scene": "steep backyard slope planted with groundcovers through jute erosion netting, a block wall at the base"
+  },
+  {
+   "role": "g",
+   "scene": "jute netting staked over a bare slope with small plants set into cut openings"
+  },
+  {
+   "role": "g",
+   "scene": "concrete brow ditch drainage channel running along the top of a planted slope"
+  }
+ ],
+ "services/yard-drainage": [
+  {
+   "role": "hero",
+   "scene": "open trench with perforated drain pipe and gravel wrapped in filter fabric crossing a backyard lawn"
+  },
+  {
+   "role": "g",
+   "scene": "square catch basin grate set in a paver patio"
+  },
+  {
+   "role": "g",
+   "scene": "downspout connected to a buried solid drain pipe at the corner of a house"
+  }
+ ],
+ "services/turf-cleaning": [
+  {
+   "role": "hero",
+   "scene": "power broom brushing artificial turf fibers upright in a backyard, operator seen from behind"
+  },
+  {
+   "role": "g",
+   "scene": "garden hose rinsing artificial turf in a side yard"
+  },
+  {
+   "role": "g",
+   "scene": "close view of a lifted artificial turf seam before repair"
+  }
+ ],
+ "services/landscape-lighting": [
+  {
+   "role": "hero",
+   "scene": "backyard at dusk with warm low-voltage path lights along a walkway and uplights on a tree"
+  },
+  {
+   "role": "g",
+   "scene": "brass path light fixture beside a decomposed granite path at twilight"
+  },
+  {
+   "role": "g",
+   "scene": "low-voltage lighting transformer mounted on an exterior wall with cables running to the ground"
+  }
+ ],
+ "areas/la-jolla": [
+  {
+   "role": "hero",
+   "scene": "bluff-top garden of succulents and coastal shrubs with the Pacific Ocean beyond, marine layer haze"
+  }
+ ],
+ "areas/chula-vista": [
+  {
+   "role": "hero",
+   "scene": "street of master-planned stucco homes with low-water front yards and young street trees, distant hills"
+  }
+ ],
+ "areas/carlsbad": [
+  {
+   "role": "hero",
+   "scene": "coastal garden with ornamental grasses and succulents near a lagoon, light sea fog"
+  }
+ ],
+ "areas/escondido": [
+  {
+   "role": "hero",
+   "scene": "inland valley backyard with citrus trees, boulders and a shaded patio, dry hills behind, strong afternoon sun"
+  }
+ ],
+ "areas/rancho-bernardo": [
+  {
+   "role": "hero",
+   "scene": "hillside yard with granite boulders and drought-tolerant planting below tile-roofed homes, inland summer light"
+  }
+ ],
+ "areas/encinitas": [
+  {
+   "role": "hero",
+   "scene": "beach-town front garden with palms, succulents and a weathered wooden fence, soft coastal light"
+  }
+ ],
+ "areas/poway": [
+  {
+   "role": "hero",
+   "scene": "large rural lot with a cleared gravel band around a house and chaparral-covered hills beyond"
+  }
+ ],
+ "areas/oceanside": [
+  {
+   "role": "hero",
+   "scene": "beach cottage front yard with sandy soil, low coastal plants and a picket fence"
+  }
+ ],
+ "areas/clairemont": [
+  {
+   "role": "hero",
+   "scene": "mid-century ranch house backyard at the rim of a canyon with native shrubs falling away below"
+  }
+ ],
+ "areas/rancho-santa-fe": [
+  {
+   "role": "hero",
+   "scene": "estate driveway lined with eucalyptus and citrus trees leading to a Spanish Colonial house"
+  }
+ ],
+ "areas/ramona": [
+  {
+   "role": "hero",
+   "scene": "rural property with vineyard rows, oak trees and a gravel drive under a wide inland sky"
+  }
+ ],
+ "areas/fallbrook": [
+  {
+   "role": "hero",
+   "scene": "hillside home garden beside an avocado grove with rolling green hills"
+  }
+ ],
+ "resources": [
+  {
+   "role": "hero",
+   "scene": "printed landscape hiring checklist on a clipboard lying on an outdoor table beside a pencil and garden gloves, the page shows only blurred unreadable lines"
+  }
+ ]
+}

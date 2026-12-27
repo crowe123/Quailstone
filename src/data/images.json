@@ -1,1 +1,2176 @@
-{}
+{
+ "services/landscaping": {
+  "hero": {
+   "src": "/images/services/finished-residential-backyard-with-a-paver-patio-low-water-planting-beds.webp",
+   "srcset": "/images/services/finished-residential-backyard-with-a-paver-patio-low-water-planting-beds-640.webp 640w, /images/services/finished-residential-backyard-with-a-paver-patio-low-water-planting-beds.webp 1280w",
+   "width": 1280,
+   "height": 853,
+   "alt": "Finished residential backyard with a paver patio, low-water planting beds of agave and sage, a small lawn panel and a stucco house, late afternoon light",
+   "caption": "Example image: finished residential backyard with a paver patio, low-water planting beds of agave and sage, a small lawn panel and a stucco house, late afternoon light."
+  },
+  "card": {
+   "src": "/images/services/finished-residential-backyard-with-a-paver-patio-low-water-planting-beds-640.webp",
+   "srcset": "/images/services/finished-residential-backyard-with-a-paver-patio-low-water-planting-beds-640.webp 640w, /images/services/finished-residential-backyard-with-a-paver-patio-low-water-planting-beds.webp 1280w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [
+   {
+    "src": "/images/services/landscape-worker-seen-from-behind-raking-a-decomposed-granite-path-between.webp",
+    "srcset": "/images/services/landscape-worker-seen-from-behind-raking-a-decomposed-granite-path-between-640.webp 640w, /images/services/landscape-worker-seen-from-behind-raking-a-decomposed-granite-path-between.webp 1024w",
+    "width": 1024,
+    "height": 683,
+    "alt": "Landscape worker seen from behind raking a decomposed granite path between newly planted shrubs in a front yard",
+    "caption": "Example image: landscape worker seen from behind raking a decomposed granite path between newly planted shrubs in a front yard."
+   },
+   {
+    "src": "/images/services/brown-drip-irrigation-tubing-laid-in-rows-across-a-freshly-planted-bed.webp",
+    "srcset": "/images/services/brown-drip-irrigation-tubing-laid-in-rows-across-a-freshly-planted-bed-640.webp 640w, /images/services/brown-drip-irrigation-tubing-laid-in-rows-across-a-freshly-planted-bed.webp 1024w",
+    "width": 1024,
+    "height": 683,
+    "alt": "Brown drip irrigation tubing laid in rows across a freshly planted bed before mulch is spread",
+    "caption": "Example image: brown drip irrigation tubing laid in rows across a freshly planted bed before mulch is spread."
+   },
+   {
+    "src": "/images/services/compacted-gravel-base-with-screed-rails-and-a-partly-laid-paver-patio.webp",
+    "srcset": "/images/services/compacted-gravel-base-with-screed-rails-and-a-partly-laid-paver-patio-640.webp 640w, /images/services/compacted-gravel-base-with-screed-rails-and-a-partly-laid-paver-patio.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Compacted gravel base with screed rails and a partly laid paver patio in progress behind a house",
+    "caption": "Example image: compacted gravel base with screed rails and a partly laid paver patio in progress behind a house."
+   },
+   {
+    "src": "/images/services/newly-mulched-front-yard-with-agaves-sages-and-boulders-in-front-of-a-single.webp",
+    "srcset": "/images/services/newly-mulched-front-yard-with-agaves-sages-and-boulders-in-front-of-a-single-640.webp 640w, /images/services/newly-mulched-front-yard-with-agaves-sages-and-boulders-in-front-of-a-single.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Newly mulched front yard with agaves, sages and boulders in front of a single-story stucco house",
+    "caption": "Example image: newly mulched front yard with agaves, sages and boulders in front of a single-story stucco house."
+   }
+  ],
+  "inline": [
+   {
+    "src": "/images/services/gloved-hands-holding-a-tape-measure-and-clipboard-over-a-planting-bed-during.webp",
+    "srcset": "/images/services/gloved-hands-holding-a-tape-measure-and-clipboard-over-a-planting-bed-during-640.webp 640w, /images/services/gloved-hands-holding-a-tape-measure-and-clipboard-over-a-planting-bed-during.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Gloved hands holding a tape measure and clipboard over a planting bed during a site visit",
+    "caption": "Example image: gloved hands holding a tape measure and clipboard over a planting bed during a site visit."
+   },
+   {
+    "src": "/images/services/brass-water-pressure-gauge-threaded-onto-a-hose-bib-on-a-stucco-wall.webp",
+    "srcset": "/images/services/brass-water-pressure-gauge-threaded-onto-a-hose-bib-on-a-stucco-wall-640.webp 640w, /images/services/brass-water-pressure-gauge-threaded-onto-a-hose-bib-on-a-stucco-wall.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Brass water pressure gauge threaded onto a hose bib on a stucco wall",
+    "caption": "Example image: brass water pressure gauge threaded onto a hose bib on a stucco wall."
+   },
+   {
+    "src": "/images/services/canyon-rim-backyard-with-a-planted-slope-dropping-toward-native-chaparral.webp",
+    "srcset": "/images/services/canyon-rim-backyard-with-a-planted-slope-dropping-toward-native-chaparral-640.webp 640w, /images/services/canyon-rim-backyard-with-a-planted-slope-dropping-toward-native-chaparral.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Canyon-rim backyard with a planted slope dropping toward native chaparral, inland hills beyond",
+    "caption": "Example image: canyon-rim backyard with a planted slope dropping toward native chaparral, inland hills beyond."
+   },
+   {
+    "src": "/images/services/tired-patchy-lawn-with-brown-spots-in-the-front-yard-of-a-1970s-ranch-house.webp",
+    "srcset": "/images/services/tired-patchy-lawn-with-brown-spots-in-the-front-yard-of-a-1970s-ranch-house-640.webp 640w, /images/services/tired-patchy-lawn-with-brown-spots-in-the-front-yard-of-a-1970s-ranch-house.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Tired patchy lawn with brown spots in the front yard of a 1970s ranch house, overhead sprinklers visible",
+    "caption": "Example “before” image: tired patchy lawn with brown spots in the front yard of a 1970s ranch house, overhead sprinklers visible."
+   },
+   {
+    "src": "/images/services/low-water-front-yard-with-gravel-mulch-succulents-lavender-and-a-curving-path.webp",
+    "srcset": "/images/services/low-water-front-yard-with-gravel-mulch-succulents-lavender-and-a-curving-path-640.webp 640w, /images/services/low-water-front-yard-with-gravel-mulch-succulents-lavender-and-a-curving-path.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Low-water front yard with gravel mulch, succulents, lavender and a curving path in front of a 1970s ranch house",
+    "caption": "Example “after” image: low-water front yard with gravel mulch, succulents, lavender and a curving path in front of a 1970s ranch house."
+   }
+  ]
+ },
+ "services/landscape-design": {
+  "hero": {
+   "src": "/images/services/landscape-plan-drawing-unrolled-on-an-outdoor-table-with-a-scale-ruler.webp",
+   "srcset": "/images/services/landscape-plan-drawing-unrolled-on-an-outdoor-table-with-a-scale-ruler-640.webp 640w, /images/services/landscape-plan-drawing-unrolled-on-an-outdoor-table-with-a-scale-ruler.webp 1280w",
+   "width": 1280,
+   "height": 853,
+   "alt": "Landscape plan drawing unrolled on an outdoor table with a scale ruler and plant samples, a garden under construction blurred behind",
+   "caption": "Example image: landscape plan drawing unrolled on an outdoor table with a scale ruler and plant samples, a garden under construction blurred behind."
+  },
+  "card": {
+   "src": "/images/services/landscape-plan-drawing-unrolled-on-an-outdoor-table-with-a-scale-ruler-640.webp",
+   "srcset": "/images/services/landscape-plan-drawing-unrolled-on-an-outdoor-table-with-a-scale-ruler-640.webp 640w, /images/services/landscape-plan-drawing-unrolled-on-an-outdoor-table-with-a-scale-ruler.webp 1280w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [
+   {
+    "src": "/images/services/hand-drawn-planting-plan-with-colored-plant-symbols-and-a-scale-ruler-close.webp",
+    "srcset": "/images/services/hand-drawn-planting-plan-with-colored-plant-symbols-and-a-scale-ruler-close-640.webp 640w, /images/services/hand-drawn-planting-plan-with-colored-plant-symbols-and-a-scale-ruler-close.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Hand-drawn planting plan with colored plant symbols and a scale ruler, close view, no readable lettering",
+    "caption": "Example image: hand-drawn planting plan with colored plant symbols and a scale ruler, close view, no readable lettering."
+   },
+   {
+    "src": "/images/services/row-of-nursery-plants-in-black-containers-set-out-on-bare-soil.webp",
+    "srcset": "/images/services/row-of-nursery-plants-in-black-containers-set-out-on-bare-soil-640.webp 640w, /images/services/row-of-nursery-plants-in-black-containers-set-out-on-bare-soil.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Row of nursery plants in black containers set out on bare soil in the positions they will be planted",
+    "caption": "Example image: row of nursery plants in black containers set out on bare soil in the positions they will be planted."
+   },
+   {
+    "src": "/images/services/spray-paint-layout-lines-marking-a-curved-patio-edge-on-bare-graded-soil.webp",
+    "srcset": "/images/services/spray-paint-layout-lines-marking-a-curved-patio-edge-on-bare-graded-soil-640.webp 640w, /images/services/spray-paint-layout-lines-marking-a-curved-patio-edge-on-bare-graded-soil.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Spray-paint layout lines marking a curved patio edge on bare graded soil in a backyard",
+    "caption": "Example image: spray-paint layout lines marking a curved patio edge on bare graded soil in a backyard."
+   },
+   {
+    "src": "/images/services/completed-courtyard-garden-with-gravel-potted-citrus-and-a-small-water-bowl.webp",
+    "srcset": "/images/services/completed-courtyard-garden-with-gravel-potted-citrus-and-a-small-water-bowl-640.webp 640w, /images/services/completed-courtyard-garden-with-gravel-potted-citrus-and-a-small-water-bowl.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Completed courtyard garden with gravel, potted citrus and a small water bowl beside a stucco wall",
+    "caption": "Example image: completed courtyard garden with gravel, potted citrus and a small water bowl beside a stucco wall."
+   }
+  ],
+  "inline": [
+   {
+    "src": "/images/services/surveying-a-sloped-backyard-with-a-builder-level-on-a-tripod.webp",
+    "srcset": "/images/services/surveying-a-sloped-backyard-with-a-builder-level-on-a-tripod-640.webp 640w, /images/services/surveying-a-sloped-backyard-with-a-builder-level-on-a-tripod.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Surveying a sloped backyard with a builder level on a tripod",
+    "caption": "Example image: surveying a sloped backyard with a builder level on a tripod."
+   },
+   {
+    "src": "/images/services/material-sample-board-with-paver-pieces-gravel-and-stone-swatches-laid.webp",
+    "srcset": "/images/services/material-sample-board-with-paver-pieces-gravel-and-stone-swatches-laid-640.webp 640w, /images/services/material-sample-board-with-paver-pieces-gravel-and-stone-swatches-laid.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Material sample board with paver pieces, gravel and stone swatches laid on a table outdoors",
+    "caption": "Example image: material sample board with paver pieces, gravel and stone swatches laid on a table outdoors."
+   },
+   {
+    "src": "/images/services/stakes-and-string-lines-setting-out-a-future-retaining-wall-on-a-slope.webp",
+    "srcset": "/images/services/stakes-and-string-lines-setting-out-a-future-retaining-wall-on-a-slope-640.webp 640w, /images/services/stakes-and-string-lines-setting-out-a-future-retaining-wall-on-a-slope.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Stakes and string lines setting out a future retaining wall on a slope",
+    "caption": "Example image: stakes and string lines setting out a future retaining wall on a slope."
+   },
+   {
+    "src": "/images/services/mature-drought-tolerant-front-garden-with-layered-planting-heights.webp",
+    "srcset": "/images/services/mature-drought-tolerant-front-garden-with-layered-planting-heights-640.webp 640w, /images/services/mature-drought-tolerant-front-garden-with-layered-planting-heights.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Mature drought-tolerant front garden with layered planting heights and a flagstone path",
+    "caption": "Example image: mature drought-tolerant front garden with layered planting heights and a flagstone path."
+   },
+   {
+    "src": "/images/services/backyard-seen-from-a-second-story-window-showing-patio-planting-beds-and-lawn.webp",
+    "srcset": "/images/services/backyard-seen-from-a-second-story-window-showing-patio-planting-beds-and-lawn-640.webp 640w, /images/services/backyard-seen-from-a-second-story-window-showing-patio-planting-beds-and-lawn.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Backyard seen from a second-story window showing patio, planting beds and lawn layout",
+    "caption": "Example image: backyard seen from a second-story window showing patio, planting beds and lawn layout."
+   }
+  ]
+ },
+ "services/artificial-turf": {
+  "hero": {
+   "src": "/images/services/backyard-with-a-neat-artificial-turf-lawn-bordered-by-pavers-and-planting-beds.webp",
+   "srcset": "/images/services/backyard-with-a-neat-artificial-turf-lawn-bordered-by-pavers-and-planting-beds-640.webp 640w, /images/services/backyard-with-a-neat-artificial-turf-lawn-bordered-by-pavers-and-planting-beds.webp 1280w",
+   "width": 1280,
+   "height": 853,
+   "alt": "Backyard with a neat artificial turf lawn bordered by pavers and planting beds, stucco house, bright overcast light",
+   "caption": "Example image: backyard with a neat artificial turf lawn bordered by pavers and planting beds, stucco house, bright overcast light."
+  },
+  "card": {
+   "src": "/images/services/backyard-with-a-neat-artificial-turf-lawn-bordered-by-pavers-and-planting-beds-640.webp",
+   "srcset": "/images/services/backyard-with-a-neat-artificial-turf-lawn-bordered-by-pavers-and-planting-beds-640.webp 640w, /images/services/backyard-with-a-neat-artificial-turf-lawn-bordered-by-pavers-and-planting-beds.webp 1280w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [
+   {
+    "src": "/images/services/compacted-decomposed-granite-base-graded-smooth-before-artificial-turf-is.webp",
+    "srcset": "/images/services/compacted-decomposed-granite-base-graded-smooth-before-artificial-turf-is-640.webp 640w, /images/services/compacted-decomposed-granite-base-graded-smooth-before-artificial-turf-is.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Compacted decomposed granite base graded smooth before artificial turf is rolled out",
+    "caption": "Example image: compacted decomposed granite base graded smooth before artificial turf is rolled out."
+   },
+   {
+    "src": "/images/services/roll-of-artificial-turf-being-unrolled-across-a-prepared-base-by-a-worker-seen.webp",
+    "srcset": "/images/services/roll-of-artificial-turf-being-unrolled-across-a-prepared-base-by-a-worker-seen-640.webp 640w, /images/services/roll-of-artificial-turf-being-unrolled-across-a-prepared-base-by-a-worker-seen.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Roll of artificial turf being unrolled across a prepared base by a worker seen from behind",
+    "caption": "Example image: roll of artificial turf being unrolled across a prepared base by a worker seen from behind."
+   },
+   {
+    "src": "/images/services/close-view-of-artificial-turf-blades-with-sand-infill-being-brushed.webp",
+    "srcset": "/images/services/close-view-of-artificial-turf-blades-with-sand-infill-being-brushed-640.webp 640w, /images/services/close-view-of-artificial-turf-blades-with-sand-infill-being-brushed.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Close view of artificial turf blades with sand infill being brushed in with a stiff broom",
+    "caption": "Example image: close view of artificial turf blades with sand infill being brushed in with a stiff broom."
+   },
+   {
+    "src": "/images/services/small-putting-green-of-short-artificial-turf-with-a-fringe-of-longer-turf.webp",
+    "srcset": "/images/services/small-putting-green-of-short-artificial-turf-with-a-fringe-of-longer-turf-640.webp 640w, /images/services/small-putting-green-of-short-artificial-turf-with-a-fringe-of-longer-turf.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Small putting green of short artificial turf with a fringe of longer turf in a backyard",
+    "caption": "Example image: small putting green of short artificial turf with a fringe of longer turf in a backyard."
+   }
+  ],
+  "inline": [
+   {
+    "src": "/images/services/seam-between-two-pieces-of-artificial-turf-being-joined-with-seaming-tape.webp",
+    "srcset": "/images/services/seam-between-two-pieces-of-artificial-turf-being-joined-with-seaming-tape-640.webp 640w, /images/services/seam-between-two-pieces-of-artificial-turf-being-joined-with-seaming-tape.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Seam between two pieces of artificial turf being joined with seaming tape",
+    "caption": "Example image: seam between two pieces of artificial turf being joined with seaming tape."
+   },
+   {
+    "src": "/images/services/galvanized-gopher-wire-mesh-laid-over-a-compacted-base-before-turf.webp",
+    "srcset": "/images/services/galvanized-gopher-wire-mesh-laid-over-a-compacted-base-before-turf-640.webp 640w, /images/services/galvanized-gopher-wire-mesh-laid-over-a-compacted-base-before-turf.webp 1024w",
+    "width": 1024,
+    "height": 683,
+    "alt": "Galvanized gopher wire mesh laid over a compacted base before turf installation",
+    "caption": "Example image: galvanized gopher wire mesh laid over a compacted base before turf installation."
+   },
+   {
+    "src": "/images/services/dog-lying-on-artificial-turf-in-a-side-yard-beside-a-wooden-fence.webp",
+    "srcset": "/images/services/dog-lying-on-artificial-turf-in-a-side-yard-beside-a-wooden-fence-640.webp 640w, /images/services/dog-lying-on-artificial-turf-in-a-side-yard-beside-a-wooden-fence.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Dog lying on artificial turf in a side yard beside a wooden fence",
+    "caption": "Example image: dog lying on artificial turf in a side yard beside a wooden fence."
+   },
+   {
+    "src": "/images/services/worn-patchy-natural-lawn-in-a-small-backyard-with-bare-dirt-areas.webp",
+    "srcset": "/images/services/worn-patchy-natural-lawn-in-a-small-backyard-with-bare-dirt-areas-640.webp 640w, /images/services/worn-patchy-natural-lawn-in-a-small-backyard-with-bare-dirt-areas.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Worn patchy natural lawn in a small backyard with bare dirt areas",
+    "caption": "Example “before” image: worn patchy natural lawn in a small backyard with bare dirt areas."
+   },
+   {
+    "src": "/images/services/small-backyard-with-fresh-artificial-turf-a-paver-border-and-potted-plants.webp",
+    "srcset": "/images/services/small-backyard-with-fresh-artificial-turf-a-paver-border-and-potted-plants-640.webp 640w, /images/services/small-backyard-with-fresh-artificial-turf-a-paver-border-and-potted-plants.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Small backyard with fresh artificial turf, a paver border and potted plants",
+    "caption": "Example “after” image: small backyard with fresh artificial turf, a paver border and potted plants."
+   }
+  ]
+ },
+ "services/pavers": {
+  "hero": {
+   "src": "/images/services/interlocking-concrete-paver-patio-in-warm-gray-and-tan-tones-behind-a-stucco.webp",
+   "srcset": "/images/services/interlocking-concrete-paver-patio-in-warm-gray-and-tan-tones-behind-a-stucco-640.webp 640w, /images/services/interlocking-concrete-paver-patio-in-warm-gray-and-tan-tones-behind-a-stucco.webp 1280w",
+   "width": 1280,
+   "height": 853,
+   "alt": "Interlocking concrete paver patio in warm gray and tan tones behind a stucco house, with a table and planting beds at the edges",
+   "caption": "Example image: interlocking concrete paver patio in warm gray and tan tones behind a stucco house, with a table and planting beds at the edges."
+  },
+  "card": {
+   "src": "/images/services/interlocking-concrete-paver-patio-in-warm-gray-and-tan-tones-behind-a-stucco-640.webp",
+   "srcset": "/images/services/interlocking-concrete-paver-patio-in-warm-gray-and-tan-tones-behind-a-stucco-640.webp 640w, /images/services/interlocking-concrete-paver-patio-in-warm-gray-and-tan-tones-behind-a-stucco.webp 1280w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [
+   {
+    "src": "/images/services/worker-seen-from-behind-laying-concrete-pavers-along-a-string-line-on-a-bed.webp",
+    "srcset": "/images/services/worker-seen-from-behind-laying-concrete-pavers-along-a-string-line-on-a-bed-640.webp 640w, /images/services/worker-seen-from-behind-laying-concrete-pavers-along-a-string-line-on-a-bed.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Worker seen from behind laying concrete pavers along a string line on a bed of screeded sand",
+    "caption": "Example image: worker seen from behind laying concrete pavers along a string line on a bed of screeded sand."
+   },
+   {
+    "src": "/images/services/plate-compactor-resting-on-a-compacted-aggregate-base-for-a-paver-driveway.webp",
+    "srcset": "/images/services/plate-compactor-resting-on-a-compacted-aggregate-base-for-a-paver-driveway-640.webp 640w, /images/services/plate-compactor-resting-on-a-compacted-aggregate-base-for-a-paver-driveway.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Plate compactor resting on a compacted aggregate base for a paver driveway",
+    "caption": "Example image: plate compactor resting on a compacted aggregate base for a paver driveway."
+   },
+   {
+    "src": "/images/services/close-view-of-paver-edge-restraint-spiked-into-the-base-along-a-curved-border.webp",
+    "srcset": "/images/services/close-view-of-paver-edge-restraint-spiked-into-the-base-along-a-curved-border-640.webp 640w, /images/services/close-view-of-paver-edge-restraint-spiked-into-the-base-along-a-curved-border.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Close view of paver edge restraint spiked into the base along a curved border",
+    "caption": "Example image: close view of paver edge restraint spiked into the base along a curved border."
+   },
+   {
+    "src": "/images/services/paver-driveway-in-a-herringbone-pattern-leading-to-a-two-car-garage.webp",
+    "srcset": "/images/services/paver-driveway-in-a-herringbone-pattern-leading-to-a-two-car-garage-640.webp 640w, /images/services/paver-driveway-in-a-herringbone-pattern-leading-to-a-two-car-garage.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Paver driveway in a herringbone pattern leading to a two-car garage",
+    "caption": "Example image: paver driveway in a herringbone pattern leading to a two-car garage."
+   }
+  ],
+  "inline": [
+   {
+    "src": "/images/services/polymeric-joint-sand-being-swept-into-paver-joints-with-a-push-broom.webp",
+    "srcset": "/images/services/polymeric-joint-sand-being-swept-into-paver-joints-with-a-push-broom-640.webp 640w, /images/services/polymeric-joint-sand-being-swept-into-paver-joints-with-a-push-broom.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Polymeric joint sand being swept into paver joints with a push broom",
+    "caption": "Example image: polymeric joint sand being swept into paver joints with a push broom."
+   },
+   {
+    "src": "/images/services/wet-saw-cutting-a-concrete-paver-water-spray-visible-operator-hands-only.webp",
+    "srcset": "/images/services/wet-saw-cutting-a-concrete-paver-water-spray-visible-operator-hands-only-640.webp 640w, /images/services/wet-saw-cutting-a-concrete-paver-water-spray-visible-operator-hands-only.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Wet saw cutting a concrete paver, water spray visible, operator hands only",
+    "caption": "Example image: wet saw cutting a concrete paver, water spray visible, operator hands only."
+   },
+   {
+    "src": "/images/services/permeable-pavers-with-wide-gravel-filled-joints-on-a-walkway-after-rain.webp",
+    "srcset": "/images/services/permeable-pavers-with-wide-gravel-filled-joints-on-a-walkway-after-rain-640.webp 640w, /images/services/permeable-pavers-with-wide-gravel-filled-joints-on-a-walkway-after-rain.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Permeable pavers with wide gravel-filled joints on a walkway after rain",
+    "caption": "Example image: permeable pavers with wide gravel-filled joints on a walkway after rain."
+   },
+   {
+    "src": "/images/services/cracked-and-stained-old-concrete-patio-slab-behind-a-house.webp",
+    "srcset": "/images/services/cracked-and-stained-old-concrete-patio-slab-behind-a-house-640.webp 640w, /images/services/cracked-and-stained-old-concrete-patio-slab-behind-a-house.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Cracked and stained old concrete patio slab behind a house",
+    "caption": "Example “before” image: cracked and stained old concrete patio slab behind a house."
+   },
+   {
+    "src": "/images/services/new-paver-patio-with-a-contrasting-border-replacing-an-old-slab-behind-a-house.webp",
+    "srcset": "/images/services/new-paver-patio-with-a-contrasting-border-replacing-an-old-slab-behind-a-house-640.webp 640w, /images/services/new-paver-patio-with-a-contrasting-border-replacing-an-old-slab-behind-a-house.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "New paver patio with a contrasting border replacing an old slab behind a house",
+    "caption": "Example “after” image: new paver patio with a contrasting border replacing an old slab behind a house."
+   }
+  ]
+ },
+ "services/hardscaping": {
+  "hero": {
+   "src": "/images/services/backyard-with-a-broom-finished-concrete-patio-a-low-stucco-seat-wall-and-a-gas.webp",
+   "srcset": "/images/services/backyard-with-a-broom-finished-concrete-patio-a-low-stucco-seat-wall-and-a-gas-640.webp 640w, /images/services/backyard-with-a-broom-finished-concrete-patio-a-low-stucco-seat-wall-and-a-gas.webp 1280w",
+   "width": 1280,
+   "height": 853,
+   "alt": "Backyard with a broom-finished concrete patio, a low stucco seat wall and a gas fire pit, hills in the distance at dusk",
+   "caption": "Example image: backyard with a broom-finished concrete patio, a low stucco seat wall and a gas fire pit, hills in the distance at dusk."
+  },
+  "card": {
+   "src": "/images/services/backyard-with-a-broom-finished-concrete-patio-a-low-stucco-seat-wall-and-a-gas-640.webp",
+   "srcset": "/images/services/backyard-with-a-broom-finished-concrete-patio-a-low-stucco-seat-wall-and-a-gas-640.webp 640w, /images/services/backyard-with-a-broom-finished-concrete-patio-a-low-stucco-seat-wall-and-a-gas.webp 1280w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [
+   {
+    "src": "/images/services/fresh-concrete-patio-slab-being-finished-with-a-broom-by-a-worker-seen.webp",
+    "srcset": "/images/services/fresh-concrete-patio-slab-being-finished-with-a-broom-by-a-worker-seen-640.webp 640w, /images/services/fresh-concrete-patio-slab-being-finished-with-a-broom-by-a-worker-seen.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Fresh concrete patio slab being finished with a broom by a worker seen from behind",
+    "caption": "Example image: fresh concrete patio slab being finished with a broom by a worker seen from behind."
+   },
+   {
+    "src": "/images/services/flagstone-path-with-planted-joints-winding-through-a-garden.webp",
+    "srcset": "/images/services/flagstone-path-with-planted-joints-winding-through-a-garden-640.webp 640w, /images/services/flagstone-path-with-planted-joints-winding-through-a-garden.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Flagstone path with planted joints winding through a garden",
+    "caption": "Example image: flagstone path with planted joints winding through a garden."
+   },
+   {
+    "src": "/images/services/stabilized-decomposed-granite-patio-with-steel-edging-and-two-chairs.webp",
+    "srcset": "/images/services/stabilized-decomposed-granite-patio-with-steel-edging-and-two-chairs-640.webp 640w, /images/services/stabilized-decomposed-granite-patio-with-steel-edging-and-two-chairs.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Stabilized decomposed granite patio with steel edging and two chairs",
+    "caption": "Example image: stabilized decomposed granite patio with steel edging and two chairs."
+   },
+   {
+    "src": "/images/services/wooden-pergola-casting-striped-shade-over-an-outdoor-dining-area.webp",
+    "srcset": "/images/services/wooden-pergola-casting-striped-shade-over-an-outdoor-dining-area-640.webp 640w, /images/services/wooden-pergola-casting-striped-shade-over-an-outdoor-dining-area.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Wooden pergola casting striped shade over an outdoor dining area",
+    "caption": "Example image: wooden pergola casting striped shade over an outdoor dining area."
+   }
+  ],
+  "inline": [
+   {
+    "src": "/images/services/wooden-concrete-forms-and-rebar-grid-set-up-for-a-patio-pour.webp",
+    "srcset": "/images/services/wooden-concrete-forms-and-rebar-grid-set-up-for-a-patio-pour-640.webp 640w, /images/services/wooden-concrete-forms-and-rebar-grid-set-up-for-a-patio-pour.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Wooden concrete forms and rebar grid set up for a patio pour",
+    "caption": "Example image: wooden concrete forms and rebar grid set up for a patio pour."
+   },
+   {
+    "src": "/images/services/built-in-outdoor-kitchen-counter-with-a-grill-and-stucco-base-under.webp",
+    "srcset": "/images/services/built-in-outdoor-kitchen-counter-with-a-grill-and-stucco-base-under-640.webp 640w, /images/services/built-in-outdoor-kitchen-counter-with-a-grill-and-stucco-base-under.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Built-in outdoor kitchen counter with a grill and stucco base under construction",
+    "caption": "Example image: built-in outdoor kitchen counter with a grill and stucco base under construction."
+   },
+   {
+    "src": "/images/services/wide-concrete-garden-steps-with-stone-treads-climbing-a-short-slope.webp",
+    "srcset": "/images/services/wide-concrete-garden-steps-with-stone-treads-climbing-a-short-slope-640.webp 640w, /images/services/wide-concrete-garden-steps-with-stone-treads-climbing-a-short-slope.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Wide concrete garden steps with stone treads climbing a short slope",
+    "caption": "Example image: wide concrete garden steps with stone treads climbing a short slope."
+   },
+   {
+    "src": "/images/services/close-view-of-stamped-concrete-texture-with-a-slate-pattern.webp",
+    "srcset": "/images/services/close-view-of-stamped-concrete-texture-with-a-slate-pattern-640.webp 640w, /images/services/close-view-of-stamped-concrete-texture-with-a-slate-pattern.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Close view of stamped concrete texture with a slate pattern",
+    "caption": "Example image: close view of stamped concrete texture with a slate pattern."
+   },
+   {
+    "src": "/images/services/low-masonry-seat-wall-with-a-stone-cap-curving-around-a-patio.webp",
+    "srcset": "/images/services/low-masonry-seat-wall-with-a-stone-cap-curving-around-a-patio-640.webp 640w, /images/services/low-masonry-seat-wall-with-a-stone-cap-curving-around-a-patio.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Low masonry seat wall with a stone cap curving around a patio",
+    "caption": "Example image: low masonry seat wall with a stone cap curving around a patio."
+   }
+  ]
+ },
+ "services/retaining-walls": {
+  "hero": {
+   "src": "/images/services/terraced-backyard-slope-held-by-two-tan-segmental-block-retaining-walls.webp",
+   "srcset": "/images/services/terraced-backyard-slope-held-by-two-tan-segmental-block-retaining-walls-640.webp 640w, /images/services/terraced-backyard-slope-held-by-two-tan-segmental-block-retaining-walls.webp 1024w",
+   "width": 1024,
+   "height": 683,
+   "alt": "Terraced backyard slope held by two tan segmental block retaining walls with planting on each level",
+   "caption": "Example image: terraced backyard slope held by two tan segmental block retaining walls with planting on each level."
+  },
+  "card": {
+   "src": "/images/services/terraced-backyard-slope-held-by-two-tan-segmental-block-retaining-walls-640.webp",
+   "srcset": "/images/services/terraced-backyard-slope-held-by-two-tan-segmental-block-retaining-walls-640.webp 640w, /images/services/terraced-backyard-slope-held-by-two-tan-segmental-block-retaining-walls.webp 1024w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [
+   {
+    "src": "/images/services/first-course-of-segmental-retaining-wall-blocks-set-level-on-a-compacted.webp",
+    "srcset": "/images/services/first-course-of-segmental-retaining-wall-blocks-set-level-on-a-compacted-640.webp 640w, /images/services/first-course-of-segmental-retaining-wall-blocks-set-level-on-a-compacted.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "First course of segmental retaining wall blocks set level on a compacted gravel footing",
+    "caption": "Example image: first course of segmental retaining wall blocks set level on a compacted gravel footing."
+   },
+   {
+    "src": "/images/services/perforated-drain-pipe-and-clean-drain-rock-placed-behind-a-block-wall-under.webp",
+    "srcset": "/images/services/perforated-drain-pipe-and-clean-drain-rock-placed-behind-a-block-wall-under-640.webp 640w, /images/services/perforated-drain-pipe-and-clean-drain-rock-placed-behind-a-block-wall-under.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Perforated drain pipe and clean drain rock placed behind a block wall under construction",
+    "caption": "Example image: perforated drain pipe and clean drain rock placed behind a block wall under construction."
+   },
+   {
+    "src": "/images/services/geogrid-reinforcement-fabric-laid-between-courses-of-a-retaining-wall.webp",
+    "srcset": "/images/services/geogrid-reinforcement-fabric-laid-between-courses-of-a-retaining-wall-640.webp 640w, /images/services/geogrid-reinforcement-fabric-laid-between-courses-of-a-retaining-wall.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Geogrid reinforcement fabric laid between courses of a retaining wall and pulled back into the soil",
+    "caption": "Example image: geogrid reinforcement fabric laid between courses of a retaining wall and pulled back into the soil."
+   },
+   {
+    "src": "/images/services/finished-curved-retaining-wall-with-cap-blocks-and-a-planted-bed-above.webp",
+    "srcset": "/images/services/finished-curved-retaining-wall-with-cap-blocks-and-a-planted-bed-above-640.webp 640w, /images/services/finished-curved-retaining-wall-with-cap-blocks-and-a-planted-bed-above.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Finished curved retaining wall with cap blocks and a planted bed above",
+    "caption": "Example image: finished curved retaining wall with cap blocks and a planted bed above."
+   }
+  ],
+  "inline": [
+   {
+    "src": "/images/services/concrete-masonry-unit-wall-with-vertical-rebar-being-built-on-a-concrete.webp",
+    "srcset": "/images/services/concrete-masonry-unit-wall-with-vertical-rebar-being-built-on-a-concrete-640.webp 640w, /images/services/concrete-masonry-unit-wall-with-vertical-rebar-being-built-on-a-concrete.webp 1280w",
+    "width": 1280,
+    "height": 854,
+    "alt": "Concrete masonry unit wall with vertical rebar being built on a concrete footing",
+    "caption": "Example image: concrete masonry unit wall with vertical rebar being built on a concrete footing."
+   },
+   {
+    "src": "/images/services/old-leaning-timber-retaining-wall-bowing-outward-on-a-slope.webp",
+    "srcset": "/images/services/old-leaning-timber-retaining-wall-bowing-outward-on-a-slope-640.webp 640w, /images/services/old-leaning-timber-retaining-wall-bowing-outward-on-a-slope.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Old leaning timber retaining wall bowing outward on a slope",
+    "caption": "Example image: old leaning timber retaining wall bowing outward on a slope."
+   },
+   {
+    "src": "/images/services/boulder-retaining-wall-of-large-natural-stones-stacked-against-a-hillside.webp",
+    "srcset": "/images/services/boulder-retaining-wall-of-large-natural-stones-stacked-against-a-hillside-640.webp 640w, /images/services/boulder-retaining-wall-of-large-natural-stones-stacked-against-a-hillside.webp 960w",
+    "width": 960,
+    "height": 640,
+    "alt": "Boulder retaining wall of large natural stones stacked against a hillside",
+    "caption": "Example image: boulder retaining wall of large natural stones stacked against a hillside."
+   },
+   {
+    "src": "/images/services/weep-holes-and-drain-outlets-at-the-base-of-a-stucco-faced-retaining-wall.webp",
+    "srcset": "/images/services/weep-holes-and-drain-outlets-at-the-base-of-a-stucco-faced-retaining-wall-640.webp 640w, /images/services/weep-holes-and-drain-outlets-at-the-base-of-a-stucco-faced-retaining-wall.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Weep holes and drain outlets at the base of a stucco-faced retaining wall",
+    "caption": "Example image: weep holes and drain outlets at the base of a stucco-faced retaining wall."
+   },
+   {
+    "src": "/images/services/hand-level-resting-on-a-course-of-wall-blocks-during-construction.webp",
+    "srcset": "/images/services/hand-level-resting-on-a-course-of-wall-blocks-during-construction-640.webp 640w, /images/services/hand-level-resting-on-a-course-of-wall-blocks-during-construction.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Hand level resting on a course of wall blocks during construction",
+    "caption": "Example image: hand level resting on a course of wall blocks during construction."
+   }
+  ]
+ },
+ "services/sprinkler-repair": {
+  "hero": {
+   "src": "/images/services/irrigation-technician-kneeling-at-an-open-green-valve-box-in-a-lawn-seen.webp",
+   "srcset": "/images/services/irrigation-technician-kneeling-at-an-open-green-valve-box-in-a-lawn-seen-640.webp 640w, /images/services/irrigation-technician-kneeling-at-an-open-green-valve-box-in-a-lawn-seen.webp 1280w",
+   "width": 1280,
+   "height": 853,
+   "alt": "Irrigation technician kneeling at an open green valve box in a lawn, seen from behind, tools laid out on the grass",
+   "caption": "Example image: irrigation technician kneeling at an open green valve box in a lawn, seen from behind, tools laid out on the grass."
+  },
+  "card": {
+   "src": "/images/services/irrigation-technician-kneeling-at-an-open-green-valve-box-in-a-lawn-seen-640.webp",
+   "srcset": "/images/services/irrigation-technician-kneeling-at-an-open-green-valve-box-in-a-lawn-seen-640.webp 640w, /images/services/irrigation-technician-kneeling-at-an-open-green-valve-box-in-a-lawn-seen.webp 1280w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [
+   {
+    "src": "/images/services/broken-pop-up-sprinkler-head-spraying-water-sideways-at-the-edge-of-a-lawn.webp",
+    "srcset": "/images/services/broken-pop-up-sprinkler-head-spraying-water-sideways-at-the-edge-of-a-lawn-640.webp 640w, /images/services/broken-pop-up-sprinkler-head-spraying-water-sideways-at-the-edge-of-a-lawn.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Broken pop-up sprinkler head spraying water sideways at the edge of a lawn",
+    "caption": "Example image: broken pop-up sprinkler head spraying water sideways at the edge of a lawn."
+   },
+   {
+    "src": "/images/services/open-irrigation-valve-box-showing-three-valves-with-wire-connectors.webp",
+    "srcset": "/images/services/open-irrigation-valve-box-showing-three-valves-with-wire-connectors-640.webp 640w, /images/services/open-irrigation-valve-box-showing-three-valves-with-wire-connectors.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Open irrigation valve box showing three valves with wire connectors",
+    "caption": "Example image: open irrigation valve box showing three valves with wire connectors."
+   },
+   {
+    "src": "/images/services/hands-replacing-a-pop-up-spray-head-with-a-new-rotating-nozzle.webp",
+    "srcset": "/images/services/hands-replacing-a-pop-up-spray-head-with-a-new-rotating-nozzle-640.webp 640w, /images/services/hands-replacing-a-pop-up-spray-head-with-a-new-rotating-nozzle.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Hands replacing a pop-up spray head with a new rotating nozzle",
+    "caption": "Example image: hands replacing a pop-up spray head with a new rotating nozzle."
+   },
+   {
+    "src": "/images/services/weather-based-irrigation-controller-mounted-on-a-garage-wall-with-its-door.webp",
+    "srcset": "/images/services/weather-based-irrigation-controller-mounted-on-a-garage-wall-with-its-door-640.webp 640w, /images/services/weather-based-irrigation-controller-mounted-on-a-garage-wall-with-its-door.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Weather-based irrigation controller mounted on a garage wall with its door open, screen without readable text",
+    "caption": "Example image: weather-based irrigation controller mounted on a garage wall with its door open, screen without readable text."
+   }
+  ],
+  "inline": [
+   {
+    "src": "/images/services/cracked-white-pvc-irrigation-pipe-exposed-in-a-trench.webp",
+    "srcset": "/images/services/cracked-white-pvc-irrigation-pipe-exposed-in-a-trench-640.webp 640w, /images/services/cracked-white-pvc-irrigation-pipe-exposed-in-a-trench.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Cracked white PVC irrigation pipe exposed in a trench",
+    "caption": "Example image: cracked white PVC irrigation pipe exposed in a trench."
+   },
+   {
+    "src": "/images/services/drip-irrigation-pressure-regulator-and-filter-assembly-attached-to-a-valve.webp",
+    "srcset": "/images/services/drip-irrigation-pressure-regulator-and-filter-assembly-attached-to-a-valve-640.webp 640w, /images/services/drip-irrigation-pressure-regulator-and-filter-assembly-attached-to-a-valve.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Drip irrigation pressure regulator and filter assembly attached to a valve",
+    "caption": "Example image: drip irrigation pressure regulator and filter assembly attached to a valve."
+   },
+   {
+    "src": "/images/services/backflow-preventer-assembly-of-brass-and-copper-beside-a-house-wall.webp",
+    "srcset": "/images/services/backflow-preventer-assembly-of-brass-and-copper-beside-a-house-wall-640.webp 640w, /images/services/backflow-preventer-assembly-of-brass-and-copper-beside-a-house-wall.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Backflow preventer assembly of brass and copper beside a house wall",
+    "caption": "Example image: backflow preventer assembly of brass and copper beside a house wall."
+   },
+   {
+    "src": "/images/services/overspray-from-a-sprinkler-wetting-a-sidewalk-and-running-to-the-gutter.webp",
+    "srcset": "/images/services/overspray-from-a-sprinkler-wetting-a-sidewalk-and-running-to-the-gutter-640.webp 640w, /images/services/overspray-from-a-sprinkler-wetting-a-sidewalk-and-running-to-the-gutter.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Overspray from a sprinkler wetting a sidewalk and running to the gutter",
+    "caption": "Example image: overspray from a sprinkler wetting a sidewalk and running to the gutter."
+   },
+   {
+    "src": "/images/services/multimeter-probes-testing-a-sprinkler-valve-solenoid-wire.webp",
+    "srcset": "/images/services/multimeter-probes-testing-a-sprinkler-valve-solenoid-wire-640.webp 640w, /images/services/multimeter-probes-testing-a-sprinkler-valve-solenoid-wire.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Multimeter probes testing a sprinkler valve solenoid wire",
+    "caption": "Example image: multimeter probes testing a sprinkler valve solenoid wire."
+   }
+  ]
+ },
+ "services/sod-installation": {
+  "hero": {
+   "src": "/images/services/freshly-laid-sod-lawn-with-visible-seams-in-a-front-yard-rolls-of-sod-stacked.webp",
+   "srcset": "/images/services/freshly-laid-sod-lawn-with-visible-seams-in-a-front-yard-rolls-of-sod-stacked-640.webp 640w, /images/services/freshly-laid-sod-lawn-with-visible-seams-in-a-front-yard-rolls-of-sod-stacked.webp 1280w",
+   "width": 1280,
+   "height": 853,
+   "alt": "Freshly laid sod lawn with visible seams in a front yard, rolls of sod stacked on a pallet at the curb",
+   "caption": "Example image: freshly laid sod lawn with visible seams in a front yard, rolls of sod stacked on a pallet at the curb."
+  },
+  "card": {
+   "src": "/images/services/freshly-laid-sod-lawn-with-visible-seams-in-a-front-yard-rolls-of-sod-stacked-640.webp",
+   "srcset": "/images/services/freshly-laid-sod-lawn-with-visible-seams-in-a-front-yard-rolls-of-sod-stacked-640.webp 640w, /images/services/freshly-laid-sod-lawn-with-visible-seams-in-a-front-yard-rolls-of-sod-stacked.webp 1280w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [
+   {
+    "src": "/images/services/worker-seen-from-behind-unrolling-a-strip-of-sod-onto-raked-soil.webp",
+    "srcset": "/images/services/worker-seen-from-behind-unrolling-a-strip-of-sod-onto-raked-soil-640.webp 640w, /images/services/worker-seen-from-behind-unrolling-a-strip-of-sod-onto-raked-soil.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Worker seen from behind unrolling a strip of sod onto raked soil",
+    "caption": "Example image: worker seen from behind unrolling a strip of sod onto raked soil."
+   },
+   {
+    "src": "/images/services/bare-front-yard-soil-graded-and-raked-smooth-ready-for-sod.webp",
+    "srcset": "/images/services/bare-front-yard-soil-graded-and-raked-smooth-ready-for-sod-640.webp 640w, /images/services/bare-front-yard-soil-graded-and-raked-smooth-ready-for-sod.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Bare front yard soil graded and raked smooth, ready for sod",
+    "caption": "Example image: bare front yard soil graded and raked smooth, ready for sod."
+   },
+   {
+    "src": "/images/services/pallet-of-rolled-sod-delivered-on-a-driveway.webp",
+    "srcset": "/images/services/pallet-of-rolled-sod-delivered-on-a-driveway-640.webp 640w, /images/services/pallet-of-rolled-sod-delivered-on-a-driveway.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Pallet of rolled sod delivered on a driveway",
+    "caption": "Example image: pallet of rolled sod delivered on a driveway."
+   },
+   {
+    "src": "/images/services/water-filled-lawn-roller-pressing-new-sod.webp",
+    "srcset": "/images/services/water-filled-lawn-roller-pressing-new-sod-640.webp 640w, /images/services/water-filled-lawn-roller-pressing-new-sod.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Water-filled lawn roller pressing new sod",
+    "caption": "Example image: water-filled lawn roller pressing new sod."
+   }
+  ],
+  "inline": [
+   {
+    "src": "/images/services/close-view-of-staggered-sod-seams-butted-tightly-together.webp",
+    "srcset": "/images/services/close-view-of-staggered-sod-seams-butted-tightly-together-640.webp 640w, /images/services/close-view-of-staggered-sod-seams-butted-tightly-together.webp 960w",
+    "width": 960,
+    "height": 640,
+    "alt": "Close view of staggered sod seams butted tightly together",
+    "caption": "Example image: close view of staggered sod seams butted tightly together."
+   },
+   {
+    "src": "/images/services/rototiller-mixing-compost-into-soil-before-lawn-installation.webp",
+    "srcset": "/images/services/rototiller-mixing-compost-into-soil-before-lawn-installation-640.webp 640w, /images/services/rototiller-mixing-compost-into-soil-before-lawn-installation.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Rototiller mixing compost into soil before lawn installation",
+    "caption": "Example image: rototiller mixing compost into soil before lawn installation."
+   },
+   {
+    "src": "/images/services/sprinklers-watering-a-newly-laid-sod-lawn-in-early-morning.webp",
+    "srcset": "/images/services/sprinklers-watering-a-newly-laid-sod-lawn-in-early-morning-640.webp 640w, /images/services/sprinklers-watering-a-newly-laid-sod-lawn-in-early-morning.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Sprinklers watering a newly laid sod lawn in early morning",
+    "caption": "Example image: sprinklers watering a newly laid sod lawn in early morning."
+   },
+   {
+    "src": "/images/services/weedy-bare-dirt-backyard-with-a-few-tufts-of-dead-grass.webp",
+    "srcset": "/images/services/weedy-bare-dirt-backyard-with-a-few-tufts-of-dead-grass-640.webp 640w, /images/services/weedy-bare-dirt-backyard-with-a-few-tufts-of-dead-grass.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Weedy bare-dirt backyard with a few tufts of dead grass",
+    "caption": "Example “before” image: weedy bare-dirt backyard with a few tufts of dead grass."
+   },
+   {
+    "src": "/images/services/even-green-new-lawn-in-a-backyard-bordered-by-a-concrete-mow-strip.webp",
+    "srcset": "/images/services/even-green-new-lawn-in-a-backyard-bordered-by-a-concrete-mow-strip-640.webp 640w, /images/services/even-green-new-lawn-in-a-backyard-bordered-by-a-concrete-mow-strip.webp 1024w",
+    "width": 1024,
+    "height": 683,
+    "alt": "Even green new lawn in a backyard bordered by a concrete mow strip",
+    "caption": "Example “after” image: even green new lawn in a backyard bordered by a concrete mow strip."
+   }
+  ]
+ },
+ "services/gardening": {
+  "hero": {
+   "src": "/images/services/gardener-seen-from-behind-pruning-a-hedge-with-hand-shears-in-a-tidy-front.webp",
+   "srcset": "/images/services/gardener-seen-from-behind-pruning-a-hedge-with-hand-shears-in-a-tidy-front-640.webp 640w, /images/services/gardener-seen-from-behind-pruning-a-hedge-with-hand-shears-in-a-tidy-front.webp 1152w",
+   "width": 1152,
+   "height": 768,
+   "alt": "Gardener seen from behind pruning a hedge with hand shears in a tidy front garden, a wheelbarrow nearby",
+   "caption": "Example image: gardener seen from behind pruning a hedge with hand shears in a tidy front garden, a wheelbarrow nearby."
+  },
+  "card": {
+   "src": "/images/services/gardener-seen-from-behind-pruning-a-hedge-with-hand-shears-in-a-tidy-front-640.webp",
+   "srcset": "/images/services/gardener-seen-from-behind-pruning-a-hedge-with-hand-shears-in-a-tidy-front-640.webp 640w, /images/services/gardener-seen-from-behind-pruning-a-hedge-with-hand-shears-in-a-tidy-front.webp 1152w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [
+   {
+    "src": "/images/services/battery-powered-lawn-mower-cutting-a-small-front-lawn-operator.webp",
+    "srcset": "/images/services/battery-powered-lawn-mower-cutting-a-small-front-lawn-operator-640.webp 640w, /images/services/battery-powered-lawn-mower-cutting-a-small-front-lawn-operator.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Battery-powered lawn mower cutting a small front lawn, operator from behind",
+    "caption": "Example image: battery-powered lawn mower cutting a small front lawn, operator from behind."
+   },
+   {
+    "src": "/images/services/gloved-hands-pulling-weeds-from-a-mulched-planting-bed.webp",
+    "srcset": "/images/services/gloved-hands-pulling-weeds-from-a-mulched-planting-bed-640.webp 640w, /images/services/gloved-hands-pulling-weeds-from-a-mulched-planting-bed.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Gloved hands pulling weeds from a mulched planting bed",
+    "caption": "Example image: gloved hands pulling weeds from a mulched planting bed."
+   },
+   {
+    "src": "/images/services/freshly-edged-lawn-border-along-a-concrete-walkway.webp",
+    "srcset": "/images/services/freshly-edged-lawn-border-along-a-concrete-walkway-640.webp 640w, /images/services/freshly-edged-lawn-border-along-a-concrete-walkway.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Freshly edged lawn border along a concrete walkway",
+    "caption": "Example image: freshly edged lawn border along a concrete walkway."
+   },
+   {
+    "src": "/images/services/green-waste-bin-filled-with-clippings-beside-garden-tools-on-a-driveway.webp",
+    "srcset": "/images/services/green-waste-bin-filled-with-clippings-beside-garden-tools-on-a-driveway-640.webp 640w, /images/services/green-waste-bin-filled-with-clippings-beside-garden-tools-on-a-driveway.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Green waste bin filled with clippings beside garden tools on a driveway",
+    "caption": "Example image: green waste bin filled with clippings beside garden tools on a driveway."
+   }
+  ],
+  "inline": [
+   {
+    "src": "/images/services/hand-adjusting-a-drip-emitter-at-the-base-of-a-shrub.webp",
+    "srcset": "/images/services/hand-adjusting-a-drip-emitter-at-the-base-of-a-shrub-640.webp 640w, /images/services/hand-adjusting-a-drip-emitter-at-the-base-of-a-shrub.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Hand adjusting a drip emitter at the base of a shrub",
+    "caption": "Example image: hand adjusting a drip emitter at the base of a shrub."
+   },
+   {
+    "src": "/images/services/rose-bush-being-pruned-with-bypass-pruners-close-view.webp",
+    "srcset": "/images/services/rose-bush-being-pruned-with-bypass-pruners-close-view-640.webp 640w, /images/services/rose-bush-being-pruned-with-bypass-pruners-close-view.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Rose bush being pruned with bypass pruners, close view",
+    "caption": "Example image: rose bush being pruned with bypass pruners, close view."
+   },
+   {
+    "src": "/images/services/fresh-bark-mulch-being-spread-around-shrubs-with-a-rake.webp",
+    "srcset": "/images/services/fresh-bark-mulch-being-spread-around-shrubs-with-a-rake-640.webp 640w, /images/services/fresh-bark-mulch-being-spread-around-shrubs-with-a-rake.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Fresh bark mulch being spread around shrubs with a rake",
+    "caption": "Example image: fresh bark mulch being spread around shrubs with a rake."
+   },
+   {
+    "src": "/images/services/battery-leaf-blower-clearing-a-patio-operator-seen.webp",
+    "srcset": "/images/services/battery-leaf-blower-clearing-a-patio-operator-seen-640.webp 640w, /images/services/battery-leaf-blower-clearing-a-patio-operator-seen.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Battery leaf blower clearing a patio, operator seen from behind",
+    "caption": "Example image: battery leaf blower clearing a patio, operator seen from behind."
+   },
+   {
+    "src": "/images/services/neatly-maintained-side-yard-with-gravel-stepping-stones-and-trimmed-shrubs.webp",
+    "srcset": "/images/services/neatly-maintained-side-yard-with-gravel-stepping-stones-and-trimmed-shrubs-640.webp 640w, /images/services/neatly-maintained-side-yard-with-gravel-stepping-stones-and-trimmed-shrubs.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Neatly maintained side yard with gravel, stepping stones and trimmed shrubs",
+    "caption": "Example image: neatly maintained side yard with gravel, stepping stones and trimmed shrubs."
+   }
+  ]
+ },
+ "services/drought-tolerant": {
+  "hero": {
+   "src": "/images/services/mature-drought-tolerant-front-garden-with-agaves-sages-ornamental-grasses.webp",
+   "srcset": "/images/services/mature-drought-tolerant-front-garden-with-agaves-sages-ornamental-grasses-640.webp 640w, /images/services/mature-drought-tolerant-front-garden-with-agaves-sages-ornamental-grasses.webp 1152w",
+   "width": 1152,
+   "height": 768,
+   "alt": "Mature drought-tolerant front garden with agaves, sages, ornamental grasses and gravel mulch in front of a Spanish-style house",
+   "caption": "Example image: mature drought-tolerant front garden with agaves, sages, ornamental grasses and gravel mulch in front of a Spanish-style house."
+  },
+  "card": {
+   "src": "/images/services/mature-drought-tolerant-front-garden-with-agaves-sages-ornamental-grasses-640.webp",
+   "srcset": "/images/services/mature-drought-tolerant-front-garden-with-agaves-sages-ornamental-grasses-640.webp 640w, /images/services/mature-drought-tolerant-front-garden-with-agaves-sages-ornamental-grasses.webp 1152w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [
+   {
+    "src": "/images/services/dry-creek-bed-of-rounded-river-rock-crossing-a-planted-front-yard.webp",
+    "srcset": "/images/services/dry-creek-bed-of-rounded-river-rock-crossing-a-planted-front-yard-640.webp 640w, /images/services/dry-creek-bed-of-rounded-river-rock-crossing-a-planted-front-yard.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Dry creek bed of rounded river rock crossing a planted front yard",
+    "caption": "Example image: dry creek bed of rounded river rock crossing a planted front yard."
+   },
+   {
+    "src": "/images/services/cluster-of-succulents-including-aeonium-and-aloe-with-gravel-mulch.webp",
+    "srcset": "/images/services/cluster-of-succulents-including-aeonium-and-aloe-with-gravel-mulch-640.webp 640w, /images/services/cluster-of-succulents-including-aeonium-and-aloe-with-gravel-mulch.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Cluster of succulents including aeonium and aloe with gravel mulch",
+    "caption": "Example image: cluster of succulents including aeonium and aloe with gravel mulch."
+   },
+   {
+    "src": "/images/services/drip-irrigation-line-with-emitters-running-to-newly-planted-lavender.webp",
+    "srcset": "/images/services/drip-irrigation-line-with-emitters-running-to-newly-planted-lavender-640.webp 640w, /images/services/drip-irrigation-line-with-emitters-running-to-newly-planted-lavender.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Drip irrigation line with emitters running to newly planted lavender",
+    "caption": "Example image: drip irrigation line with emitters running to newly planted lavender."
+   },
+   {
+    "src": "/images/services/flowering-cleveland-sage-and-california-buckwheat-beside-a-decomposed-granite.webp",
+    "srcset": "/images/services/flowering-cleveland-sage-and-california-buckwheat-beside-a-decomposed-granite-640.webp 640w, /images/services/flowering-cleveland-sage-and-california-buckwheat-beside-a-decomposed-granite.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Flowering Cleveland sage and California buckwheat beside a decomposed granite path",
+    "caption": "Example image: flowering Cleveland sage and California buckwheat beside a decomposed granite path."
+   }
+  ],
+  "inline": [
+   {
+    "src": "/images/services/three-inch-layer-of-shredded-bark-mulch-around-a-young-shrub-with-a-ruler-free.webp",
+    "srcset": "/images/services/three-inch-layer-of-shredded-bark-mulch-around-a-young-shrub-with-a-ruler-free-640.webp 640w, /images/services/three-inch-layer-of-shredded-bark-mulch-around-a-young-shrub-with-a-ruler-free.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Three-inch layer of shredded bark mulch around a young shrub with a ruler-free natural view",
+    "caption": "Example image: three-inch layer of shredded bark mulch around a young shrub with a ruler-free natural view."
+   },
+   {
+    "src": "/images/services/shallow-planted-swale-that-collects-rainwater-at-the-low-point-of-a-yard.webp",
+    "srcset": "/images/services/shallow-planted-swale-that-collects-rainwater-at-the-low-point-of-a-yard-640.webp 640w, /images/services/shallow-planted-swale-that-collects-rainwater-at-the-low-point-of-a-yard.webp 1024w",
+    "width": 1024,
+    "height": 683,
+    "alt": "Shallow planted swale that collects rainwater at the low point of a yard",
+    "caption": "Example image: shallow planted swale that collects rainwater at the low point of a yard."
+   },
+   {
+    "src": "/images/services/kangaroo-paw-and-lavender-in-bloom-against-a-stucco-wall.webp",
+    "srcset": "/images/services/kangaroo-paw-and-lavender-in-bloom-against-a-stucco-wall-640.webp 640w, /images/services/kangaroo-paw-and-lavender-in-bloom-against-a-stucco-wall.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Kangaroo paw and lavender in bloom against a stucco wall",
+    "caption": "Example image: kangaroo paw and lavender in bloom against a stucco wall."
+   },
+   {
+    "src": "/images/services/brown-dormant-lawn-in-a-front-yard-during-summer.webp",
+    "srcset": "/images/services/brown-dormant-lawn-in-a-front-yard-during-summer-640.webp 640w, /images/services/brown-dormant-lawn-in-a-front-yard-during-summer.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Brown dormant lawn in a front yard during summer",
+    "caption": "Example “before” image: brown dormant lawn in a front yard during summer."
+   },
+   {
+    "src": "/images/services/front-yard-converted-to-low-water-planting-with-boulders-gravel-and-flowering.webp",
+    "srcset": "/images/services/front-yard-converted-to-low-water-planting-with-boulders-gravel-and-flowering-640.webp 640w, /images/services/front-yard-converted-to-low-water-planting-with-boulders-gravel-and-flowering.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Front yard converted to low-water planting with boulders, gravel and flowering perennials",
+    "caption": "Example “after” image: front yard converted to low-water planting with boulders, gravel and flowering perennials."
+   }
+  ]
+ },
+ "services/turf-removal": {
+  "hero": {
+   "src": "/images/services/sod-cutter-machine-slicing-strips-of-old-lawn-in-a-front-yard-rolled-strips.webp",
+   "srcset": "/images/services/sod-cutter-machine-slicing-strips-of-old-lawn-in-a-front-yard-rolled-strips-640.webp 640w, /images/services/sod-cutter-machine-slicing-strips-of-old-lawn-in-a-front-yard-rolled-strips.webp 1280w",
+   "width": 1280,
+   "height": 853,
+   "alt": "Sod cutter machine slicing strips of old lawn in a front yard, rolled strips of turf piled nearby",
+   "caption": "Example image: sod cutter machine slicing strips of old lawn in a front yard, rolled strips of turf piled nearby."
+  },
+  "card": {
+   "src": "/images/services/sod-cutter-machine-slicing-strips-of-old-lawn-in-a-front-yard-rolled-strips-640.webp",
+   "srcset": "/images/services/sod-cutter-machine-slicing-strips-of-old-lawn-in-a-front-yard-rolled-strips-640.webp 640w, /images/services/sod-cutter-machine-slicing-strips-of-old-lawn-in-a-front-yard-rolled-strips.webp 1280w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [
+   {
+    "src": "/images/services/cardboard-sheet-mulching-covered-with-wood-chips-over-a-former-lawn.webp",
+    "srcset": "/images/services/cardboard-sheet-mulching-covered-with-wood-chips-over-a-former-lawn-640.webp 640w, /images/services/cardboard-sheet-mulching-covered-with-wood-chips-over-a-former-lawn.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Cardboard sheet mulching covered with wood chips over a former lawn",
+    "caption": "Example image: cardboard sheet mulching covered with wood chips over a former lawn."
+   },
+   {
+    "src": "/images/services/bare-soil-front-yard-after-lawn-removal-with-capped-sprinkler-risers.webp",
+    "srcset": "/images/services/bare-soil-front-yard-after-lawn-removal-with-capped-sprinkler-risers-640.webp 640w, /images/services/bare-soil-front-yard-after-lawn-removal-with-capped-sprinkler-risers.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Bare soil front yard after lawn removal with capped sprinkler risers",
+    "caption": "Example image: bare soil front yard after lawn removal with capped sprinkler risers."
+   }
+  ],
+  "inline": []
+ },
+ "services/zone-0-landscaping": {
+  "hero": {
+   "src": "/images/services/five-foot-band-of-gravel-and-concrete-pavers-against-a-house-wall-with-plants.webp",
+   "srcset": "/images/services/five-foot-band-of-gravel-and-concrete-pavers-against-a-house-wall-with-plants-640.webp 640w, /images/services/five-foot-band-of-gravel-and-concrete-pavers-against-a-house-wall-with-plants.webp 1280w",
+   "width": 1280,
+   "height": 853,
+   "alt": "Five-foot band of gravel and concrete pavers against a house wall with plants kept beyond it, hillside brush in the distance",
+   "caption": "Example image: five-foot band of gravel and concrete pavers against a house wall with plants kept beyond it, hillside brush in the distance."
+  },
+  "card": {
+   "src": "/images/services/five-foot-band-of-gravel-and-concrete-pavers-against-a-house-wall-with-plants-640.webp",
+   "srcset": "/images/services/five-foot-band-of-gravel-and-concrete-pavers-against-a-house-wall-with-plants-640.webp 640w, /images/services/five-foot-band-of-gravel-and-concrete-pavers-against-a-house-wall-with-plants.webp 1280w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [
+   {
+    "src": "/images/services/wood-mulch-being-raked-away-from-the-base-of-a-stucco-house-wall.webp",
+    "srcset": "/images/services/wood-mulch-being-raked-away-from-the-base-of-a-stucco-house-wall-640.webp 640w, /images/services/wood-mulch-being-raked-away-from-the-base-of-a-stucco-house-wall.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Wood mulch being raked away from the base of a stucco house wall",
+    "caption": "Example image: wood mulch being raked away from the base of a stucco house wall."
+   },
+   {
+    "src": "/images/services/metal-gate-and-noncombustible-fence-section-where-a-wooden-fence-meets-a-house.webp",
+    "srcset": "/images/services/metal-gate-and-noncombustible-fence-section-where-a-wooden-fence-meets-a-house-640.webp 640w, /images/services/metal-gate-and-noncombustible-fence-section-where-a-wooden-fence-meets-a-house.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Metal gate and noncombustible fence section where a wooden fence meets a house",
+    "caption": "Example image: metal gate and noncombustible fence section where a wooden fence meets a house."
+   }
+  ],
+  "inline": []
+ },
+ "services/brush-clearing": {
+  "hero": {
+   "src": "/images/services/thinned-native-brush-on-a-canyon-slope-below-a-house-with-cut-branches-stacked.webp",
+   "srcset": "/images/services/thinned-native-brush-on-a-canyon-slope-below-a-house-with-cut-branches-stacked-640.webp 640w, /images/services/thinned-native-brush-on-a-canyon-slope-below-a-house-with-cut-branches-stacked.webp 960w",
+   "width": 960,
+   "height": 640,
+   "alt": "Thinned native brush on a canyon slope below a house, with cut branches stacked for removal",
+   "caption": "Example image: thinned native brush on a canyon slope below a house, with cut branches stacked for removal."
+  },
+  "card": {
+   "src": "/images/services/thinned-native-brush-on-a-canyon-slope-below-a-house-with-cut-branches-stacked-640.webp",
+   "srcset": "/images/services/thinned-native-brush-on-a-canyon-slope-below-a-house-with-cut-branches-stacked-640.webp 640w, /images/services/thinned-native-brush-on-a-canyon-slope-below-a-house-with-cut-branches-stacked.webp 960w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [
+   {
+    "src": "/images/services/worker-seen-from-behind-using-a-brush-cutter-on-dry-weeds-on-a-slope.webp",
+    "srcset": "/images/services/worker-seen-from-behind-using-a-brush-cutter-on-dry-weeds-on-a-slope-640.webp 640w, /images/services/worker-seen-from-behind-using-a-brush-cutter-on-dry-weeds-on-a-slope.webp 1024w",
+    "width": 1024,
+    "height": 683,
+    "alt": "Worker seen from behind using a brush cutter on dry weeds on a slope",
+    "caption": "Example image: worker seen from behind using a brush cutter on dry weeds on a slope."
+   },
+   {
+    "src": "/images/services/cleared-defensible-space-zone-with-low-irrigated-plants-near-a-house.webp",
+    "srcset": "/images/services/cleared-defensible-space-zone-with-low-irrigated-plants-near-a-house-640.webp 640w, /images/services/cleared-defensible-space-zone-with-low-irrigated-plants-near-a-house.webp 960w",
+    "width": 960,
+    "height": 640,
+    "alt": "Cleared defensible space zone with low irrigated plants near a house and thinned shrubs beyond",
+    "caption": "Example image: cleared defensible space zone with low irrigated plants near a house and thinned shrubs beyond."
+   }
+  ],
+  "inline": []
+ },
+ "services/native-gardens": {
+  "hero": {
+   "src": "/images/services/california-native-garden-with-flowering-ceanothus-sages-and-buckwheat.webp",
+   "srcset": "/images/services/california-native-garden-with-flowering-ceanothus-sages-and-buckwheat-640.webp 640w, /images/services/california-native-garden-with-flowering-ceanothus-sages-and-buckwheat.webp 1024w",
+   "width": 1024,
+   "height": 683,
+   "alt": "California native garden with flowering ceanothus, sages and buckwheat and a bench on a decomposed granite path",
+   "caption": "Example image: California native garden with flowering ceanothus, sages and buckwheat and a bench on a decomposed granite path."
+  },
+  "card": {
+   "src": "/images/services/california-native-garden-with-flowering-ceanothus-sages-and-buckwheat-640.webp",
+   "srcset": "/images/services/california-native-garden-with-flowering-ceanothus-sages-and-buckwheat-640.webp 640w, /images/services/california-native-garden-with-flowering-ceanothus-sages-and-buckwheat.webp 1024w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [
+   {
+    "src": "/images/services/hummingbird-at-red-california-fuchsia-flowers.webp",
+    "srcset": "/images/services/hummingbird-at-red-california-fuchsia-flowers-640.webp 640w, /images/services/hummingbird-at-red-california-fuchsia-flowers.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Hummingbird feeding at red tubular flowers in a garden",
+    "caption": "Example image: hummingbird feeding at red tubular flowers in a garden."
+   },
+   {
+    "src": "/images/services/young-toyon-and-manzanita-shrubs-planted-in-basins-on-a-slope-with-mulch.webp",
+    "srcset": "/images/services/young-toyon-and-manzanita-shrubs-planted-in-basins-on-a-slope-with-mulch-640.webp 640w, /images/services/young-toyon-and-manzanita-shrubs-planted-in-basins-on-a-slope-with-mulch.webp 960w",
+    "width": 960,
+    "height": 640,
+    "alt": "Young toyon and manzanita shrubs planted in basins on a slope with mulch",
+    "caption": "Example image: young toyon and manzanita shrubs planted in basins on a slope with mulch."
+   }
+  ],
+  "inline": []
+ },
+ "services/slope-landscaping": {
+  "hero": {
+   "src": "/images/services/steep-backyard-slope-planted-with-groundcovers-through-jute-erosion-netting.webp",
+   "srcset": "/images/services/steep-backyard-slope-planted-with-groundcovers-through-jute-erosion-netting-640.webp 640w, /images/services/steep-backyard-slope-planted-with-groundcovers-through-jute-erosion-netting.webp 1024w",
+   "width": 1024,
+   "height": 683,
+   "alt": "Steep backyard slope planted with groundcovers through jute erosion netting, a block wall at the base",
+   "caption": "Example image: steep backyard slope planted with groundcovers through jute erosion netting, a block wall at the base."
+  },
+  "card": {
+   "src": "/images/services/steep-backyard-slope-planted-with-groundcovers-through-jute-erosion-netting-640.webp",
+   "srcset": "/images/services/steep-backyard-slope-planted-with-groundcovers-through-jute-erosion-netting-640.webp 640w, /images/services/steep-backyard-slope-planted-with-groundcovers-through-jute-erosion-netting.webp 1024w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [
+   {
+    "src": "/images/services/jute-netting-staked-over-a-bare-slope-with-small-plants-set-into-cut-openings.webp",
+    "srcset": "/images/services/jute-netting-staked-over-a-bare-slope-with-small-plants-set-into-cut-openings-640.webp 640w, /images/services/jute-netting-staked-over-a-bare-slope-with-small-plants-set-into-cut-openings.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Jute netting staked over a bare slope with small plants set into cut openings",
+    "caption": "Example image: jute netting staked over a bare slope with small plants set into cut openings."
+   },
+   {
+    "src": "/images/services/concrete-brow-ditch-drainage-channel-running-along-the-top-of-a-planted-slope.webp",
+    "srcset": "/images/services/concrete-brow-ditch-drainage-channel-running-along-the-top-of-a-planted-slope-640.webp 640w, /images/services/concrete-brow-ditch-drainage-channel-running-along-the-top-of-a-planted-slope.webp 1024w",
+    "width": 1024,
+    "height": 683,
+    "alt": "Concrete brow ditch drainage channel running along the top of a planted slope",
+    "caption": "Example image: concrete brow ditch drainage channel running along the top of a planted slope."
+   }
+  ],
+  "inline": []
+ },
+ "services/yard-drainage": {
+  "hero": {
+   "src": "/images/services/open-trench-with-perforated-drain-pipe-and-gravel-wrapped-in-filter-fabric.webp",
+   "srcset": "/images/services/open-trench-with-perforated-drain-pipe-and-gravel-wrapped-in-filter-fabric-640.webp 640w, /images/services/open-trench-with-perforated-drain-pipe-and-gravel-wrapped-in-filter-fabric.webp 1280w",
+   "width": 1280,
+   "height": 853,
+   "alt": "Open trench with perforated drain pipe and gravel wrapped in filter fabric crossing a backyard lawn",
+   "caption": "Example image: open trench with perforated drain pipe and gravel wrapped in filter fabric crossing a backyard lawn."
+  },
+  "card": {
+   "src": "/images/services/open-trench-with-perforated-drain-pipe-and-gravel-wrapped-in-filter-fabric-640.webp",
+   "srcset": "/images/services/open-trench-with-perforated-drain-pipe-and-gravel-wrapped-in-filter-fabric-640.webp 640w, /images/services/open-trench-with-perforated-drain-pipe-and-gravel-wrapped-in-filter-fabric.webp 1280w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [
+   {
+    "src": "/images/services/square-catch-basin-grate-set-in-a-paver-patio.webp",
+    "srcset": "/images/services/square-catch-basin-grate-set-in-a-paver-patio-640.webp 640w, /images/services/square-catch-basin-grate-set-in-a-paver-patio.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Square catch basin grate set in a paver patio",
+    "caption": "Example image: square catch basin grate set in a paver patio."
+   },
+   {
+    "src": "/images/services/downspout-connected-to-a-buried-solid-drain-pipe-at-the-corner-of-a-house.webp",
+    "srcset": "/images/services/downspout-connected-to-a-buried-solid-drain-pipe-at-the-corner-of-a-house-640.webp 640w, /images/services/downspout-connected-to-a-buried-solid-drain-pipe-at-the-corner-of-a-house.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Downspout connected to a buried solid drain pipe at the corner of a house",
+    "caption": "Example image: downspout connected to a buried solid drain pipe at the corner of a house."
+   }
+  ],
+  "inline": []
+ },
+ "services/turf-cleaning": {
+  "hero": {
+   "src": "/images/services/power-broom-brushing-artificial-turf-fibers-upright-in-a-backyard-operator.webp",
+   "srcset": "/images/services/power-broom-brushing-artificial-turf-fibers-upright-in-a-backyard-operator-640.webp 640w, /images/services/power-broom-brushing-artificial-turf-fibers-upright-in-a-backyard-operator.webp 1280w",
+   "width": 1280,
+   "height": 853,
+   "alt": "Power broom brushing artificial turf fibers upright in a backyard, operator seen from behind",
+   "caption": "Example image: power broom brushing artificial turf fibers upright in a backyard, operator seen from behind."
+  },
+  "card": {
+   "src": "/images/services/power-broom-brushing-artificial-turf-fibers-upright-in-a-backyard-operator-640.webp",
+   "srcset": "/images/services/power-broom-brushing-artificial-turf-fibers-upright-in-a-backyard-operator-640.webp 640w, /images/services/power-broom-brushing-artificial-turf-fibers-upright-in-a-backyard-operator.webp 1280w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [
+   {
+    "src": "/images/services/garden-hose-rinsing-artificial-turf-in-a-side-yard.webp",
+    "srcset": "/images/services/garden-hose-rinsing-artificial-turf-in-a-side-yard-640.webp 640w, /images/services/garden-hose-rinsing-artificial-turf-in-a-side-yard.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Garden hose rinsing artificial turf in a side yard",
+    "caption": "Example image: garden hose rinsing artificial turf in a side yard."
+   },
+   {
+    "src": "/images/services/close-view-of-a-lifted-artificial-turf-seam-before-repair.webp",
+    "srcset": "/images/services/close-view-of-a-lifted-artificial-turf-seam-before-repair-640.webp 640w, /images/services/close-view-of-a-lifted-artificial-turf-seam-before-repair.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Close view of a lifted artificial turf seam before repair",
+    "caption": "Example image: close view of a lifted artificial turf seam before repair."
+   }
+  ],
+  "inline": []
+ },
+ "services/landscape-lighting": {
+  "hero": {
+   "src": "/images/services/backyard-at-dusk-with-warm-low-voltage-path-lights-along-a-walkway.webp",
+   "srcset": "/images/services/backyard-at-dusk-with-warm-low-voltage-path-lights-along-a-walkway-640.webp 640w, /images/services/backyard-at-dusk-with-warm-low-voltage-path-lights-along-a-walkway.webp 1280w",
+   "width": 1280,
+   "height": 853,
+   "alt": "Backyard at dusk with warm low-voltage path lights along a walkway and uplights on a tree",
+   "caption": "Example image: backyard at dusk with warm low-voltage path lights along a walkway and uplights on a tree."
+  },
+  "card": {
+   "src": "/images/services/backyard-at-dusk-with-warm-low-voltage-path-lights-along-a-walkway-640.webp",
+   "srcset": "/images/services/backyard-at-dusk-with-warm-low-voltage-path-lights-along-a-walkway-640.webp 640w, /images/services/backyard-at-dusk-with-warm-low-voltage-path-lights-along-a-walkway.webp 1280w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [
+   {
+    "src": "/images/services/brass-path-light-fixture-beside-a-decomposed-granite-path-at-twilight.webp",
+    "srcset": "/images/services/brass-path-light-fixture-beside-a-decomposed-granite-path-at-twilight-640.webp 640w, /images/services/brass-path-light-fixture-beside-a-decomposed-granite-path-at-twilight.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Brass path light fixture beside a decomposed granite path at twilight",
+    "caption": "Example image: brass path light fixture beside a decomposed granite path at twilight."
+   },
+   {
+    "src": "/images/services/low-voltage-lighting-transformer-mounted-on-an-exterior-wall-with-cables.webp",
+    "srcset": "/images/services/low-voltage-lighting-transformer-mounted-on-an-exterior-wall-with-cables-640.webp 640w, /images/services/low-voltage-lighting-transformer-mounted-on-an-exterior-wall-with-cables.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Low-voltage lighting transformer mounted on an exterior wall with cables running to the ground",
+    "caption": "Example image: low-voltage lighting transformer mounted on an exterior wall with cables running to the ground."
+   }
+  ],
+  "inline": []
+ },
+ "areas/la-jolla": {
+  "hero": {
+   "src": "/images/areas/bluff-top-garden-of-succulents-and-coastal-shrubs-with-the-pacific-ocean.webp",
+   "srcset": "/images/areas/bluff-top-garden-of-succulents-and-coastal-shrubs-with-the-pacific-ocean-640.webp 640w, /images/areas/bluff-top-garden-of-succulents-and-coastal-shrubs-with-the-pacific-ocean.webp 1280w",
+   "width": 1280,
+   "height": 853,
+   "alt": "Bluff-top garden of succulents and coastal shrubs with the Pacific Ocean beyond, marine layer haze",
+   "caption": "Example image: bluff-top garden of succulents and coastal shrubs with the Pacific Ocean beyond, marine layer haze."
+  },
+  "card": {
+   "src": "/images/areas/bluff-top-garden-of-succulents-and-coastal-shrubs-with-the-pacific-ocean-640.webp",
+   "srcset": "/images/areas/bluff-top-garden-of-succulents-and-coastal-shrubs-with-the-pacific-ocean-640.webp 640w, /images/areas/bluff-top-garden-of-succulents-and-coastal-shrubs-with-the-pacific-ocean.webp 1280w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [],
+  "inline": []
+ },
+ "areas/chula-vista": {
+  "hero": {
+   "src": "/images/areas/street-of-master-planned-stucco-homes-with-low-water-front-yards-and-young.webp",
+   "srcset": "/images/areas/street-of-master-planned-stucco-homes-with-low-water-front-yards-and-young-640.webp 640w, /images/areas/street-of-master-planned-stucco-homes-with-low-water-front-yards-and-young.webp 1280w",
+   "width": 1280,
+   "height": 853,
+   "alt": "Street of master-planned stucco homes with low-water front yards and young street trees, distant hills",
+   "caption": "Example image: street of master-planned stucco homes with low-water front yards and young street trees, distant hills."
+  },
+  "card": {
+   "src": "/images/areas/street-of-master-planned-stucco-homes-with-low-water-front-yards-and-young-640.webp",
+   "srcset": "/images/areas/street-of-master-planned-stucco-homes-with-low-water-front-yards-and-young-640.webp 640w, /images/areas/street-of-master-planned-stucco-homes-with-low-water-front-yards-and-young.webp 1280w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [],
+  "inline": []
+ },
+ "areas/carlsbad": {
+  "hero": {
+   "src": "/images/areas/coastal-garden-with-ornamental-grasses-and-succulents-near-a-lagoon-light-sea.webp",
+   "srcset": "/images/areas/coastal-garden-with-ornamental-grasses-and-succulents-near-a-lagoon-light-sea-640.webp 640w, /images/areas/coastal-garden-with-ornamental-grasses-and-succulents-near-a-lagoon-light-sea.webp 1280w",
+   "width": 1280,
+   "height": 853,
+   "alt": "Coastal garden with ornamental grasses and succulents near a lagoon, light sea fog",
+   "caption": "Example image: coastal garden with ornamental grasses and succulents near a lagoon, light sea fog."
+  },
+  "card": {
+   "src": "/images/areas/coastal-garden-with-ornamental-grasses-and-succulents-near-a-lagoon-light-sea-640.webp",
+   "srcset": "/images/areas/coastal-garden-with-ornamental-grasses-and-succulents-near-a-lagoon-light-sea-640.webp 640w, /images/areas/coastal-garden-with-ornamental-grasses-and-succulents-near-a-lagoon-light-sea.webp 1280w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [],
+  "inline": []
+ },
+ "areas/escondido": {
+  "hero": {
+   "src": "/images/areas/inland-valley-backyard-with-citrus-trees-boulders-and-a-shaded-patio-dry-hills.webp",
+   "srcset": "/images/areas/inland-valley-backyard-with-citrus-trees-boulders-and-a-shaded-patio-dry-hills-640.webp 640w, /images/areas/inland-valley-backyard-with-citrus-trees-boulders-and-a-shaded-patio-dry-hills.webp 1152w",
+   "width": 1152,
+   "height": 768,
+   "alt": "Inland valley backyard with citrus trees, boulders and a shaded patio, dry hills behind, strong afternoon sun",
+   "caption": "Example image: inland valley backyard with citrus trees, boulders and a shaded patio, dry hills behind, strong afternoon sun."
+  },
+  "card": {
+   "src": "/images/areas/inland-valley-backyard-with-citrus-trees-boulders-and-a-shaded-patio-dry-hills-640.webp",
+   "srcset": "/images/areas/inland-valley-backyard-with-citrus-trees-boulders-and-a-shaded-patio-dry-hills-640.webp 640w, /images/areas/inland-valley-backyard-with-citrus-trees-boulders-and-a-shaded-patio-dry-hills.webp 1152w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [],
+  "inline": []
+ },
+ "areas/rancho-bernardo": {
+  "hero": {
+   "src": "/images/areas/hillside-yard-with-granite-boulders-and-drought-tolerant-planting-below-tile.webp",
+   "srcset": "/images/areas/hillside-yard-with-granite-boulders-and-drought-tolerant-planting-below-tile-640.webp 640w, /images/areas/hillside-yard-with-granite-boulders-and-drought-tolerant-planting-below-tile.webp 960w",
+   "width": 960,
+   "height": 640,
+   "alt": "Hillside yard with granite boulders and drought-tolerant planting below tile-roofed homes, inland summer light",
+   "caption": "Example image: hillside yard with granite boulders and drought-tolerant planting below tile-roofed homes, inland summer light."
+  },
+  "card": {
+   "src": "/images/areas/hillside-yard-with-granite-boulders-and-drought-tolerant-planting-below-tile-640.webp",
+   "srcset": "/images/areas/hillside-yard-with-granite-boulders-and-drought-tolerant-planting-below-tile-640.webp 640w, /images/areas/hillside-yard-with-granite-boulders-and-drought-tolerant-planting-below-tile.webp 960w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [],
+  "inline": []
+ },
+ "areas/encinitas": {
+  "hero": {
+   "src": "/images/areas/beach-town-front-garden-with-palms-succulents-and-a-weathered-wooden-fence.webp",
+   "srcset": "/images/areas/beach-town-front-garden-with-palms-succulents-and-a-weathered-wooden-fence-640.webp 640w, /images/areas/beach-town-front-garden-with-palms-succulents-and-a-weathered-wooden-fence.webp 1280w",
+   "width": 1280,
+   "height": 853,
+   "alt": "Beach-town front garden with palms, succulents and a weathered wooden fence, soft coastal light",
+   "caption": "Example image: beach-town front garden with palms, succulents and a weathered wooden fence, soft coastal light."
+  },
+  "card": {
+   "src": "/images/areas/beach-town-front-garden-with-palms-succulents-and-a-weathered-wooden-fence-640.webp",
+   "srcset": "/images/areas/beach-town-front-garden-with-palms-succulents-and-a-weathered-wooden-fence-640.webp 640w, /images/areas/beach-town-front-garden-with-palms-succulents-and-a-weathered-wooden-fence.webp 1280w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [],
+  "inline": []
+ },
+ "areas/poway": {
+  "hero": {
+   "src": "/images/areas/large-rural-lot-with-a-cleared-gravel-band-around-a-house-and-chaparral.webp",
+   "srcset": "/images/areas/large-rural-lot-with-a-cleared-gravel-band-around-a-house-and-chaparral-640.webp 640w, /images/areas/large-rural-lot-with-a-cleared-gravel-band-around-a-house-and-chaparral.webp 1152w",
+   "width": 1152,
+   "height": 768,
+   "alt": "Large rural lot with a cleared gravel band around a house and chaparral-covered hills beyond",
+   "caption": "Example image: large rural lot with a cleared gravel band around a house and chaparral-covered hills beyond."
+  },
+  "card": {
+   "src": "/images/areas/large-rural-lot-with-a-cleared-gravel-band-around-a-house-and-chaparral-640.webp",
+   "srcset": "/images/areas/large-rural-lot-with-a-cleared-gravel-band-around-a-house-and-chaparral-640.webp 640w, /images/areas/large-rural-lot-with-a-cleared-gravel-band-around-a-house-and-chaparral.webp 1152w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [],
+  "inline": []
+ },
+ "areas/oceanside": {
+  "hero": {
+   "src": "/images/areas/beach-cottage-front-yard-with-sandy-soil-low-coastal-plants-and-a-picket-fence.webp",
+   "srcset": "/images/areas/beach-cottage-front-yard-with-sandy-soil-low-coastal-plants-and-a-picket-fence-640.webp 640w, /images/areas/beach-cottage-front-yard-with-sandy-soil-low-coastal-plants-and-a-picket-fence.webp 1280w",
+   "width": 1280,
+   "height": 853,
+   "alt": "Beach cottage front yard with sandy soil, low coastal plants and a picket fence",
+   "caption": "Example image: beach cottage front yard with sandy soil, low coastal plants and a picket fence."
+  },
+  "card": {
+   "src": "/images/areas/beach-cottage-front-yard-with-sandy-soil-low-coastal-plants-and-a-picket-fence-640.webp",
+   "srcset": "/images/areas/beach-cottage-front-yard-with-sandy-soil-low-coastal-plants-and-a-picket-fence-640.webp 640w, /images/areas/beach-cottage-front-yard-with-sandy-soil-low-coastal-plants-and-a-picket-fence.webp 1280w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [],
+  "inline": []
+ },
+ "areas/clairemont": {
+  "hero": {
+   "src": "/images/areas/mid-century-ranch-house-backyard-at-the-rim-of-a-canyon-with-native-shrubs.webp",
+   "srcset": "/images/areas/mid-century-ranch-house-backyard-at-the-rim-of-a-canyon-with-native-shrubs-640.webp 640w, /images/areas/mid-century-ranch-house-backyard-at-the-rim-of-a-canyon-with-native-shrubs.webp 1280w",
+   "width": 1280,
+   "height": 853,
+   "alt": "Mid-century ranch house backyard at the rim of a canyon with native shrubs falling away below",
+   "caption": "Example image: mid-century ranch house backyard at the rim of a canyon with native shrubs falling away below."
+  },
+  "card": {
+   "src": "/images/areas/mid-century-ranch-house-backyard-at-the-rim-of-a-canyon-with-native-shrubs-640.webp",
+   "srcset": "/images/areas/mid-century-ranch-house-backyard-at-the-rim-of-a-canyon-with-native-shrubs-640.webp 640w, /images/areas/mid-century-ranch-house-backyard-at-the-rim-of-a-canyon-with-native-shrubs.webp 1280w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [],
+  "inline": []
+ },
+ "areas/rancho-santa-fe": {
+  "hero": {
+   "src": "/images/areas/estate-driveway-lined-with-eucalyptus-and-citrus-trees-leading-to-a-spanish.webp",
+   "srcset": "/images/areas/estate-driveway-lined-with-eucalyptus-and-citrus-trees-leading-to-a-spanish-640.webp 640w, /images/areas/estate-driveway-lined-with-eucalyptus-and-citrus-trees-leading-to-a-spanish.webp 1024w",
+   "width": 1024,
+   "height": 683,
+   "alt": "Estate driveway lined with eucalyptus and citrus trees leading to a Spanish Colonial house",
+   "caption": "Example image: estate driveway lined with eucalyptus and citrus trees leading to a Spanish Colonial house."
+  },
+  "card": {
+   "src": "/images/areas/estate-driveway-lined-with-eucalyptus-and-citrus-trees-leading-to-a-spanish-640.webp",
+   "srcset": "/images/areas/estate-driveway-lined-with-eucalyptus-and-citrus-trees-leading-to-a-spanish-640.webp 640w, /images/areas/estate-driveway-lined-with-eucalyptus-and-citrus-trees-leading-to-a-spanish.webp 1024w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [],
+  "inline": []
+ },
+ "areas/ramona": {
+  "hero": {
+   "src": "/images/areas/rural-property-with-vineyard-rows-oak-trees-and-a-gravel-drive-under-a-wide.webp",
+   "srcset": "/images/areas/rural-property-with-vineyard-rows-oak-trees-and-a-gravel-drive-under-a-wide-640.webp 640w, /images/areas/rural-property-with-vineyard-rows-oak-trees-and-a-gravel-drive-under-a-wide.webp 1280w",
+   "width": 1280,
+   "height": 853,
+   "alt": "Rural property with vineyard rows, oak trees and a gravel drive under a wide inland sky",
+   "caption": "Example image: rural property with vineyard rows, oak trees and a gravel drive under a wide inland sky."
+  },
+  "card": {
+   "src": "/images/areas/rural-property-with-vineyard-rows-oak-trees-and-a-gravel-drive-under-a-wide-640.webp",
+   "srcset": "/images/areas/rural-property-with-vineyard-rows-oak-trees-and-a-gravel-drive-under-a-wide-640.webp 640w, /images/areas/rural-property-with-vineyard-rows-oak-trees-and-a-gravel-drive-under-a-wide.webp 1280w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [],
+  "inline": []
+ },
+ "areas/fallbrook": {
+  "hero": {
+   "src": "/images/areas/hillside-home-garden-beside-an-avocado-grove-with-rolling-green-hills.webp",
+   "srcset": "/images/areas/hillside-home-garden-beside-an-avocado-grove-with-rolling-green-hills-640.webp 640w, /images/areas/hillside-home-garden-beside-an-avocado-grove-with-rolling-green-hills.webp 960w",
+   "width": 960,
+   "height": 640,
+   "alt": "Hillside home garden beside an avocado grove with rolling green hills",
+   "caption": "Example image: hillside home garden beside an avocado grove with rolling green hills."
+  },
+  "card": {
+   "src": "/images/areas/hillside-home-garden-beside-an-avocado-grove-with-rolling-green-hills-640.webp",
+   "srcset": "/images/areas/hillside-home-garden-beside-an-avocado-grove-with-rolling-green-hills-640.webp 640w, /images/areas/hillside-home-garden-beside-an-avocado-grove-with-rolling-green-hills.webp 960w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [],
+  "inline": []
+ },
+ "home": {
+  "hero": {
+   "src": "/images/services/finished-residential-backyard-with-a-paver-patio-low-water-planting-beds.webp",
+   "srcset": "/images/services/finished-residential-backyard-with-a-paver-patio-low-water-planting-beds-640.webp 640w, /images/services/finished-residential-backyard-with-a-paver-patio-low-water-planting-beds.webp 1280w",
+   "width": 1280,
+   "height": 853,
+   "alt": "Finished residential backyard with a paver patio, low-water planting beds of agave and sage, a small lawn panel and a stucco house, late afternoon light",
+   "caption": "Example image: finished residential backyard with a paver patio, low-water planting beds of agave and sage, a small lawn panel and a stucco house, late afternoon light."
+  }
+ },
+ "guides/brush-clearing-cost": {
+  "inline": [
+   {
+    "src": "/images/services/worker-seen-from-behind-using-a-brush-cutter-on-dry-weeds-on-a-slope.webp",
+    "srcset": "/images/services/worker-seen-from-behind-using-a-brush-cutter-on-dry-weeds-on-a-slope-640.webp 640w, /images/services/worker-seen-from-behind-using-a-brush-cutter-on-dry-weeds-on-a-slope.webp 1024w",
+    "width": 1024,
+    "height": 683,
+    "alt": "Worker seen from behind using a brush cutter on dry weeds on a slope",
+    "caption": "Example image: worker seen from behind using a brush cutter on dry weeds on a slope."
+   },
+   {
+    "src": "/images/services/cleared-defensible-space-zone-with-low-irrigated-plants-near-a-house.webp",
+    "srcset": "/images/services/cleared-defensible-space-zone-with-low-irrigated-plants-near-a-house-640.webp 640w, /images/services/cleared-defensible-space-zone-with-low-irrigated-plants-near-a-house.webp 960w",
+    "width": 960,
+    "height": 640,
+    "alt": "Cleared defensible space zone with low irrigated plants near a house and thinned shrubs beyond",
+    "caption": "Example image: cleared defensible space zone with low irrigated plants near a house and thinned shrubs beyond."
+   }
+  ]
+ },
+ "guides/brush-management": {
+  "inline": [
+   {
+    "src": "/images/services/worker-seen-from-behind-using-a-brush-cutter-on-dry-weeds-on-a-slope.webp",
+    "srcset": "/images/services/worker-seen-from-behind-using-a-brush-cutter-on-dry-weeds-on-a-slope-640.webp 640w, /images/services/worker-seen-from-behind-using-a-brush-cutter-on-dry-weeds-on-a-slope.webp 1024w",
+    "width": 1024,
+    "height": 683,
+    "alt": "Worker seen from behind using a brush cutter on dry weeds on a slope",
+    "caption": "Example image: worker seen from behind using a brush cutter on dry weeds on a slope."
+   },
+   {
+    "src": "/images/services/cleared-defensible-space-zone-with-low-irrigated-plants-near-a-house.webp",
+    "srcset": "/images/services/cleared-defensible-space-zone-with-low-irrigated-plants-near-a-house-640.webp 640w, /images/services/cleared-defensible-space-zone-with-low-irrigated-plants-near-a-house.webp 960w",
+    "width": 960,
+    "height": 640,
+    "alt": "Cleared defensible space zone with low irrigated plants near a house and thinned shrubs beyond",
+    "caption": "Example image: cleared defensible space zone with low irrigated plants near a house and thinned shrubs beyond."
+   }
+  ]
+ },
+ "guides/contractor-deposit": {
+  "inline": [
+   {
+    "src": "/images/services/canyon-rim-backyard-with-a-planted-slope-dropping-toward-native-chaparral.webp",
+    "srcset": "/images/services/canyon-rim-backyard-with-a-planted-slope-dropping-toward-native-chaparral-640.webp 640w, /images/services/canyon-rim-backyard-with-a-planted-slope-dropping-toward-native-chaparral.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Canyon-rim backyard with a planted slope dropping toward native chaparral, inland hills beyond",
+    "caption": "Example image: canyon-rim backyard with a planted slope dropping toward native chaparral, inland hills beyond."
+   },
+   {
+    "src": "/images/services/landscape-worker-seen-from-behind-raking-a-decomposed-granite-path-between.webp",
+    "srcset": "/images/services/landscape-worker-seen-from-behind-raking-a-decomposed-granite-path-between-640.webp 640w, /images/services/landscape-worker-seen-from-behind-raking-a-decomposed-granite-path-between.webp 1024w",
+    "width": 1024,
+    "height": 683,
+    "alt": "Landscape worker seen from behind raking a decomposed granite path between newly planted shrubs in a front yard",
+    "caption": "Example image: landscape worker seen from behind raking a decomposed granite path between newly planted shrubs in a front yard."
+   }
+  ]
+ },
+ "guides/drip-vs-sprinklers": {
+  "inline": [
+   {
+    "src": "/images/services/weather-based-irrigation-controller-mounted-on-a-garage-wall-with-its-door.webp",
+    "srcset": "/images/services/weather-based-irrigation-controller-mounted-on-a-garage-wall-with-its-door-640.webp 640w, /images/services/weather-based-irrigation-controller-mounted-on-a-garage-wall-with-its-door.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Weather-based irrigation controller mounted on a garage wall with its door open, screen without readable text",
+    "caption": "Example image: weather-based irrigation controller mounted on a garage wall with its door open, screen without readable text."
+   },
+   {
+    "src": "/images/services/backflow-preventer-assembly-of-brass-and-copper-beside-a-house-wall.webp",
+    "srcset": "/images/services/backflow-preventer-assembly-of-brass-and-copper-beside-a-house-wall-640.webp 640w, /images/services/backflow-preventer-assembly-of-brass-and-copper-beside-a-house-wall.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Backflow preventer assembly of brass and copper beside a house wall",
+    "caption": "Example image: backflow preventer assembly of brass and copper beside a house wall."
+   }
+  ]
+ },
+ "guides/french-drain-cost": {
+  "inline": [
+   {
+    "src": "/images/services/square-catch-basin-grate-set-in-a-paver-patio.webp",
+    "srcset": "/images/services/square-catch-basin-grate-set-in-a-paver-patio-640.webp 640w, /images/services/square-catch-basin-grate-set-in-a-paver-patio.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Square catch basin grate set in a paver patio",
+    "caption": "Example image: square catch basin grate set in a paver patio."
+   },
+   {
+    "src": "/images/services/downspout-connected-to-a-buried-solid-drain-pipe-at-the-corner-of-a-house.webp",
+    "srcset": "/images/services/downspout-connected-to-a-buried-solid-drain-pipe-at-the-corner-of-a-house-640.webp 640w, /images/services/downspout-connected-to-a-buried-solid-drain-pipe-at-the-corner-of-a-house.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Downspout connected to a buried solid drain pipe at the corner of a house",
+    "caption": "Example image: downspout connected to a buried solid drain pipe at the corner of a house."
+   }
+  ]
+ },
+ "guides/gardener-cost": {
+  "inline": [
+   {
+    "src": "/images/services/battery-powered-lawn-mower-cutting-a-small-front-lawn-operator.webp",
+    "srcset": "/images/services/battery-powered-lawn-mower-cutting-a-small-front-lawn-operator-640.webp 640w, /images/services/battery-powered-lawn-mower-cutting-a-small-front-lawn-operator.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Battery-powered lawn mower cutting a small front lawn, operator from behind",
+    "caption": "Example image: battery-powered lawn mower cutting a small front lawn, operator from behind."
+   },
+   {
+    "src": "/images/services/green-waste-bin-filled-with-clippings-beside-garden-tools-on-a-driveway.webp",
+    "srcset": "/images/services/green-waste-bin-filled-with-clippings-beside-garden-tools-on-a-driveway-640.webp 640w, /images/services/green-waste-bin-filled-with-clippings-beside-garden-tools-on-a-driveway.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Green waste bin filled with clippings beside garden tools on a driveway",
+    "caption": "Example image: green waste bin filled with clippings beside garden tools on a driveway."
+   }
+  ]
+ },
+ "guides/grading-permit": {
+  "inline": [
+   {
+    "src": "/images/services/jute-netting-staked-over-a-bare-slope-with-small-plants-set-into-cut-openings.webp",
+    "srcset": "/images/services/jute-netting-staked-over-a-bare-slope-with-small-plants-set-into-cut-openings-640.webp 640w, /images/services/jute-netting-staked-over-a-bare-slope-with-small-plants-set-into-cut-openings.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Jute netting staked over a bare slope with small plants set into cut openings",
+    "caption": "Example image: jute netting staked over a bare slope with small plants set into cut openings."
+   },
+   {
+    "src": "/images/services/concrete-brow-ditch-drainage-channel-running-along-the-top-of-a-planted-slope.webp",
+    "srcset": "/images/services/concrete-brow-ditch-drainage-channel-running-along-the-top-of-a-planted-slope-640.webp 640w, /images/services/concrete-brow-ditch-drainage-channel-running-along-the-top-of-a-planted-slope.webp 1024w",
+    "width": 1024,
+    "height": 683,
+    "alt": "Concrete brow ditch drainage channel running along the top of a planted slope",
+    "caption": "Example image: concrete brow ditch drainage channel running along the top of a planted slope."
+   }
+  ]
+ },
+ "guides/hiring-a-landscaper": {
+  "inline": [
+   {
+    "src": "/images/services/tired-patchy-lawn-with-brown-spots-in-the-front-yard-of-a-1970s-ranch-house.webp",
+    "srcset": "/images/services/tired-patchy-lawn-with-brown-spots-in-the-front-yard-of-a-1970s-ranch-house-640.webp 640w, /images/services/tired-patchy-lawn-with-brown-spots-in-the-front-yard-of-a-1970s-ranch-house.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Tired patchy lawn with brown spots in the front yard of a 1970s ranch house, overhead sprinklers visible",
+    "caption": "Example “before” image: tired patchy lawn with brown spots in the front yard of a 1970s ranch house, overhead sprinklers visible."
+   },
+   {
+    "src": "/images/services/brown-drip-irrigation-tubing-laid-in-rows-across-a-freshly-planted-bed.webp",
+    "srcset": "/images/services/brown-drip-irrigation-tubing-laid-in-rows-across-a-freshly-planted-bed-640.webp 640w, /images/services/brown-drip-irrigation-tubing-laid-in-rows-across-a-freshly-planted-bed.webp 1024w",
+    "width": 1024,
+    "height": 683,
+    "alt": "Brown drip irrigation tubing laid in rows across a freshly planted bed before mulch is spread",
+    "caption": "Example image: brown drip irrigation tubing laid in rows across a freshly planted bed before mulch is spread."
+   }
+  ]
+ },
+ "guides/kurapia-vs-grass": {
+  "inline": [
+   {
+    "src": "/images/services/close-view-of-staggered-sod-seams-butted-tightly-together.webp",
+    "srcset": "/images/services/close-view-of-staggered-sod-seams-butted-tightly-together-640.webp 640w, /images/services/close-view-of-staggered-sod-seams-butted-tightly-together.webp 960w",
+    "width": 960,
+    "height": 640,
+    "alt": "Close view of staggered sod seams butted tightly together",
+    "caption": "Example image: close view of staggered sod seams butted tightly together."
+   },
+   {
+    "src": "/images/services/weedy-bare-dirt-backyard-with-a-few-tufts-of-dead-grass.webp",
+    "srcset": "/images/services/weedy-bare-dirt-backyard-with-a-few-tufts-of-dead-grass-640.webp 640w, /images/services/weedy-bare-dirt-backyard-with-a-few-tufts-of-dead-grass.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Weedy bare-dirt backyard with a few tufts of dead grass",
+    "caption": "Example “before” image: weedy bare-dirt backyard with a few tufts of dead grass."
+   }
+  ]
+ },
+ "guides/landscape-design-cost": {
+  "inline": [
+   {
+    "src": "/images/services/surveying-a-sloped-backyard-with-a-builder-level-on-a-tripod.webp",
+    "srcset": "/images/services/surveying-a-sloped-backyard-with-a-builder-level-on-a-tripod-640.webp 640w, /images/services/surveying-a-sloped-backyard-with-a-builder-level-on-a-tripod.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Surveying a sloped backyard with a builder level on a tripod",
+    "caption": "Example image: surveying a sloped backyard with a builder level on a tripod."
+   },
+   {
+    "src": "/images/services/mature-drought-tolerant-front-garden-with-layered-planting-heights.webp",
+    "srcset": "/images/services/mature-drought-tolerant-front-garden-with-layered-planting-heights-640.webp 640w, /images/services/mature-drought-tolerant-front-garden-with-layered-planting-heights.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Mature drought-tolerant front garden with layered planting heights and a flagstone path",
+    "caption": "Example image: mature drought-tolerant front garden with layered planting heights and a flagstone path."
+   }
+  ]
+ },
+ "guides/landscaper-ghosted": {
+  "inline": [
+   {
+    "src": "/images/services/low-water-front-yard-with-gravel-mulch-succulents-lavender-and-a-curving-path.webp",
+    "srcset": "/images/services/low-water-front-yard-with-gravel-mulch-succulents-lavender-and-a-curving-path-640.webp 640w, /images/services/low-water-front-yard-with-gravel-mulch-succulents-lavender-and-a-curving-path.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Low-water front yard with gravel mulch, succulents, lavender and a curving path in front of a 1970s ranch house",
+    "caption": "Example “after” image: low-water front yard with gravel mulch, succulents, lavender and a curving path in front of a 1970s ranch house."
+   },
+   {
+    "src": "/images/services/compacted-gravel-base-with-screed-rails-and-a-partly-laid-paver-patio.webp",
+    "srcset": "/images/services/compacted-gravel-base-with-screed-rails-and-a-partly-laid-paver-patio-640.webp 640w, /images/services/compacted-gravel-base-with-screed-rails-and-a-partly-laid-paver-patio.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Compacted gravel base with screed rails and a partly laid paver patio in progress behind a house",
+    "caption": "Example image: compacted gravel base with screed rails and a partly laid paver patio in progress behind a house."
+   }
+  ]
+ },
+ "guides/landscaper-license": {
+  "inline": [
+   {
+    "src": "/images/services/brass-water-pressure-gauge-threaded-onto-a-hose-bib-on-a-stucco-wall.webp",
+    "srcset": "/images/services/brass-water-pressure-gauge-threaded-onto-a-hose-bib-on-a-stucco-wall-640.webp 640w, /images/services/brass-water-pressure-gauge-threaded-onto-a-hose-bib-on-a-stucco-wall.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Brass water pressure gauge threaded onto a hose bib on a stucco wall",
+    "caption": "Example image: brass water pressure gauge threaded onto a hose bib on a stucco wall."
+   },
+   {
+    "src": "/images/services/low-water-front-yard-with-gravel-mulch-succulents-lavender-and-a-curving-path.webp",
+    "srcset": "/images/services/low-water-front-yard-with-gravel-mulch-succulents-lavender-and-a-curving-path-640.webp 640w, /images/services/low-water-front-yard-with-gravel-mulch-succulents-lavender-and-a-curving-path.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Low-water front yard with gravel mulch, succulents, lavender and a curving path in front of a 1970s ranch house",
+    "caption": "Example “after” image: low-water front yard with gravel mulch, succulents, lavender and a curving path in front of a 1970s ranch house."
+   }
+  ]
+ },
+ "guides/landscaper-rates": {
+  "inline": [
+   {
+    "src": "/images/services/newly-mulched-front-yard-with-agaves-sages-and-boulders-in-front-of-a-single.webp",
+    "srcset": "/images/services/newly-mulched-front-yard-with-agaves-sages-and-boulders-in-front-of-a-single-640.webp 640w, /images/services/newly-mulched-front-yard-with-agaves-sages-and-boulders-in-front-of-a-single.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Newly mulched front yard with agaves, sages and boulders in front of a single-story stucco house",
+    "caption": "Example image: newly mulched front yard with agaves, sages and boulders in front of a single-story stucco house."
+   },
+   {
+    "src": "/images/services/canyon-rim-backyard-with-a-planted-slope-dropping-toward-native-chaparral.webp",
+    "srcset": "/images/services/canyon-rim-backyard-with-a-planted-slope-dropping-toward-native-chaparral-640.webp 640w, /images/services/canyon-rim-backyard-with-a-planted-slope-dropping-toward-native-chaparral.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Canyon-rim backyard with a planted slope dropping toward native chaparral, inland hills beyond",
+    "caption": "Example image: canyon-rim backyard with a planted slope dropping toward native chaparral, inland hills beyond."
+   }
+  ]
+ },
+ "guides/landscaping-cost": {
+  "inline": [
+   {
+    "src": "/images/services/landscape-worker-seen-from-behind-raking-a-decomposed-granite-path-between.webp",
+    "srcset": "/images/services/landscape-worker-seen-from-behind-raking-a-decomposed-granite-path-between-640.webp 640w, /images/services/landscape-worker-seen-from-behind-raking-a-decomposed-granite-path-between.webp 1024w",
+    "width": 1024,
+    "height": 683,
+    "alt": "Landscape worker seen from behind raking a decomposed granite path between newly planted shrubs in a front yard",
+    "caption": "Example image: landscape worker seen from behind raking a decomposed granite path between newly planted shrubs in a front yard."
+   },
+   {
+    "src": "/images/services/newly-mulched-front-yard-with-agaves-sages-and-boulders-in-front-of-a-single.webp",
+    "srcset": "/images/services/newly-mulched-front-yard-with-agaves-sages-and-boulders-in-front-of-a-single-640.webp 640w, /images/services/newly-mulched-front-yard-with-agaves-sages-and-boulders-in-front-of-a-single.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Newly mulched front yard with agaves, sages and boulders in front of a single-story stucco house",
+    "caption": "Example image: newly mulched front yard with agaves, sages and boulders in front of a single-story stucco house."
+   },
+   {
+    "src": "/images/services/canyon-rim-backyard-with-a-planted-slope-dropping-toward-native-chaparral.webp",
+    "srcset": "/images/services/canyon-rim-backyard-with-a-planted-slope-dropping-toward-native-chaparral-640.webp 640w, /images/services/canyon-rim-backyard-with-a-planted-slope-dropping-toward-native-chaparral.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Canyon-rim backyard with a planted slope dropping toward native chaparral, inland hills beyond",
+    "caption": "Example image: canyon-rim backyard with a planted slope dropping toward native chaparral, inland hills beyond."
+   },
+   {
+    "src": "/images/services/finished-residential-backyard-with-a-paver-patio-low-water-planting-beds.webp",
+    "srcset": "/images/services/finished-residential-backyard-with-a-paver-patio-low-water-planting-beds-640.webp 640w, /images/services/finished-residential-backyard-with-a-paver-patio-low-water-planting-beds.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Finished residential backyard with a paver patio, low-water planting beds of agave and sage, a small lawn panel and a stucco house, late afternoon light",
+    "caption": "Example image: finished residential backyard with a paver patio, low-water planting beds of agave and sage, a small lawn panel and a stucco house, late afternoon light."
+   },
+   {
+    "src": "/images/services/compacted-gravel-base-with-screed-rails-and-a-partly-laid-paver-patio.webp",
+    "srcset": "/images/services/compacted-gravel-base-with-screed-rails-and-a-partly-laid-paver-patio-640.webp 640w, /images/services/compacted-gravel-base-with-screed-rails-and-a-partly-laid-paver-patio.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Compacted gravel base with screed rails and a partly laid paver patio in progress behind a house",
+    "caption": "Example image: compacted gravel base with screed rails and a partly laid paver patio in progress behind a house."
+   },
+   {
+    "src": "/images/services/brass-water-pressure-gauge-threaded-onto-a-hose-bib-on-a-stucco-wall.webp",
+    "srcset": "/images/services/brass-water-pressure-gauge-threaded-onto-a-hose-bib-on-a-stucco-wall-640.webp 640w, /images/services/brass-water-pressure-gauge-threaded-onto-a-hose-bib-on-a-stucco-wall.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Brass water pressure gauge threaded onto a hose bib on a stucco wall",
+    "caption": "Example image: brass water pressure gauge threaded onto a hose bib on a stucco wall."
+   },
+   {
+    "src": "/images/services/low-water-front-yard-with-gravel-mulch-succulents-lavender-and-a-curving-path.webp",
+    "srcset": "/images/services/low-water-front-yard-with-gravel-mulch-succulents-lavender-and-a-curving-path-640.webp 640w, /images/services/low-water-front-yard-with-gravel-mulch-succulents-lavender-and-a-curving-path.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Low-water front yard with gravel mulch, succulents, lavender and a curving path in front of a 1970s ranch house",
+    "caption": "Example “after” image: low-water front yard with gravel mulch, succulents, lavender and a curving path in front of a 1970s ranch house."
+   },
+   {
+    "src": "/images/services/brown-drip-irrigation-tubing-laid-in-rows-across-a-freshly-planted-bed.webp",
+    "srcset": "/images/services/brown-drip-irrigation-tubing-laid-in-rows-across-a-freshly-planted-bed-640.webp 640w, /images/services/brown-drip-irrigation-tubing-laid-in-rows-across-a-freshly-planted-bed.webp 1024w",
+    "width": 1024,
+    "height": 683,
+    "alt": "Brown drip irrigation tubing laid in rows across a freshly planted bed before mulch is spread",
+    "caption": "Example image: brown drip irrigation tubing laid in rows across a freshly planted bed before mulch is spread."
+   },
+   {
+    "src": "/images/services/gloved-hands-holding-a-tape-measure-and-clipboard-over-a-planting-bed-during.webp",
+    "srcset": "/images/services/gloved-hands-holding-a-tape-measure-and-clipboard-over-a-planting-bed-during-640.webp 640w, /images/services/gloved-hands-holding-a-tape-measure-and-clipboard-over-a-planting-bed-during.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Gloved hands holding a tape measure and clipboard over a planting bed during a site visit",
+    "caption": "Example image: gloved hands holding a tape measure and clipboard over a planting bed during a site visit."
+   },
+   {
+    "src": "/images/services/tired-patchy-lawn-with-brown-spots-in-the-front-yard-of-a-1970s-ranch-house.webp",
+    "srcset": "/images/services/tired-patchy-lawn-with-brown-spots-in-the-front-yard-of-a-1970s-ranch-house-640.webp 640w, /images/services/tired-patchy-lawn-with-brown-spots-in-the-front-yard-of-a-1970s-ranch-house.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Tired patchy lawn with brown spots in the front yard of a 1970s ranch house, overhead sprinklers visible",
+    "caption": "Example “before” image: tired patchy lawn with brown spots in the front yard of a 1970s ranch house, overhead sprinklers visible."
+   }
+  ]
+ },
+ "guides/paver-cost": {
+  "inline": [
+   {
+    "src": "/images/services/wet-saw-cutting-a-concrete-paver-water-spray-visible-operator-hands-only.webp",
+    "srcset": "/images/services/wet-saw-cutting-a-concrete-paver-water-spray-visible-operator-hands-only-640.webp 640w, /images/services/wet-saw-cutting-a-concrete-paver-water-spray-visible-operator-hands-only.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Wet saw cutting a concrete paver, water spray visible, operator hands only",
+    "caption": "Example image: wet saw cutting a concrete paver, water spray visible, operator hands only."
+   },
+   {
+    "src": "/images/services/new-paver-patio-with-a-contrasting-border-replacing-an-old-slab-behind-a-house.webp",
+    "srcset": "/images/services/new-paver-patio-with-a-contrasting-border-replacing-an-old-slab-behind-a-house-640.webp 640w, /images/services/new-paver-patio-with-a-contrasting-border-replacing-an-old-slab-behind-a-house.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "New paver patio with a contrasting border replacing an old slab behind a house",
+    "caption": "Example “after” image: new paver patio with a contrasting border replacing an old slab behind a house."
+   }
+  ]
+ },
+ "guides/pavers-vs-concrete": {
+  "inline": [
+   {
+    "src": "/images/services/plate-compactor-resting-on-a-compacted-aggregate-base-for-a-paver-driveway.webp",
+    "srcset": "/images/services/plate-compactor-resting-on-a-compacted-aggregate-base-for-a-paver-driveway-640.webp 640w, /images/services/plate-compactor-resting-on-a-compacted-aggregate-base-for-a-paver-driveway.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Plate compactor resting on a compacted aggregate base for a paver driveway",
+    "caption": "Example image: plate compactor resting on a compacted aggregate base for a paver driveway."
+   },
+   {
+    "src": "/images/services/polymeric-joint-sand-being-swept-into-paver-joints-with-a-push-broom.webp",
+    "srcset": "/images/services/polymeric-joint-sand-being-swept-into-paver-joints-with-a-push-broom-640.webp 640w, /images/services/polymeric-joint-sand-being-swept-into-paver-joints-with-a-push-broom.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Polymeric joint sand being swept into paver joints with a push broom",
+    "caption": "Example image: polymeric joint sand being swept into paver joints with a push broom."
+   }
+  ]
+ },
+ "guides/rain-barrel-rebate": {
+  "inline": [
+   {
+    "src": "/images/services/shallow-planted-swale-that-collects-rainwater-at-the-low-point-of-a-yard.webp",
+    "srcset": "/images/services/shallow-planted-swale-that-collects-rainwater-at-the-low-point-of-a-yard-640.webp 640w, /images/services/shallow-planted-swale-that-collects-rainwater-at-the-low-point-of-a-yard.webp 1024w",
+    "width": 1024,
+    "height": 683,
+    "alt": "Shallow planted swale that collects rainwater at the low point of a yard",
+    "caption": "Example image: shallow planted swale that collects rainwater at the low point of a yard."
+   },
+   {
+    "src": "/images/services/front-yard-converted-to-low-water-planting-with-boulders-gravel-and-flowering.webp",
+    "srcset": "/images/services/front-yard-converted-to-low-water-planting-with-boulders-gravel-and-flowering-640.webp 640w, /images/services/front-yard-converted-to-low-water-planting-with-boulders-gravel-and-flowering.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Front yard converted to low-water planting with boulders, gravel and flowering perennials",
+    "caption": "Example “after” image: front yard converted to low-water planting with boulders, gravel and flowering perennials."
+   }
+  ]
+ },
+ "guides/retaining-wall-cost": {
+  "inline": [
+   {
+    "src": "/images/services/boulder-retaining-wall-of-large-natural-stones-stacked-against-a-hillside.webp",
+    "srcset": "/images/services/boulder-retaining-wall-of-large-natural-stones-stacked-against-a-hillside-640.webp 640w, /images/services/boulder-retaining-wall-of-large-natural-stones-stacked-against-a-hillside.webp 960w",
+    "width": 960,
+    "height": 640,
+    "alt": "Boulder retaining wall of large natural stones stacked against a hillside",
+    "caption": "Example image: boulder retaining wall of large natural stones stacked against a hillside."
+   },
+   {
+    "src": "/images/services/first-course-of-segmental-retaining-wall-blocks-set-level-on-a-compacted.webp",
+    "srcset": "/images/services/first-course-of-segmental-retaining-wall-blocks-set-level-on-a-compacted-640.webp 640w, /images/services/first-course-of-segmental-retaining-wall-blocks-set-level-on-a-compacted.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "First course of segmental retaining wall blocks set level on a compacted gravel footing",
+    "caption": "Example image: first course of segmental retaining wall blocks set level on a compacted gravel footing."
+   }
+  ]
+ },
+ "guides/retaining-wall-permit": {
+  "inline": [
+   {
+    "src": "/images/services/boulder-retaining-wall-of-large-natural-stones-stacked-against-a-hillside.webp",
+    "srcset": "/images/services/boulder-retaining-wall-of-large-natural-stones-stacked-against-a-hillside-640.webp 640w, /images/services/boulder-retaining-wall-of-large-natural-stones-stacked-against-a-hillside.webp 960w",
+    "width": 960,
+    "height": 640,
+    "alt": "Boulder retaining wall of large natural stones stacked against a hillside",
+    "caption": "Example image: boulder retaining wall of large natural stones stacked against a hillside."
+   },
+   {
+    "src": "/images/services/first-course-of-segmental-retaining-wall-blocks-set-level-on-a-compacted.webp",
+    "srcset": "/images/services/first-course-of-segmental-retaining-wall-blocks-set-level-on-a-compacted-640.webp 640w, /images/services/first-course-of-segmental-retaining-wall-blocks-set-level-on-a-compacted.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "First course of segmental retaining wall blocks set level on a compacted gravel footing",
+    "caption": "Example image: first course of segmental retaining wall blocks set level on a compacted gravel footing."
+   }
+  ]
+ },
+ "guides/retaining-wall-types": {
+  "inline": [
+   {
+    "src": "/images/services/old-leaning-timber-retaining-wall-bowing-outward-on-a-slope.webp",
+    "srcset": "/images/services/old-leaning-timber-retaining-wall-bowing-outward-on-a-slope-640.webp 640w, /images/services/old-leaning-timber-retaining-wall-bowing-outward-on-a-slope.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Old leaning timber retaining wall bowing outward on a slope",
+    "caption": "Example image: old leaning timber retaining wall bowing outward on a slope."
+   },
+   {
+    "src": "/images/services/hand-level-resting-on-a-course-of-wall-blocks-during-construction.webp",
+    "srcset": "/images/services/hand-level-resting-on-a-course-of-wall-blocks-during-construction-640.webp 640w, /images/services/hand-level-resting-on-a-course-of-wall-blocks-during-construction.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Hand level resting on a course of wall blocks during construction",
+    "caption": "Example image: hand level resting on a course of wall blocks during construction."
+   }
+  ]
+ },
+ "guides/sod-cost": {
+  "inline": [
+   {
+    "src": "/images/services/even-green-new-lawn-in-a-backyard-bordered-by-a-concrete-mow-strip.webp",
+    "srcset": "/images/services/even-green-new-lawn-in-a-backyard-bordered-by-a-concrete-mow-strip-640.webp 640w, /images/services/even-green-new-lawn-in-a-backyard-bordered-by-a-concrete-mow-strip.webp 1024w",
+    "width": 1024,
+    "height": 683,
+    "alt": "Even green new lawn in a backyard bordered by a concrete mow strip",
+    "caption": "Example “after” image: even green new lawn in a backyard bordered by a concrete mow strip."
+   },
+   {
+    "src": "/images/services/pallet-of-rolled-sod-delivered-on-a-driveway.webp",
+    "srcset": "/images/services/pallet-of-rolled-sod-delivered-on-a-driveway-640.webp 640w, /images/services/pallet-of-rolled-sod-delivered-on-a-driveway.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Pallet of rolled sod delivered on a driveway",
+    "caption": "Example image: pallet of rolled sod delivered on a driveway."
+   }
+  ]
+ },
+ "guides/sprinkler-repair-cost": {
+  "inline": [
+   {
+    "src": "/images/services/overspray-from-a-sprinkler-wetting-a-sidewalk-and-running-to-the-gutter.webp",
+    "srcset": "/images/services/overspray-from-a-sprinkler-wetting-a-sidewalk-and-running-to-the-gutter-640.webp 640w, /images/services/overspray-from-a-sprinkler-wetting-a-sidewalk-and-running-to-the-gutter.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Overspray from a sprinkler wetting a sidewalk and running to the gutter",
+    "caption": "Example image: overspray from a sprinkler wetting a sidewalk and running to the gutter."
+   },
+   {
+    "src": "/images/services/open-irrigation-valve-box-showing-three-valves-with-wire-connectors.webp",
+    "srcset": "/images/services/open-irrigation-valve-box-showing-three-valves-with-wire-connectors-640.webp 640w, /images/services/open-irrigation-valve-box-showing-three-valves-with-wire-connectors.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Open irrigation valve box showing three valves with wire connectors",
+    "caption": "Example image: open irrigation valve box showing three valves with wire connectors."
+   }
+  ]
+ },
+ "guides/turf-cost": {
+  "inline": [
+   {
+    "src": "/images/services/roll-of-artificial-turf-being-unrolled-across-a-prepared-base-by-a-worker-seen.webp",
+    "srcset": "/images/services/roll-of-artificial-turf-being-unrolled-across-a-prepared-base-by-a-worker-seen-640.webp 640w, /images/services/roll-of-artificial-turf-being-unrolled-across-a-prepared-base-by-a-worker-seen.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Roll of artificial turf being unrolled across a prepared base by a worker seen from behind",
+    "caption": "Example image: roll of artificial turf being unrolled across a prepared base by a worker seen from behind."
+   },
+   {
+    "src": "/images/services/seam-between-two-pieces-of-artificial-turf-being-joined-with-seaming-tape.webp",
+    "srcset": "/images/services/seam-between-two-pieces-of-artificial-turf-being-joined-with-seaming-tape-640.webp 640w, /images/services/seam-between-two-pieces-of-artificial-turf-being-joined-with-seaming-tape.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Seam between two pieces of artificial turf being joined with seaming tape",
+    "caption": "Example image: seam between two pieces of artificial turf being joined with seaming tape."
+   },
+   {
+    "src": "/images/services/worn-patchy-natural-lawn-in-a-small-backyard-with-bare-dirt-areas.webp",
+    "srcset": "/images/services/worn-patchy-natural-lawn-in-a-small-backyard-with-bare-dirt-areas-640.webp 640w, /images/services/worn-patchy-natural-lawn-in-a-small-backyard-with-bare-dirt-areas.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Worn patchy natural lawn in a small backyard with bare dirt areas",
+    "caption": "Example “before” image: worn patchy natural lawn in a small backyard with bare dirt areas."
+   },
+   {
+    "src": "/images/services/compacted-decomposed-granite-base-graded-smooth-before-artificial-turf-is.webp",
+    "srcset": "/images/services/compacted-decomposed-granite-base-graded-smooth-before-artificial-turf-is-640.webp 640w, /images/services/compacted-decomposed-granite-base-graded-smooth-before-artificial-turf-is.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Compacted decomposed granite base graded smooth before artificial turf is rolled out",
+    "caption": "Example image: compacted decomposed granite base graded smooth before artificial turf is rolled out."
+   },
+   {
+    "src": "/images/services/small-putting-green-of-short-artificial-turf-with-a-fringe-of-longer-turf.webp",
+    "srcset": "/images/services/small-putting-green-of-short-artificial-turf-with-a-fringe-of-longer-turf-640.webp 640w, /images/services/small-putting-green-of-short-artificial-turf-with-a-fringe-of-longer-turf.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Small putting green of short artificial turf with a fringe of longer turf in a backyard",
+    "caption": "Example image: small putting green of short artificial turf with a fringe of longer turf in a backyard."
+   },
+   {
+    "src": "/images/services/dog-lying-on-artificial-turf-in-a-side-yard-beside-a-wooden-fence.webp",
+    "srcset": "/images/services/dog-lying-on-artificial-turf-in-a-side-yard-beside-a-wooden-fence-640.webp 640w, /images/services/dog-lying-on-artificial-turf-in-a-side-yard-beside-a-wooden-fence.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Dog lying on artificial turf in a side yard beside a wooden fence",
+    "caption": "Example image: dog lying on artificial turf in a side yard beside a wooden fence."
+   },
+   {
+    "src": "/images/services/backyard-with-a-neat-artificial-turf-lawn-bordered-by-pavers-and-planting-beds.webp",
+    "srcset": "/images/services/backyard-with-a-neat-artificial-turf-lawn-bordered-by-pavers-and-planting-beds-640.webp 640w, /images/services/backyard-with-a-neat-artificial-turf-lawn-bordered-by-pavers-and-planting-beds.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Backyard with a neat artificial turf lawn bordered by pavers and planting beds, stucco house, bright overcast light",
+    "caption": "Example image: backyard with a neat artificial turf lawn bordered by pavers and planting beds, stucco house, bright overcast light."
+   },
+   {
+    "src": "/images/services/close-view-of-artificial-turf-blades-with-sand-infill-being-brushed.webp",
+    "srcset": "/images/services/close-view-of-artificial-turf-blades-with-sand-infill-being-brushed-640.webp 640w, /images/services/close-view-of-artificial-turf-blades-with-sand-infill-being-brushed.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Close view of artificial turf blades with sand infill being brushed in with a stiff broom",
+    "caption": "Example image: close view of artificial turf blades with sand infill being brushed in with a stiff broom."
+   },
+   {
+    "src": "/images/services/galvanized-gopher-wire-mesh-laid-over-a-compacted-base-before-turf.webp",
+    "srcset": "/images/services/galvanized-gopher-wire-mesh-laid-over-a-compacted-base-before-turf-640.webp 640w, /images/services/galvanized-gopher-wire-mesh-laid-over-a-compacted-base-before-turf.webp 1024w",
+    "width": 1024,
+    "height": 683,
+    "alt": "Galvanized gopher wire mesh laid over a compacted base before turf installation",
+    "caption": "Example image: galvanized gopher wire mesh laid over a compacted base before turf installation."
+   },
+   {
+    "src": "/images/services/small-backyard-with-fresh-artificial-turf-a-paver-border-and-potted-plants.webp",
+    "srcset": "/images/services/small-backyard-with-fresh-artificial-turf-a-paver-border-and-potted-plants-640.webp 640w, /images/services/small-backyard-with-fresh-artificial-turf-a-paver-border-and-potted-plants.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Small backyard with fresh artificial turf, a paver border and potted plants",
+    "caption": "Example “after” image: small backyard with fresh artificial turf, a paver border and potted plants."
+   }
+  ]
+ },
+ "guides/turf-rebate": {
+  "inline": [
+   {
+    "src": "/images/services/bare-soil-front-yard-after-lawn-removal-with-capped-sprinkler-risers.webp",
+    "srcset": "/images/services/bare-soil-front-yard-after-lawn-removal-with-capped-sprinkler-risers-640.webp 640w, /images/services/bare-soil-front-yard-after-lawn-removal-with-capped-sprinkler-risers.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Bare soil front yard after lawn removal with capped sprinkler risers",
+    "caption": "Example image: bare soil front yard after lawn removal with capped sprinkler risers."
+   },
+   {
+    "src": "/images/services/cardboard-sheet-mulching-covered-with-wood-chips-over-a-former-lawn.webp",
+    "srcset": "/images/services/cardboard-sheet-mulching-covered-with-wood-chips-over-a-former-lawn-640.webp 640w, /images/services/cardboard-sheet-mulching-covered-with-wood-chips-over-a-former-lawn.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Cardboard sheet mulching covered with wood chips over a former lawn",
+    "caption": "Example image: cardboard sheet mulching covered with wood chips over a former lawn."
+   }
+  ]
+ },
+ "guides/turf-vs-sod": {
+  "inline": [
+   {
+    "src": "/images/services/close-view-of-artificial-turf-blades-with-sand-infill-being-brushed.webp",
+    "srcset": "/images/services/close-view-of-artificial-turf-blades-with-sand-infill-being-brushed-640.webp 640w, /images/services/close-view-of-artificial-turf-blades-with-sand-infill-being-brushed.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Close view of artificial turf blades with sand infill being brushed in with a stiff broom",
+    "caption": "Example image: close view of artificial turf blades with sand infill being brushed in with a stiff broom."
+   },
+   {
+    "src": "/images/services/galvanized-gopher-wire-mesh-laid-over-a-compacted-base-before-turf.webp",
+    "srcset": "/images/services/galvanized-gopher-wire-mesh-laid-over-a-compacted-base-before-turf-640.webp 640w, /images/services/galvanized-gopher-wire-mesh-laid-over-a-compacted-base-before-turf.webp 1024w",
+    "width": 1024,
+    "height": 683,
+    "alt": "Galvanized gopher wire mesh laid over a compacted base before turf installation",
+    "caption": "Example image: galvanized gopher wire mesh laid over a compacted base before turf installation."
+   }
+  ]
+ },
+ "guides/who-to-hire": {
+  "inline": [
+   {
+    "src": "/images/services/hand-drawn-planting-plan-with-colored-plant-symbols-and-a-scale-ruler-close.webp",
+    "srcset": "/images/services/hand-drawn-planting-plan-with-colored-plant-symbols-and-a-scale-ruler-close-640.webp 640w, /images/services/hand-drawn-planting-plan-with-colored-plant-symbols-and-a-scale-ruler-close.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Hand-drawn planting plan with colored plant symbols and a scale ruler, close view, no readable lettering",
+    "caption": "Example image: hand-drawn planting plan with colored plant symbols and a scale ruler, close view, no readable lettering."
+   },
+   {
+    "src": "/images/services/completed-courtyard-garden-with-gravel-potted-citrus-and-a-small-water-bowl.webp",
+    "srcset": "/images/services/completed-courtyard-garden-with-gravel-potted-citrus-and-a-small-water-bowl-640.webp 640w, /images/services/completed-courtyard-garden-with-gravel-potted-citrus-and-a-small-water-bowl.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Completed courtyard garden with gravel, potted citrus and a small water bowl beside a stucco wall",
+    "caption": "Example image: completed courtyard garden with gravel, potted citrus and a small water bowl beside a stucco wall."
+   }
+  ]
+ },
+ "guides/xeriscape-cost": {
+  "inline": [
+   {
+    "src": "/images/services/drip-irrigation-line-with-emitters-running-to-newly-planted-lavender.webp",
+    "srcset": "/images/services/drip-irrigation-line-with-emitters-running-to-newly-planted-lavender-640.webp 640w, /images/services/drip-irrigation-line-with-emitters-running-to-newly-planted-lavender.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Drip irrigation line with emitters running to newly planted lavender",
+    "caption": "Example image: drip irrigation line with emitters running to newly planted lavender."
+   },
+   {
+    "src": "/images/services/shallow-planted-swale-that-collects-rainwater-at-the-low-point-of-a-yard.webp",
+    "srcset": "/images/services/shallow-planted-swale-that-collects-rainwater-at-the-low-point-of-a-yard-640.webp 640w, /images/services/shallow-planted-swale-that-collects-rainwater-at-the-low-point-of-a-yard.webp 1024w",
+    "width": 1024,
+    "height": 683,
+    "alt": "Shallow planted swale that collects rainwater at the low point of a yard",
+    "caption": "Example image: shallow planted swale that collects rainwater at the low point of a yard."
+   }
+  ]
+ },
+ "guides/zone-0-rules": {
+  "inline": [
+   {
+    "src": "/images/services/metal-gate-and-noncombustible-fence-section-where-a-wooden-fence-meets-a-house.webp",
+    "srcset": "/images/services/metal-gate-and-noncombustible-fence-section-where-a-wooden-fence-meets-a-house-640.webp 640w, /images/services/metal-gate-and-noncombustible-fence-section-where-a-wooden-fence-meets-a-house.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Metal gate and noncombustible fence section where a wooden fence meets a house",
+    "caption": "Example image: metal gate and noncombustible fence section where a wooden fence meets a house."
+   },
+   {
+    "src": "/images/services/wood-mulch-being-raked-away-from-the-base-of-a-stucco-house-wall.webp",
+    "srcset": "/images/services/wood-mulch-being-raked-away-from-the-base-of-a-stucco-house-wall-640.webp 640w, /images/services/wood-mulch-being-raked-away-from-the-base-of-a-stucco-house-wall.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Wood mulch being raked away from the base of a stucco house wall",
+    "caption": "Example image: wood mulch being raked away from the base of a stucco house wall."
+   }
+  ]
+ },
+ "articles/2026-water-rates": {
+  "inline": [
+   {
+    "src": "/images/services/backflow-preventer-assembly-of-brass-and-copper-beside-a-house-wall.webp",
+    "srcset": "/images/services/backflow-preventer-assembly-of-brass-and-copper-beside-a-house-wall-640.webp 640w, /images/services/backflow-preventer-assembly-of-brass-and-copper-beside-a-house-wall.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Backflow preventer assembly of brass and copper beside a house wall",
+    "caption": "Example image: backflow preventer assembly of brass and copper beside a house wall."
+   },
+   {
+    "src": "/images/services/broken-pop-up-sprinkler-head-spraying-water-sideways-at-the-edge-of-a-lawn.webp",
+    "srcset": "/images/services/broken-pop-up-sprinkler-head-spraying-water-sideways-at-the-edge-of-a-lawn-640.webp 640w, /images/services/broken-pop-up-sprinkler-head-spraying-water-sideways-at-the-edge-of-a-lawn.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Broken pop-up sprinkler head spraying water sideways at the edge of a lawn",
+    "caption": "Example image: broken pop-up sprinkler head spraying water sideways at the edge of a lawn."
+   }
+  ]
+ },
+ "articles/paver-patio-job": {
+  "inline": [
+   {
+    "src": "/images/services/polymeric-joint-sand-being-swept-into-paver-joints-with-a-push-broom.webp",
+    "srcset": "/images/services/polymeric-joint-sand-being-swept-into-paver-joints-with-a-push-broom-640.webp 640w, /images/services/polymeric-joint-sand-being-swept-into-paver-joints-with-a-push-broom.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Polymeric joint sand being swept into paver joints with a push broom",
+    "caption": "Example image: polymeric joint sand being swept into paver joints with a push broom."
+   },
+   {
+    "src": "/images/services/cracked-and-stained-old-concrete-patio-slab-behind-a-house.webp",
+    "srcset": "/images/services/cracked-and-stained-old-concrete-patio-slab-behind-a-house-640.webp 640w, /images/services/cracked-and-stained-old-concrete-patio-slab-behind-a-house.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Cracked and stained old concrete patio slab behind a house",
+    "caption": "Example “before” image: cracked and stained old concrete patio slab behind a house."
+   }
+  ]
+ },
+ "articles/zone-0-timeline": {
+  "inline": [
+   {
+    "src": "/images/services/metal-gate-and-noncombustible-fence-section-where-a-wooden-fence-meets-a-house.webp",
+    "srcset": "/images/services/metal-gate-and-noncombustible-fence-section-where-a-wooden-fence-meets-a-house-640.webp 640w, /images/services/metal-gate-and-noncombustible-fence-section-where-a-wooden-fence-meets-a-house.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Metal gate and noncombustible fence section where a wooden fence meets a house",
+    "caption": "Example image: metal gate and noncombustible fence section where a wooden fence meets a house."
+   },
+   {
+    "src": "/images/services/wood-mulch-being-raked-away-from-the-base-of-a-stucco-house-wall.webp",
+    "srcset": "/images/services/wood-mulch-being-raked-away-from-the-base-of-a-stucco-house-wall-640.webp 640w, /images/services/wood-mulch-being-raked-away-from-the-base-of-a-stucco-house-wall.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Wood mulch being raked away from the base of a stucco house wall",
+    "caption": "Example image: wood mulch being raked away from the base of a stucco house wall."
+   }
+  ]
+ }
+}

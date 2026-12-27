@@ -16,7 +16,7 @@ lng: -117.32583
 wikidataId: Q488924
 mapQuery: Oceanside, CA
 neighborhoods: [Downtown Oceanside, San Luis Rey, Guajome, Rancho Del Oro, Oceanside Harbor, The Strand]
-landmarks: [Oceanside Pier, Mission San Luis Rey, Oceanside Harbor, California Surf Museum, Oceanside Museum of Art, Top Gun House, Frontwave Arena, Mount Ecclesia]
+landmarks: [Oceanside Pier, Mission San Luis Rey, Oceanside Harbor, California Surf Museum, Oceanside Museum of Art, Frontwave Arena, Mount Ecclesia]
 routes: [Interstate 5, State Route 76, State Route 78, Coast Highway, El Camino Real, College Boulevard]
 transit: "Oceanside Transit Center, served by the Coaster, the Sprinter, Metrolink and Amtrak's Pacific Surfliner"
 nearby: [carlsbad, encinitas, fallbrook]
@@ -59,7 +59,7 @@ The County's [landscape design manual](https://www.sandiegocounty.gov/content/da
 
 Two soil series that USDA describes from sites in or beside the city explain why water can stand in yards here. The [Huerhuero series](https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HUERHUERO.html) has its type location about six kilometers northwest of Oceanside on marine terraces, and USDA rates water movement through it as very slow. The [Las Flores series](https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LAS_FLORES.html), described from a site beside State Route 78 about five miles west of Vista, pairs a loamy sand surface with a subsoil of very slow permeability.
 
-Ground of either kind takes water readily at the surface and then holds it above the tight layer, so a planting hole can fill like a bucket after rain. Drip irrigation run in short repeated cycles suits such ground better than long spray cycles, and area drains belong at the low points. Because soil maps differ from block to block, each address is looked up on the USDA [Web Soil Survey](https://websoilsurvey.nrcs.usda.gov/app/) before a design is drawn.
+Ground of either kind takes water readily at the surface and then holds it above the tight layer, so a planting hole can fill like a bucket after rain. Drip irrigation run in short repeated cycles suits such ground better than long spray cycles, and [area drains](/services/yard-drainage/) belong at the low points. Because soil maps differ from block to block, each address is looked up on the USDA [Web Soil Survey](https://websoilsurvey.nrcs.usda.gov/app/) before a design is drawn.
 
 ### Salt air on the coastal strip
 
@@ -75,7 +75,7 @@ Oceanside was among the cities where the 2025 state fire maps added very-high ha
 
 Oceanside sets its own permit thresholds for retaining walls, fences and grading, along with its own watering rules, and those figures differ from the City of San Diego numbers quoted elsewhere on this site. The city's building and planning counters and its water utilities department are the offices to ask before any work starts.
 
-California's [Model Water Efficient Landscape Ordinance](https://www.law.cornell.edu/regulations/california/23-CCR-491) sets the floor under every local version. That ordinance covers new landscapes of 500 square feet or more and rehabilitated landscapes of 2,500 square feet or more whenever the project needs a permit, plan check or design review. The City of Oceanside appears on the San Diego County Water Authority's [member agency list](https://www.sdcwa.org/annualreport/2024/resources.php), which places its customers inside the regional turf replacement program. The [rebate](https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/) is listed by SoCal Water$mart at **$2 per square foot** for up to 5,000 square feet, with funds reserved before any grass comes out and synthetic turf excluded.
+California's [Model Water Efficient Landscape Ordinance](https://www.law.cornell.edu/regulations/california/23-CCR-491) sets the floor under every local version. That ordinance covers new landscapes of 500 square feet or more and rehabilitated landscapes of 2,500 square feet or more whenever the project needs a permit, plan check or design review. The City of Oceanside appears on the San Diego County Water Authority's [member agency list](https://www.sdcwa.org/annualreport/2024/resources.php), which places its customers inside the regional [turf replacement program](/guide/turf-rebate/). The [rebate](https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/) is listed by SoCal Water$mart at **$2 per square foot** for up to 5,000 square feet, with funds reserved before any grass comes out and synthetic turf excluded.
 
 ### Associations and licensing
 

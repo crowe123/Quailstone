@@ -1,7 +1,6 @@
 // Replaces slot tokens written in markdown with real HTML:
 //   [[embed]]          one lazy map (or YouTube) iframe, from frontmatter mapQuery / videoUrl
 //   [[gallery]]        "How the work looks" images for this page, from src/data/images.json
-//   [[img:key]]        one in-article image with a caption paragraph, from the same manifest
 //   [[phone]]          the phone number as a plain tel: link, read from src/config.ts
 //   [[chips:field]]    a frontmatter string array as a chip list (neighborhoods, landmarks, routes)
 // A slot with no data is removed, so pages never render an empty block or a placeholder.
@@ -44,11 +43,6 @@ export default function rehypeSlots() {
               if (!g.length) return [];
               return [el('h3', {}, [text('How the work looks')]), el('div', { className: ['gallery'] }, g.map((i) => imgNode(i))), el('p', { className: ['cap'] }, [text('Example images of this type of work. They are not photographs of completed Quailstone Landscaping projects.')])];
             }
-            if (kind === 'img') {
-              const i = (page.inline ?? {})[arg];
-              if (!i) return [];
-              return [imgNode(i), el('p', { className: ['cap'] }, [text(i.caption ?? '')])];
-            }
             if (kind === 'phone') {
               // Phone comes from src/config.ts, the single identity file; it is never written into content.
               const cfg = fs.readFileSync(path.resolve('src/config.ts'), 'utf8');
@@ -69,5 +63,24 @@ export default function rehypeSlots() {
       });
     };
     walk(tree);
+
+    // Inline images from the manifest are placed automatically: one before each H2 after the
+    // first, and any left over as a group before the last H2. Pages never write image markup.
+    const inline = [...(page.inlineAuto ?? page.inline ?? [])];
+    if (inline.length && !tree.children.some((n) => n.type === 'element' && n.tagName === 'img')) {
+      const h2s = tree.children.map((n, i) => (n.type === 'element' && n.tagName === 'h2' ? i : -1)).filter((i) => i > -1);
+      const slots = h2s.slice(1);
+      const out = []; let k = 0;
+      tree.children.forEach((n, i) => {
+        if (slots.includes(i) && inline.length) {
+          const isLast = i === slots[slots.length - 1];
+          const take = isLast ? inline.splice(0) : inline.splice(0, 1);
+          for (const im of take) out.push(imgNode(im), el('p', { className: ['cap'] }, [text(im.caption ?? '')]));
+        }
+        out.push(n);
+      });
+      for (const im of inline) out.push(imgNode(im), el('p', { className: ['cap'] }, [text(im.caption ?? '')]));
+      tree.children = out;
+    }
   };
 }
