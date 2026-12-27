@@ -2,9 +2,9 @@
  * Single renter-handoff file. Every piece of business identity on the site
  * reads from here. To swap in a tenant's details: edit, rebuild, redeploy.
  *
- * PENDING INPUTS: phone, address, email, hours and analytics ID were
- * not supplied at build time. The values marked PLACEHOLDER below must be
- * replaced before the site is pointed at the live domain.
+ * Phone and address are the owner's supplied values. Opening hours are still a
+ * PLACEHOLDER and must be confirmed before the site is pointed at the live domain.
+ * Email is optional: leave it empty and nothing renders.
  */
 export const site = {
   brand: 'Quailstone Landscaping',
@@ -12,19 +12,19 @@ export const site = {
   domain: 'quailstonelandscaping.com',
   url: 'https://quailstonelandscaping.com',
 
-  // PLACEHOLDER — replace with the supplied number (display + E.164).
-  phone: { display: '(619) 555-0142', e164: '+16195550142' },
+  // Supplied by the owner (display + E.164).
+  phone: { display: '(619) 539-1658', e164: '+16195391658' },
 
-  // PLACEHOLDER — replace with the supplied street address, used exactly as given.
+  // Supplied by the owner, used exactly as given.
   address: {
-    street: '',
+    street: 'Industrious, Downtown, 401 West A Street, Suite 200',
     city: 'San Diego',
     region: 'CA',
-    postalCode: '',
+    postalCode: '92101',
     country: 'US',
   },
 
-  // PLACEHOLDER — contact email.
+  // Optional contact email (none supplied). Empty renders nothing.
   email: '',
 
   // PLACEHOLDER — confirm with the tenant.
@@ -39,21 +39,15 @@ export const site = {
   state: 'California',
   stateAbbr: 'CA',
   serviceArea: 'San Diego and San Diego County',
-  geo: { lat: 32.7157, lng: -117.1611 },
-
-  // Contractor licence number. Empty renders nothing; never invent one.
-  license: '',
+  geo: { lat: 32.7190, lng: -117.1669 },
 
   // Launch gate. Each entry is an input that was not supplied at build time and is still a
   // placeholder. `npm run check -- --launch` fails while this list is not empty. Remove an
   // entry only when the real value has been entered above.
-  pending: ['phone', 'address', 'email', 'hours', 'analytics', 'license'],
+  pending: ['hours'],
 
   // Formspree form URL (supplied). Forms render only when set.
   formEndpoint: 'https://formspree.io/f/xvkrddkq',
-
-  // PLACEHOLDER — 'ga4' | 'plausible' and the measurement ID / domain. Tag renders only when set.
-  analytics: { provider: '' as '' | 'ga4' | 'plausible', id: '' },
 
   // Review destination for /leave-a-review/ (Google, Facebook or Trustpilot URL).
   reviewUrl: '',

@@ -67,8 +67,6 @@ const jsonLd = graph.length ? JSON.stringify({ '@context': 'https://schema.org',
 <meta name="twitter:description" content={description} />
 <meta name="twitter:image" content={abs(image)} />
 {jsonLd && <script type="application/ld+json" set:html={jsonLd} />}
-{site.analytics.provider === 'ga4' && site.analytics.id && <><script async src={`https://www.googletagmanager.com/gtag/js?id=${site.analytics.id}`}></script><script is:inline define:vars={{ id: site.analytics.id }}>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config',id);</script></>}
-{site.analytics.provider === 'plausible' && site.analytics.id && <script defer data-domain={site.analytics.id} src="https://plausible.io/js/script.js"></script>}
 <script defer src="/agent-ready-webmcp.js"></script>
 <noscript><style>.nav{display:block;position:static;max-height:none}.nav-toggle{display:none}.site-header .bar{flex-wrap:wrap}</style></noscript>
 </head>

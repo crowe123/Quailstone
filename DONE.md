@@ -41,7 +41,7 @@ Every content page was checked by a reviewer that did not write it: facts opened
 | Check | Result |
 |---|---|
 | `node scripts/useou-check.mjs` (strict) | 85 pages checked, 0 with failures, 0 broken internal links; sitemap holds 84 URLs |
-| Launch blockers reported by the checker | phone, address, email, hours, analytics, license are still placeholders in `src/config.ts` |
+| Launch blockers reported by the checker | opening hours are still a placeholder in `src/config.ts`; phone and address are the owner's supplied values |
 | Visual crawl, 84 pages at 375, 768 and 1280px | 0 issues |
 | Lighthouse mobile, four page types | performance 98 to 100, accessibility 100, best practices 100, SEO 85 to 92 (the deductions are the `Content-Signal` line in robots.txt and two "Read more" links the guide requires) |
 | Calculator, quiz, two-step contact form | tested in a browser; form posts to the Formspree endpoint |

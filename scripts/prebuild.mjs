@@ -2,6 +2,9 @@
 // WebMCP script in agent-skills/index.json always matches the file that ships.
 import fs from 'node:fs';
 import crypto from 'node:crypto';
+// Clear Astro's content cache first. Rendered markdown is cached, and the phone number is
+// written into it, so a stale cache would ship an old number after config.ts changes.
+fs.rmSync('.astro-cache', { recursive: true, force: true });
 const cfg = fs.readFileSync('src/config.ts', 'utf8');
 const pick = (re) => cfg.match(re)?.[1] ?? '';
 const brand = pick(/brand: '([^']+)'/), url = pick(/url: '([^']+)'/);
