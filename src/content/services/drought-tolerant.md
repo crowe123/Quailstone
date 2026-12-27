@@ -8,7 +8,7 @@ h1: Drought-Tolerant Landscaping
 searchPhrase: drought tolerant landscaping san diego
 entity: drought-tolerant landscaping
 blurb: Low-water planting, drip irrigation, mulch and rainwater capture designed around San Diego County's coastal, mesa and inland climates.
-lead: '<a href="/">Quailstone Landscaping</a> builds drought-tolerant landscaping across San Diego County, grouping plants by water need under City Landscape Standards that set yearly water demand at 40 inches on the coast and 57 inches inland, with the 3-inch mulch layer California''s model ordinance requires.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges drought-tolerant landscaping across San Diego County, with plants grouped by water need under City Landscape Standards that set yearly water demand at 40 inches on the coast and 57 inches inland, and the 3-inch mulch layer California''s model ordinance requires.'
 prompt: "Drought-tolerant landscaping in San Diego, from one parkway strip to a full front yard: call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 standards:
@@ -68,7 +68,7 @@ sources:
 
 ## What drought-tolerant landscaping means in San Diego County
 
-Quailstone Landscaping treats a drought-tolerant landscape as one system of soil, plants, irrigation and mulch, because a low-water plant list alone does not lower a water bill. Rainfall at San Diego International Airport averages [9.79 inches of rain a year](https://www.weather.gov/source/sgx/climate/LAXWRKPCP), and UC Master Gardeners place the start of the rainy season in late fall, so every garden in the region has to carry itself through a long dry stretch each year.
+A drought-tolerant landscape works as one system of soil, plants, irrigation and mulch, because a low-water plant list alone does not lower a water bill. Rainfall at San Diego International Airport averages [9.79 inches of rain a year](https://www.weather.gov/source/sgx/climate/LAXWRKPCP), and UC Master Gardeners place the start of the rainy season in late fall, so every garden in the region has to carry itself through a long dry stretch each year.
 
 ### Xeriscape, water-wise and WaterSmart describe one approach
 
@@ -76,11 +76,11 @@ The older name for this kind of garden is xeriscape, and [Denver Water sets the 
 
 ### Hydrozones group plants by thirst
 
-Under City of San Diego code, [plant materials must be grouped into hydrozones](https://docs.sandiego.gov/municode/MuniCodeChapter14/Ch14Art02Division04.pdf), meaning areas of species with similar water needs. The City's [Landscape Standards](https://www.sandiego.gov/sites/default/files/dsdldc_landscapestandards_2016-04-05.pdf) add soil, sun and shade as grouping factors, and they state that the thirstier class sets the water calculation whenever a hydrozone mixes classes. Quailstone gives each hydrozone its own valve, so that a bed of sages is never watered on the schedule a vegetable bed needs. Exposure separates valves as well, because a south-facing bank dries out days before a shaded side yard does.
+Under City of San Diego code, [plant materials must be grouped into hydrozones](https://docs.sandiego.gov/municode/MuniCodeChapter14/Ch14Art02Division04.pdf), meaning areas of species with similar water needs. The City's [Landscape Standards](https://www.sandiego.gov/sites/default/files/dsdldc_landscapestandards_2016-04-05.pdf) add soil, sun and shade as grouping factors, and they state that the thirstier class sets the water calculation whenever a hydrozone mixes classes. Each hydrozone is given its own valve, so that a bed of sages is never watered on the schedule a vegetable bed needs. Exposure separates valves as well, because a south-facing bank dries out days before a shaded side yard does.
 
 ### The water-use ratings behind a plant list
 
-The state's model ordinance refers to WUCOLS, a University of California classification that rates landscape species by region, with very low, low and moderate among its water-use classes. The County of San Diego prints those ratings beside each species on its [list of California native plants](https://www.sandiegocounty.gov/content/dam/sdc/dpw/WATERSHED_PROTECTION_PROGRAM/WatershedRebates/WRP/PDF/RS_CA_Natives_Plants.pdf), which makes the list a practical starting point for a homeowner. Quailstone writes the rating into the plant schedule for every species, so the reasoning behind each hydrozone can be checked.
+The state's model ordinance refers to WUCOLS, a University of California classification that rates landscape species by region, with very low, low and moderate among its water-use classes. The County of San Diego prints those ratings beside each species on its [list of California native plants](https://www.sandiegocounty.gov/content/dam/sdc/dpw/WATERSHED_PROTECTION_PROGRAM/WatershedRebates/WRP/PDF/RS_CA_Natives_Plants.pdf), which makes the list a practical starting point for a homeowner. WUCOLS ratings are written into the plant schedule for every species, so the reasoning behind each hydrozone can be checked.
 
 ## Drought tolerant landscaping San Diego plant palettes by setting
 
@@ -88,7 +88,7 @@ San Diego County spans several growing climates, and the City of San Diego puts 
 
 ### Coastal communities
 
-La Jolla, Pacific Beach, Ocean Beach and the Peninsula are each assigned **40 inches a year**, the lowest figure in the City's table. Quailstone's coastal palettes draw on succulents such as aeonium, aloe and dudleya, all named on the regional [Nifty 50 plant list](https://www.sandiego.gov/sites/default/files/legacy/water/pdf/conservation/Nifty50plants.pdf), with toyon and lemonade berry as taller structure behind them. Both shrubs carry a very low water rating on the County's native list. The [La Jolla area page](/areas/la-jolla/) describes coastal lots in more detail.
+La Jolla, Pacific Beach, Ocean Beach and the Peninsula are each assigned **40 inches a year**, the lowest figure in the City's table. Coastal palettes draw on succulents such as aeonium, aloe and dudleya, all named on the regional [Nifty 50 plant list](https://www.sandiego.gov/sites/default/files/legacy/water/pdf/conservation/Nifty50plants.pdf), with toyon and lemonade berry as taller structure behind them. Both shrubs carry a very low water rating on the County's native list. The [La Jolla area page](/areas/la-jolla/) describes coastal lots in more detail.
 
 ### Mesa communities
 
@@ -112,7 +112,7 @@ Three things decide whether a low-water plant list performs as rated: soil prepa
 
 ### Soil preparation under the state ordinance
 
-California's model ordinance sets a default for projects that fall under it: compost at [four cubic yards per thousand square feet](https://www.law.cornell.edu/regulations/california/23-CCR-492), worked into the top six inches. Ground that already tests above six percent organic matter is exempt, and the rule gives way where a soil test advises against compost. Guidance from UC for native plants points the other way, since its [first-year tip sheet](https://ucanr.edu/sites/default/files/2025-06/Native%20Plants%20Tips-single.pdf) says fertilizers and amendments are typically not needed. Quailstone therefore amends by hydrozone, with compost where the ordinance or the plants call for it and lean native soil under chaparral species. For each address, soil type is checked against the [USDA Web Soil Survey](https://websoilsurvey.nrcs.usda.gov/app/), because clay and fast-draining granitic soil need different emitter spacing and run times.
+California's model ordinance sets a default for projects that fall under it: compost at [four cubic yards per thousand square feet](https://www.law.cornell.edu/regulations/california/23-CCR-492), worked into the top six inches. Ground that already tests above six percent organic matter is exempt, and the rule gives way where a soil test advises against compost. Guidance from UC for native plants points the other way, since its [first-year tip sheet](https://ucanr.edu/sites/default/files/2025-06/Native%20Plants%20Tips-single.pdf) says fertilizers and amendments are typically not needed. Soil is therefore amended by hydrozone, with compost where the ordinance or the plants call for it and lean native soil under chaparral species. For each address, soil type is checked against the [USDA Web Soil Survey](https://websoilsurvey.nrcs.usda.gov/app/), because clay and fast-draining granitic soil need different emitter spacing and run times.
 
 ### Mulch depth and type
 
@@ -153,7 +153,7 @@ SoCal Water$mart lists a rebate of [**$2.00 per square foot**](https://socalwate
 
 ### Rainwater capture features
 
-SoCal Water$mart lists the [features that satisfy the stormwater condition](https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/sustainable-approach/): rain gardens, rock gardens, vegetated swales, dry river beds, berms, and rain barrels or cisterns. A rain garden is a planted depression filled with a loose soil mix, while a rock garden stores water between stones and can be walked on. A fall of at least two percent is recommended along a swale, so that gravity moves the water. Because clay soil drains slowly, Quailstone sizes a basin to the roof or paving that feeds it and sets an overflow route away from the house. [Yard drainage](/services/yard-drainage/) covers sites where runoff is already a problem.
+SoCal Water$mart lists the [features that satisfy the stormwater condition](https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/sustainable-approach/): rain gardens, rock gardens, vegetated swales, dry river beds, berms, and rain barrels or cisterns. A rain garden is a planted depression filled with a loose soil mix, while a rock garden stores water between stones and can be walked on. A fall of at least two percent is recommended along a swale, so that gravity moves the water. Clay soil drains slowly, so a basin is sized to the roof or paving that feeds it and an overflow route is set away from the house. [Yard drainage](/services/yard-drainage/) covers sites where runoff is already a problem.
 
 ### Rain barrels and their limits
 
@@ -178,13 +178,13 @@ Drought-tolerant projects are priced by area and by the parts involved, and few 
 
 ### The gap in local figures
 
-No published per-square-foot price exists in San Diego for a complete lawn-to-low-water conversion, as far as Quailstone could verify. Staples Landscaping's calculator prices the parts separately, and adding those ranges together is arithmetic on one contractor's figures and not a market survey. Install-It-Direct publishes prices from its own signed contracts, but the firm [takes projects from twenty-five thousand dollars](https://www.installitdirect.com/pricing/), so its figures describe full remodels. LawnStarter's range is national, and San Diego labor and disposal costs are not reflected in it. The [xeriscape cost guide](/guide/xeriscape-cost/) sets these sources side by side, and the [cost calculator](/tools/cost-calculator/) gives a range for a measured yard.
+No published per-square-foot price exists in San Diego for a complete lawn-to-low-water conversion, as far as could be verified for this page. Staples Landscaping's calculator prices the parts separately, and adding those ranges together is arithmetic on one contractor's figures and not a market survey. Install-It-Direct publishes prices from its own signed contracts, but the firm [takes projects from twenty-five thousand dollars](https://www.installitdirect.com/pricing/), so its figures describe full remodels. LawnStarter's range is national, and San Diego labor and disposal costs are not reflected in it. The [xeriscape cost guide](/guide/xeriscape-cost/) sets these sources side by side, and the [cost calculator](/tools/cost-calculator/) gives a range for a measured yard.
 
 ### What moves the price
 
 Container size is an easily overlooked cost, because larger plants raise the price and UC advice does not favor them. According to UC's fall planting notes, there is no need to pay for larger plants, and four-inch and one-gallon pots transplant well. The rebate's tree option is the exception, since the Water Authority's flyer requires a fifteen-gallon or larger tree for the extra payment. An irrigation retrofit, the Staples calculator notes, costs less than a new mainline run. Access through a narrow side gate and the cost of hauling away the old lawn account for much of the remaining difference between bids.
 
-### What a Quailstone scope includes
+### What a drought-tolerant scope includes
 
 - A measured plan of the lawn and beds in square feet
 - A plant schedule with botanical names, container sizes and water-use ratings
@@ -225,7 +225,7 @@ The City of San Diego is applying the state's [Zone Zero requirements](https://w
 ## How a drought-tolerant conversion runs
 
 <ol class="steps">
-<li><span class="step-label">Step 1</span><span class="step-title">Measure and reserve</span><p>Quailstone measures the lawn, tests the existing irrigation and prepares the plan a rebate reservation needs before any grass is disturbed.</p></li>
+<li><span class="step-label">Step 1</span><span class="step-title">Measure and reserve</span><p>The lawn is measured, the existing irrigation is tested and the plan a rebate reservation needs is prepared before any grass is disturbed.</p></li>
 <li><span class="step-label">Step 2</span><span class="step-title">Remove the lawn and shape the ground</span><p>The grass comes out by the method that suits its species, and basins or swales are graded while the soil is open.</p></li>
 <li><span class="step-label">Step 3</span><span class="step-title">Irrigation, soil and planting</span><p>Drip lines are laid by hydrozone, soil is prepared bed by bed, and plants are set at the spacing their mature size requires.</p></li>
 <li><span class="step-label">Step 4</span><span class="step-title">Mulch, program and hand over</span><p>Mulch goes down after the drip system has been run and checked, and the controller is set to the first establishment schedule.</p></li>

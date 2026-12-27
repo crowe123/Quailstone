@@ -8,7 +8,7 @@ h1: Landscape Design
 searchPhrase: landscape design san diego
 entity: landscape design
 blurb: Measured site plans, planting and irrigation plans, and water budget paperwork for San Diego County yards, drawn before anything is built.
-lead: '<a href="/">Quailstone Landscaping</a> rests each landscape design for a San Diego County yard on two rules: California''s water-efficient landscape ordinance, which requires a water budget above 2,500 square feet, and Business and Professions Code section 5641, which reserves grading plans for licensed professionals.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges landscape design for San Diego County yards, work that rests on two rules: California''s water-efficient landscape ordinance, which requires a water budget above 2,500 square feet, and Business and Professions Code section 5641, which reserves grading plans for licensed professionals.'
 prompt: "Landscape design in San Diego, from a planting plan to a full plan set: call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 standards:
@@ -76,11 +76,11 @@ Landscape design is the set of drawings and calculations that fixes a yard's lay
 
 ### Site analysis
 
-Quailstone Landscaping begins a design with measurements, because every later sheet is drawn over the base plan that the site visit produces. Property lines, easements, utility meters, existing trees, door thresholds and the roof drip line are plotted to scale, together with the direction that water runs in a storm. Soil is checked by hand and against the [USDA Web Soil Survey](https://websoilsurvey.nrcs.usda.gov/app/), which shows the mapped soil series for an address. Sun and shade are recorded for each side of the house, since a north-facing bed and a west-facing bed cannot share a plant list.
+A landscape design begins with measurements, because every later sheet is drawn over the base plan that the site visit produces. Property lines, easements, utility meters, existing trees, door thresholds and the roof drip line are plotted to scale, together with the direction that water runs in a storm. Soil is checked by hand and against the [USDA Web Soil Survey](https://websoilsurvey.nrcs.usda.gov/app/), which shows the mapped soil series for an address. Sun and shade are recorded for each side of the house, since a north-facing bed and a west-facing bed cannot share a plant list.
 
 ### Concept plan
 
-The concept plan arranges the yard into uses: where people sit, cook, play and walk, and where planting screens a view or frames one. Design at this stage is deliberately loose, and two or three alternatives are compared before lines are fixed. California law lets any person prepare [conceptual drawings for a single-family dwelling](https://california.public.law/codes/business_and_professions_code_section_5641), so **no state license is needed to draw this sheet**. Quailstone marks approximate areas in square feet on each concept, which allows a rough construction budget to be tested before detailed drawing begins.
+The concept plan arranges the yard into uses: where people sit, cook, play and walk, and where planting screens a view or frames one. Design at this stage is deliberately loose, and two or three alternatives are compared before lines are fixed. California law lets any person prepare [conceptual drawings for a single-family dwelling](https://california.public.law/codes/business_and_professions_code_section_5641), so **no state license is needed to draw this sheet**. Approximate areas are marked in square feet on each concept, which allows a rough construction budget to be tested before detailed drawing begins.
 
 ### Planting plan
 
@@ -92,7 +92,7 @@ The irrigation plan shows the point of connection, the valves, the pipe runs and
 
 ### Grading and drainage plan
 
-The grading plan shows finished elevations, the height of slopes and the path that runoff takes to a legal discharge point. State regulations require a [grading design plan](https://www.law.cornell.edu/regulations/california/23-CCR-493.2.1) to be **signed by a licensed professional**, and the licensing law says the same of any site alteration that needs grading and drainage plans. Quailstone Landscaping therefore treats this sheet as work for a landscape architect or civil engineer whenever the ground is being reshaped.
+The grading plan shows finished elevations, the height of slopes and the path that runoff takes to a legal discharge point. State regulations require a [grading design plan](https://www.law.cornell.edu/regulations/california/23-CCR-493.2.1) to be **signed by a licensed professional**, and the licensing law says the same of any site alteration that needs grading and drainage plans. Grading sheets are therefore work for a landscape architect or civil engineer whenever the ground is being reshaped.
 
 ### Construction drawings
 
@@ -204,7 +204,7 @@ California's [Civil Code section 4735](https://california.public.law/codes/civil
 
 ### How review has to be run
 
-California's [Civil Code section 4765](https://california.public.law/codes/civil_code_section_4765) requires an association to follow a fair, reasonable and expeditious procedure when its documents call for approval of a change. Decisions must be made in good faith and in writing, and a disapproval must explain the reason and describe how to ask the board to reconsider. Applications that state plant names, sizes, materials and colors leave a reviewer little to query. Quailstone prepares the plan sheets in the form an architectural committee asks for, so that the same drawings serve the association and the builder.
+California's [Civil Code section 4765](https://california.public.law/codes/civil_code_section_4765) requires an association to follow a fair, reasonable and expeditious procedure when its documents call for approval of a change. Decisions must be made in good faith and in writing, and a disapproval must explain the reason and describe how to ask the board to reconsider. Applications that state plant names, sizes, materials and colors leave a reviewer little to query. Plan sheets are prepared in the form an architectural committee asks for, so that the same drawings serve the association and the builder.
 
 ### Designing for the turf rebate
 
@@ -246,7 +246,7 @@ Hourly billing suits a consultation or a small planting plan, where the scope is
 ## How a landscape design project runs
 
 <ol class="steps">
-<li><span class="step-label">Step 1</span><span class="step-title">Site visit and base plan</span><p>Quailstone measures the yard, records sun, soil, slope and drainage, and draws a scaled base plan that every later sheet is built on.</p></li>
+<li><span class="step-label">Step 1</span><span class="step-title">Site visit and base plan</span><p>The yard is measured, sun, soil, slope and drainage are recorded, and a scaled base plan is drawn that every later sheet is built on.</p></li>
 <li><span class="step-label">Step 2</span><span class="step-title">Concept and budget check</span><p>Alternative layouts are drawn with areas in square feet, and each is tested against a construction budget before one is chosen.</p></li>
 <li><span class="step-label">Step 3</span><span class="step-title">Plan sheets and calculations</span><p>The planting and irrigation plans are drawn, the water budget is calculated where the ordinance applies, and any grading sheet goes to a licensed professional.</p></li>
 <li><span class="step-label">Step 4</span><span class="step-title">Review, revisions and handover</span><p>The set goes to the association or the local agency where review is required, comments are answered, and the final sheets are issued for pricing.</p></li>

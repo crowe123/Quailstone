@@ -7,7 +7,7 @@ description: "Preparing a San Diego yard for Santa Ana winds: what a Red Flag Wa
 h1: Santa Ana Wind Yard Preparation
 searchPhrase: santa ana wind yard preparation
 entity: Santa Ana wind yard preparation
-lead: '<a href="/">Quailstone Landscaping</a> bases Santa Ana wind yard preparation on two published rules: the National Weather Service issues a Red Flag Warning for ongoing or imminent critical fire weather, and the City of San Diego manages brush across 100 feet from any structure.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes this Santa Ana wind yard preparation guide around two rules: the National Weather Service issues a Red Flag Warning for ongoing or imminent critical fire weather, and the City of San Diego manages brush across 100 feet from any structure.'
 prompt: "For brush clearing before fire weather in San Diego County, call Quailstone Landscaping."
 related:
   - { href: /services/brush-clearing/, label: "Brush clearing" }
@@ -69,7 +69,7 @@ The City's [defensible space page](https://www.sandiego.gov/fire/community-risk-
 
 ### Brush out to 100 feet
 
-**The City divides brush management into three zones that extend 100 feet from any structure**, and owners in Very High Fire Severity Zones are responsible for all three. In Zone 1, plants should be less than 4 feet tall and fire resistant, with trees excepted. Farther out, Zone 2 is thinned by half, and the plants that remain are pruned to open space between them. The City's page adds two limits that are easy to miss: some plant cover must stay to protect the soil, and grading native soil or habitat is prohibited. Quailstone Landscaping measures each zone from the structure and marks what stays before any cutting, and the [brush clearing page](/services/brush-clearing/) describes that scope.
+**The City divides brush management into three zones that extend 100 feet from any structure**, and owners in Very High Fire Severity Zones are responsible for all three. In Zone 1, plants should be less than 4 feet tall and fire resistant, with trees excepted. Farther out, Zone 2 is thinned by half, and the plants that remain are pruned to open space between them. The City's page adds two limits that are easy to miss: some plant cover must stay to protect the soil, and grading native soil or habitat is prohibited. Brush clearing starts with each zone measured from the structure and the plants that stay marked before any cutting, and the [brush clearing page](/services/brush-clearing/) describes that scope.
 
 ### The bird breeding season
 

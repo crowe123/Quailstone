@@ -7,7 +7,7 @@ description: "A typical paver patio installation in order: utility marking, a 4-
 h1: Paver Patio Installation
 searchPhrase: paver patio installation steps
 entity: paver patio installation
-lead: '<a href="/">Quailstone Landscaping</a> sets out a typical paver patio installation below, following CMHA guidance of a 4-inch compacted base and 1 inch of bedding sand under pavers that meet the 8,000 psi strength required by ASTM C936.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes this walkthrough of a typical paver patio installation, which follows CMHA guidance of a 4-inch compacted base and 1 inch of bedding sand under pavers that meet the 8,000 psi strength required by ASTM C936.'
 prompt: "For a paver patio in San Diego County, call Quailstone Landscaping."
 related:
   - { href: /services/pavers/, label: "Paver patios and driveways" }
@@ -31,7 +31,7 @@ From above, paver work looks simple, because the finished surface hides nearly e
 
 ### An illustrative job, not a customer story
 
-Quailstone Landscaping wrote this page as a description of a typical job, and no real address, client or calendar sits behind it. The sequence and the figures come from the [construction tech note](https://www.cmha.org/resource/pav-tec-002/) of the Concrete Masonry and Hardscapes Association, the trade body whose guidance governs interlocking concrete pavement. That note was written for design professionals and contractors, and a patio counts as a pedestrian area within it. Readers comparing bids can use the same sequence as a checklist, since a written scope should name each layer described here.
+Quailstone Landscaping publishes this page as a description of a typical job, and no real address, client or calendar sits behind it. The sequence and the figures come from the [construction tech note](https://www.cmha.org/resource/pav-tec-002/) of the Concrete Masonry and Hardscapes Association, the trade body that publishes construction guidelines for interlocking concrete pavement. That note was written for design professionals and contractors, and a patio counts as a pedestrian area within it. Readers comparing bids can use the same sequence as a checklist, since a written scope should name each layer described here.
 
 ### What published local prices include
 
@@ -54,7 +54,7 @@ Every layer goes down in a fixed order, and each layer has to be finished before
 
 ### Layout, slope and utility marking
 
-CMHA recommends a surface slope of at least 1.5 percent, which carries water off the patio and away from the house. Quailstone Landscaping sets that fall in the layout, because a slope cannot be added once the base is compacted flat. Utility marking comes before excavation on every job. The national [811 service](https://811beforeyoudig.com/) is free, and it asks anyone who plans to dig to make contact a few business days ahead so that buried lines can be marked with paint or flags. Irrigation pipe and low-voltage cable already in the yard are located as well, and sleeves are laid under the new paving for future lines.
+CMHA recommends a surface slope of at least 1.5 percent, which carries water off the patio and away from the house. Paver layout sets that fall at the start, because a slope cannot be added once the base is compacted flat. Utility marking comes before excavation on every job. The national [811 service](https://811beforeyoudig.com/) is free, and it asks anyone who plans to dig to make contact a few business days ahead so that buried lines can be marked with paint or flags. Irrigation pipe and low-voltage cable already in the yard are located as well, and sleeves are laid under the new paving for future lines.
 
 ### Excavation and haul-off
 
@@ -110,7 +110,7 @@ The City's [Zone Zero announcement](https://www.sandiego.gov/sites/default/files
 
 ### Where jobs differ
 
-Staples names access, soil and material selection as the things that move a landscape price most. Rock and pavers carried through a narrow side gate take longer to place than material moved by machine. Clay soil adds base depth and sometimes a drain, which the [yard drainage page](/services/yard-drainage/) covers. Pattern and paver choice change the number of cuts. Quailstone Landscaping states the base depth, the sand type and the edge restraint in each written scope, and the [pavers page](/services/pavers/) lists what that scope contains.
+Staples names access, soil and material selection as the things that move a landscape price most. Rock and pavers carried through a narrow side gate take longer to place than material moved by machine. Clay soil adds base depth and sometimes a drain, which the [yard drainage page](/services/yard-drainage/) covers. Pattern and paver choice change the number of cuts. Paver scopes in writing state the base depth, the sand type and the edge restraint, and the [pavers page](/services/pavers/) lists what such a scope contains.
 
 ## Common misunderstandings about paver patios
 

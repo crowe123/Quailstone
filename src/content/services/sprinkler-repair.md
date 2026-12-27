@@ -8,7 +8,7 @@ h1: Sprinkler Repair
 searchPhrase: sprinkler repair san diego
 entity: sprinkler repair
 blurb: Zone-by-zone diagnosis and repair of valves, heads, pipe, wiring and controllers, plus spray-to-drip conversion, for San Diego County yards.
-lead: '<a href="/">Quailstone Landscaping</a> handles sprinkler repair across San Diego County, from stuck valves and broken heads to drip conversion, where City of San Diego rules confine watering to before 10 a.m. or after 6 p.m. and WaterSense labeled controllers qualify for a regional rebate.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges sprinkler repair across San Diego County, from stuck valves and broken heads to drip conversion, where City of San Diego rules confine watering to before 10 a.m. or after 6 p.m. and WaterSense labeled controllers qualify for a regional rebate.'
 prompt: "Sprinkler repair in San Diego, from one broken head to a full zone: call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 standards:
@@ -66,15 +66,15 @@ sources:
 
 ## How a sprinkler fault is traced, zone by zone
 
-Quailstone Landscaping starts a sprinkler repair by finding out where the water is going, because the part that looks broken is often not the part that failed. A dry patch of lawn can come from a clogged nozzle, a valve that only half opens, low pressure on that line or a controller that skips the station, and each cause has a different fix.
+Sprinkler repair starts with finding out where the water is going, because the part that looks broken is often not the part that failed. A dry patch of lawn can come from a clogged nozzle, a valve that only half opens, low pressure on that line or a controller that skips the station, and each cause has a different fix.
 
 ### Reading the water meter
 
-The water meter is the first leak detection tool on any residential property. EPA advises homeowners to [check the meter before and after a period when no water is being used](https://www.epa.gov/watersense/fix-leak-week), since any change in the reading points to a leak. Quailstone then closes the irrigation shut-off valve and reads the meter again, which separates a leak in the irrigation system from a leak in the house plumbing.
+The water meter is the first leak detection tool on any residential property. EPA advises homeowners to [check the meter before and after a period when no water is being used](https://www.epa.gov/watersense/fix-leak-week), since any change in the reading points to a leak. The irrigation shut-off valve is then closed and the meter read again, which separates a leak in the irrigation system from a leak in the house plumbing.
 
 ### Running each valve in turn
 
-Valves are opened one at a time from the controller, and each zone is walked while the water is on. Quailstone flags every sprinkler head that fails to pop up, sprays the pavement, leaks at its base or is blocked by grass, along with any wet ground that has no head near it. EPA's WaterSense program sums up the same routine as [inspect, connect, direct and select](https://www.epa.gov/watersense/sprinkler-spruce-up), and the agency recommends [a monthly inspection](https://www.epa.gov/watersense/watering-tips) for leaks and clogged heads.
+Valves are opened one at a time from the controller, and each zone is walked while the water is on. Every sprinkler head that fails to pop up, sprays the pavement, leaks at its base or is blocked by grass is flagged, along with any wet ground that has no head near it. EPA's WaterSense program sums up the same routine as [inspect, connect, direct and select](https://www.epa.gov/watersense/sprinkler-spruce-up), and the agency recommends [a monthly inspection](https://www.epa.gov/watersense/watering-tips) for leaks and clogged heads.
 
 ### Measuring water pressure
 
@@ -82,11 +82,11 @@ Static water pressure is read with a gauge at a hose bib before any part is repl
 
 ### Testing the controller and the wiring
 
-Controllers send a low-voltage signal down a buried wire to a solenoid on each valve. Quailstone measures the resistance of every station from the controller terminals with a multimeter, because [Rain Bird's troubleshooting guidance](https://www.rainbird.com/professionals/multimeter-operation-radio-shack-22-179) treats a solenoid that reads between 20 and 60 ohms as good. A reading far above that range points to a broken wire or a bad splice, while a reading far below that range points to a shorted solenoid.
+Controllers send a low-voltage signal down a buried wire to a solenoid on each valve. A multimeter measures the resistance of every station from the controller terminals, because [Rain Bird's troubleshooting guidance](https://www.rainbird.com/professionals/multimeter-operation-radio-shack-22-179) treats a solenoid that reads between 20 and 60 ohms as good. A reading far above that range points to a broken wire or a bad splice, while a reading far below that range points to a shorted solenoid.
 
 ### The written findings
 
-Quailstone then lists each problem by zone, with the part, the quantity and the reason for the repair. A homeowner can see from that list which items stop a leak today and which are upgrades that can wait. The written estimate is priced line by line, so one repair can be approved without the rest.
+Each problem is then listed by zone, with the part, the quantity and the reason for the repair. A homeowner can see from that list which items stop a leak today and which are upgrades that can wait. The written estimate is priced line by line, so one repair can be approved without the rest.
 
 ## What sprinkler repair San Diego systems need most often
 
@@ -166,7 +166,7 @@ The City bills single-family water in tiers, and the top residential tier is [**
 
 ### Outside the City of San Diego
 
-Other cities and water districts in the county set their own watering days, hours and leak rules, and those rules differ from the City's. The San Diego County Water Authority provides [an address lookup](https://www.sdcwa.org/find-your-water-district/) that names the agency serving a property. Quailstone checks which agency applies before a controller is programmed.
+Other cities and water districts in the county set their own watering days, hours and leak rules, and those rules differ from the City's. The San Diego County Water Authority provides [an address lookup](https://www.sdcwa.org/find-your-water-district/) that names the agency serving a property. Controllers are programmed only after the agency that applies has been checked.
 
 ### The City's free water survey
 
@@ -242,7 +242,7 @@ InterNACHI's [life expectancy chart for homes](https://www.nachi.org/life-expect
 ## How a sprinkler repair visit runs
 
 <ol class="steps">
-<li><span class="step-label">Step 1</span><span class="step-title">Meter check and zone test</span><p>Quailstone reads the water meter, runs every valve from the controller and flags each fault where it stands.</p></li>
+<li><span class="step-label">Step 1</span><span class="step-title">Meter check and zone test</span><p>The water meter is read, every valve is run from the controller and each fault is flagged where it stands.</p></li>
 <li><span class="step-label">Step 2</span><span class="step-title">Pressure and electrical readings</span><p>Static pressure is measured at a hose bib, and each station's wiring is tested from the controller terminals.</p></li>
 <li><span class="step-label">Step 3</span><span class="step-title">Written findings and repair</span><p>The faults are listed by zone with parts and quantities, and the approved repairs are made with matching parts.</p></li>
 <li><span class="step-label">Step 4</span><span class="step-title">Retest and schedule</span><p>Each repaired zone is run again, the controller is programmed to the local watering rules, and the schedule is left in writing.</p></li>

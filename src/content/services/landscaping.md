@@ -8,7 +8,7 @@ h1: Landscaping
 searchPhrase: landscaping san diego
 entity: landscaping
 blurb: Design, hardscape, planting, irrigation, lawns and upkeep for San Diego County yards, with published price ranges.
-lead: '<a href="/">Quailstone Landscaping</a> handles landscaping across San Diego County, from custom hardscaping and backyard renovations to artificial turf, drainage on sloped yards and lawn maintenance, where City Landscape Standards put yearly water demand at 40 inches on the coast and 57 inches inland.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges landscaping across San Diego County, from custom hardscaping and backyard renovations to artificial turf, drainage on sloped yards and lawn maintenance, where City Landscape Standards put yearly water demand at 40 inches on the coast and 57 inches inland.'
 prompt: "Landscaping in San Diego, from one sprinkler zone to a full backyard: call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 standards:
@@ -66,11 +66,11 @@ sources:
 
 ## What happens on the first visit
 
-Quailstone Landscaping starts every project with a site walk, because a yard's soil, slope, water pressure and sun exposure decide more of the price than the plant list does. The visit ends with the measurements that the written scope is built on.
+San Diego landscaping projects start with a site walk, because a yard's soil, slope, water pressure and sun exposure decide more of the price than the plant list does. The visit ends with the measurements that the written scope is built on.
 
 ### Measuring the site
 
-Quailstone measures each planting bed, lawn and paved surface in square feet, since California's water rules and most contractor pricing are both set by area. Property lines, easements, utility meters and the roof drip line are marked on the same sketch, so that later choices about walls, trees and drainage start from the real boundaries.
+Each planting bed, lawn and paved surface is measured in square feet, since California's water rules and most contractor pricing are both set by area. Property lines, easements, utility meters and the roof drip line are marked on the same sketch, so that later choices about walls, trees and drainage start from the real boundaries.
 
 ### Reading the soil and the slope
 
@@ -82,7 +82,7 @@ Static water pressure is read at a hose bib with a gauge before any design work 
 
 ### The written scope
 
-Quailstone then writes the scope as line items with quantities: square feet of pavers, linear feet of drain, number of irrigation zones, plant counts by container size. A homeowner can compare that document against another bid line by line, which a lump-sum figure never allows.
+The scope is then written as line items with quantities: square feet of pavers, linear feet of drain, number of irrigation zones, plant counts by container size. A homeowner can compare that document against another bid line by line, which a lump-sum figure never allows.
 
 ## How landscaping San Diego yards changes from the coast to the inland valleys
 
@@ -102,7 +102,7 @@ Rancho Bernardo is assigned **57 inches a year**, which means the same lawn need
 
 ### Plants that suit each zone
 
-Coastal yards suit plants that tolerate salt air and cool summers, so succulents such as aeonium and Shaw's agave, along with lemonade berry and coyote brush, hold up well within sight of the ocean. Mesa and canyon-rim gardens are the natural home of the county's chaparral and coastal sage scrub plants, which is why toyon, Cleveland sage, California buckwheat and manzanita establish there with little summer water once their roots are down. Inland valleys ask for plants that take reflected heat and occasional frost, and deer grass, palo verde and California fuchsia are reliable choices where a coastal succulent would burn. Quailstone Landscaping groups plants by water need rather than by appearance, because a thirsty shrub placed among dry-climate natives forces the whole bed to be overwatered.
+Coastal yards suit plants that tolerate salt air and cool summers, so succulents such as aeonium and Shaw's agave, along with lemonade berry and coyote brush, hold up well within sight of the ocean. Mesa and canyon-rim gardens are the natural home of the county's chaparral and coastal sage scrub plants, which is why toyon, Cleveland sage, California buckwheat and manzanita establish there with little summer water once their roots are down. Inland valleys ask for plants that take reflected heat and occasional frost, and deer grass, palo verde and California fuchsia are reliable choices where a coastal succulent would burn. Plants are grouped by water need rather than by appearance, because a thirsty shrub placed among dry-climate natives forces the whole bed to be overwatered.
 
 ### Rain, soil and gophers
 
@@ -140,7 +140,7 @@ Drip tubing waters shrubs and trees at the root, and rotating nozzles water any 
 
 Landscape trades have to follow one another in a fixed sequence, and work done out of order usually has to be done twice. Drainage pipe and irrigation sleeves go under a patio before the base rock is compacted, since cutting into finished paving later costs several times as much as laying a spare sleeve at the start. Soil is amended before planting and after heavy equipment has left, because compaction from a loaded wheelbarrow or a skid steer undoes the work of tilling. Mulch goes down last, after the irrigation has been run and checked, so that a leaking fitting is found while it can still be seen.
 
-### What a Quailstone landscaping scope includes
+### What a landscaping scope includes
 
 - A measured site plan with property lines and utilities marked
 - A soil check against the USDA survey for the address
@@ -253,7 +253,7 @@ The right choice depends on the size of the job, the trades involved and who car
 ## How a landscaping project runs
 
 <ol class="steps">
-<li><span class="step-label">Step 1</span><span class="step-title">Site visit and measurements</span><p>Quailstone walks the yard, measures every area, tests the irrigation and checks the soil survey for the address.</p></li>
+<li><span class="step-label">Step 1</span><span class="step-title">Site visit and measurements</span><p>The yard is walked, every area is measured, the irrigation is tested and the soil survey is checked for the address.</p></li>
 <li><span class="step-label">Step 2</span><span class="step-title">Written scope and price</span><p>The scope lists each material with its quantity, names the permits that apply and sets a payment schedule tied to completed stages.</p></li>
 <li><span class="step-label">Step 3</span><span class="step-title">Construction in sequence</span><p>Demolition, grading and drainage come first, followed by hardscape, irrigation, soil preparation, planting and mulch.</p></li>
 <li><span class="step-label">Step 4</span><span class="step-title">Walk-through and watering plan</span><p>The finished work is checked against the scope, the controller is programmed, and the homeowner receives a watering schedule for the establishment period.</p></li>

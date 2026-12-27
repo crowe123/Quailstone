@@ -8,7 +8,7 @@ h1: Sod Installation
 searchPhrase: sod san diego
 entity: sod installation
 blurb: Natural lawn installed from sod, with soil preparation, grading, an irrigation check and an establishment watering plan for San Diego County yards.
-lead: '<a href="/">Quailstone Landscaping</a> handles sod installation across San Diego County, from soil preparation and grading to the first mowing, where UC rates tall fescue as tolerant of heat and partial shade and California''s model ordinance caps lawn at 25 percent of a covered residential landscape.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges sod installation across San Diego County, from soil preparation and grading to the first mowing, where UC rates tall fescue as tolerant of heat and partial shade and California''s model ordinance caps lawn at 25 percent of a covered residential landscape.'
 prompt: "Sod in San Diego, from soil preparation to the first mowing: call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 standards:
@@ -67,7 +67,7 @@ sources:
 
 ## Checking the yard before any sod is ordered
 
-Quailstone Landscaping begins a sod installation with the ground, since the soil and the sprinklers under a new lawn decide whether the grass roots or dries out. Four things are checked before a grass type is chosen: the area, the light, the soil and the irrigation.
+Sod installation begins with the ground, since the soil and the sprinklers under a new lawn decide whether the grass roots or dries out. Four things are checked before a grass type is chosen: the area, the light, the soil and the irrigation.
 
 ### Measuring the lawn area
 
@@ -83,7 +83,7 @@ Soil is examined by digging, since texture and compaction decide how the ground 
 
 ### Testing the irrigation first
 
-Sod arrives with a thin layer of roots and no reserve, so the irrigation system has to work on the day the grass is laid. Quailstone runs every lawn zone and checks that spray reaches from head to head, which is the spacing UC recommends for [uniform coverage](https://ipm.ucanr.edu/tools/turf/SITEPREP/irrdes.html). Broken heads, low pressure and dry corners are corrected before the soil is graded, a job described under [sprinkler repair](/services/sprinkler-repair/).
+Sod arrives with a thin layer of roots and no reserve, so the irrigation system has to work on the day the grass is laid. Every lawn zone is run to check that spray reaches from head to head, which is the spacing UC recommends for [uniform coverage](https://ipm.ucanr.edu/tools/turf/SITEPREP/irrdes.html). Broken heads, low pressure and dry corners are corrected before the soil is graded, a job described under [sprinkler repair](/services/sprinkler-repair/).
 
 ### Dealing with the old lawn and its weeds
 
@@ -107,7 +107,7 @@ UC calls this broad-bladed species the most shade tolerant of the warm-season gr
 
 ### Kikuyugrass: a weed more often than a lawn
 
-Kikuyugrass is, according to UC, [seldom established as a desired turfgrass](https://ipm.ucanr.edu/tools/turf/TURFSPECIES/kikuyu.html), and it is considered a weed in coastal and some inland areas of California. UC's species guide places its best adaptation within fifty miles of the ocean, and Cal-IPC gives the plant a [Limited invasive rating](https://www.cal-ipc.org/plants/profile/pennisetum-clandestinum-profile/). Once kikuyugrass makes up a large share of a lawn, UC notes, managing it as the turf can be easier than removing it. Quailstone does not install kikuyugrass, and it treats existing kikuyugrass as something to be removed before new sod goes down.
+Kikuyugrass is, according to UC, [seldom established as a desired turfgrass](https://ipm.ucanr.edu/tools/turf/TURFSPECIES/kikuyu.html), and it is considered a weed in coastal and some inland areas of California. UC's species guide places its best adaptation within fifty miles of the ocean, and Cal-IPC gives the plant a [Limited invasive rating](https://www.cal-ipc.org/plants/profile/pennisetum-clandestinum-profile/). Once kikuyugrass makes up a large share of a lawn, UC notes, managing it as the turf can be easier than removing it. Kikuyugrass is not part of a sod installation scope, and existing kikuyugrass is treated as something to be removed before new sod goes down.
 
 ### Coast, mesa and inland valley
 
@@ -145,7 +145,7 @@ Phosphorus matters most for root development, so a starter fertilizer carries mo
 
 ### Gophers under a new lawn
 
-Pocket gophers feed on roots, and UC notes that their mounds interfere with mowing and play on a lawn. UC Integrated Pest Management recommends [trapping and underground fencing](https://ipm.ucanr.edu/home-and-landscape/pocket-gophers/) to manage them, and its advice on wire mesh underlay is written for raised beds. Wire mesh laid under sod is sometimes proposed, but UC's page does not recommend it for lawns, so Quailstone presents it as an option with an uncertain return.
+Pocket gophers feed on roots, and UC notes that their mounds interfere with mowing and play on a lawn. UC Integrated Pest Management recommends [trapping and underground fencing](https://ipm.ucanr.edu/home-and-landscape/pocket-gophers/) to manage them, and its advice on wire mesh underlay is written for raised beds. Wire mesh laid under sod is sometimes proposed, but UC's page does not recommend it for lawns, so it remains an option with an uncertain return.
 
 ### Settling the ground
 
@@ -256,7 +256,7 @@ The Contractors State License Board lists plants and sod among the landscaping p
 ## How a sod installation runs
 
 <ol class="steps">
-<li><span class="step-label">Step 1</span><span class="step-title">Site check and grass choice</span><p>Quailstone measures the lawn, reads sun and soil, tests every sprinkler zone and matches a grass type to the yard.</p></li>
+<li><span class="step-label">Step 1</span><span class="step-title">Site check and grass choice</span><p>The lawn is measured, sun and soil are read, every sprinkler zone is tested and a grass type is matched to the yard.</p></li>
 <li><span class="step-label">Step 2</span><span class="step-title">Removal, grading and soil preparation</span><p>The old lawn is removed, the ground is graded away from the house, compost and starter fertilizer are worked in, and the area is watered and left to settle.</p></li>
 <li><span class="step-label">Step 3</span><span class="step-title">Delivery and laying</span><p>Sod is laid on the day it arrives, in staggered rows with tight seams, then rolled and watered.</p></li>
 <li><span class="step-label">Step 4</span><span class="step-title">Establishment plan and first mowing</span><p>The controller is set for establishment inside the local watering rules, and the homeowner receives a written schedule through the first mowing.</p></li>

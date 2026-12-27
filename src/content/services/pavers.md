@@ -8,7 +8,7 @@ h1: Pavers
 searchPhrase: pavers san diego
 entity: pavers
 blurb: Interlocking concrete pavers for patios, walkways, driveways and pool decks, built on a compacted base to CMHA guidance.
-lead: '<a href="/">Quailstone Landscaping</a> installs pavers for San Diego County patios, walkways, driveways and pool decks to CMHA guidance, which sets a compacted base of at least 4 inches under a patio, using units that ASTM C936 holds to 8,000 psi.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges the installation of pavers for San Diego County patios, walkways, driveways and pool decks to CMHA guidance, which sets a compacted base of at least 4 inches under a patio, using units that ASTM C936 holds to 8,000 psi.'
 prompt: "Pavers in San Diego, from a side-yard walkway to a full driveway: call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 standards:
@@ -69,7 +69,7 @@ sources:
 
 ## What an interlocking paver surface is made of
 
-Pavers are small concrete units laid tight together over sand and crushed rock, so the finished surface is a layered system and not a slab. The [Concrete Masonry and Hardscapes Association](https://www.cmha.org/), the trade body that took over the work of the [Interlocking Concrete Pavement Institute](https://www.cmha.org/icpi-ncma-cmha/), publishes the installation guidance that Quailstone follows.
+Pavers are small concrete units laid tight together over sand and crushed rock, so the finished surface is a layered system and not a slab. The [Concrete Masonry and Hardscapes Association](https://www.cmha.org/), the trade body that took over the work of the [Interlocking Concrete Pavement Institute](https://www.cmha.org/icpi-ncma-cmha/), publishes the installation guidance that the work follows.
 
 ### The layers, from soil to surface
 
@@ -81,7 +81,7 @@ Concrete pavers sold in the United States are made to ASTM C936, which CMHA summ
 
 ### Edge restraint and joint sand
 
-Paver surfaces hold together because every unit is locked against its neighbors, and that only works when the perimeter cannot spread. CMHA calls [edge restraints](https://www.cmha.org/resource/pav-tec-003/) an essential component, and it states plainly that soil backfill and flat garden edging are not acceptable substitutes. For that reason the compacted base extends past the edge of the paving, and Quailstone fixes a concrete, plastic or aluminum restraint to it. Dry sand is then swept into the joints and the surface is run over with a plate compactor until the joints stay full.
+Paver surfaces hold together because every unit is locked against its neighbors, and that only works when the perimeter cannot spread. CMHA calls [edge restraints](https://www.cmha.org/resource/pav-tec-003/) an essential component, and it states plainly that soil backfill and flat garden edging are not acceptable substitutes. For that reason the compacted base extends past the edge of the paving, and a concrete, plastic or aluminum restraint is fixed to it. Dry sand is then swept into the joints and the surface is run over with a plate compactor until the joints stay full.
 
 ### Why the base decides how long a patio lasts
 
@@ -101,7 +101,7 @@ Driveways need more under them. CMHA sets the base for a residential driveway on
 
 ### Pool decks
 
-Pool decks are a common paver job in San Diego County, because individual units can be lifted to reach plumbing and the textured surface gives grip when wet. Chamfered joints in a paver surface help remove water and improve skid resistance, as the CMHA guide notes. Lighter colors stay more comfortable under bare feet in inland summer sun, which matters more in Poway or Escondido than in a coastal yard. Pool construction itself belongs to a separate contractor classification, so Quailstone's part is the deck and the drainage around it.
+Pool decks are a common paver job in San Diego County, because individual units can be lifted to reach plumbing and the textured surface gives grip when wet. Chamfered joints in a paver surface help remove water and improve skid resistance, as the CMHA guide notes. Lighter colors stay more comfortable under bare feet in inland summer sun, which matters more in Poway or Escondido than in a coastal yard. Pool construction itself belongs to a separate contractor classification, so the paver scope is the deck and the drainage around it.
 
 ### Permeable pavers
 
@@ -117,7 +117,7 @@ San Diego County has no frost to heave a patio, but its soils and its short, int
 
 ### Clay, decomposed granite and fill
 
-Clay is the difficult case. The USDA describes the [Diablo series](https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DIABLO.html), a clay mapped in parts of the county, as cracking up to two inches wide when dry and closing again when the rains return. Soil that moves that much needs a deeper base, and CMHA notes that a geotextile fabric may be laid over clay so the soil and the base rock do not mix. [Vista series](https://soilseries.sc.egov.usda.gov/OSD_Docs/V/VISTA.html) soils, formed from decomposed granitic rock, are well drained and far easier to build on. Quailstone checks the mapped soil for the address on the [USDA Web Soil Survey](https://websoilsurvey.nrcs.usda.gov/app/) and confirms it by digging, because many tract lots sit on imported fill.
+Clay is the difficult case. The USDA describes the [Diablo series](https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DIABLO.html), a clay mapped in parts of the county, as cracking up to two inches wide when dry and closing again when the rains return. Soil that moves that much needs a deeper base, and CMHA notes that a geotextile fabric may be laid over clay so the soil and the base rock do not mix. [Vista series](https://soilseries.sc.egov.usda.gov/OSD_Docs/V/VISTA.html) soils, formed from decomposed granitic rock, are well drained and far easier to build on. Soil mapped for the address is checked on the [USDA Web Soil Survey](https://websoilsurvey.nrcs.usda.gov/app/) and confirmed by digging, because many tract lots sit on imported fill.
 
 ### Slope and surface drainage
 
@@ -129,7 +129,7 @@ Water that leaves the paving has to go somewhere lawful. The City's [grading rul
 
 ## Pavers San Diego prices, from published sources
 
-Few San Diego contractors publish paver prices, and the figures that exist come from different kinds of source. Each range below names where it comes from, and none of them is a Quailstone price.
+Few San Diego contractors publish paver prices, and the figures that exist come from different kinds of source. Each range below names where it comes from, and none of them is a quote.
 
 ### Published price ranges
 
@@ -152,7 +152,7 @@ Access is the largest swing, because a backyard reached through a narrow gate me
 
 Concrete is cheaper on day one. Install-It-Direct prices plain [broom-finish concrete](https://www.installitdirect.com/learn/concrete-vs-pavers-cost/) well below its own paver range, and that gap is real. Pavers answer with repairability, since a settled or stained area can be lifted and relaid with the original units, while a cracked slab is patched or replaced. Concrete suits utility areas and tight budgets, and pavers suit surfaces that sit over pipes, tree roots or moving soil. The decision guide sets the two side by side; [read more](/guide/pavers-vs-concrete/) there, and see [hardscaping](/services/hardscaping/) for poured concrete, flagstone and decomposed granite.
 
-### What a Quailstone paver scope lists
+### What a paver scope lists
 
 - Square feet of paving, measured on site, with the paver product and color named
 - Base depth in inches for each area, and the base rock specified
@@ -177,7 +177,7 @@ City code holds a rule that is easy to miss. In the single-family RS zones, the 
 
 ### Utility marking before excavation
 
-California law requires anyone excavating to [notify the regional notification center](https://california.public.law/codes/government_code_section_4216.2) at least **two working days** before digging. San Diego Gas & Electric explains that the [811 service is free](https://www.sdge.com/more-information/safety/gas-safety/dial-811-you-dig) and that only hand tools may be used close to the marks. Private lines are not covered by that service. Irrigation pipe, low-voltage lighting cable and drain lines belong to the property owner, so Quailstone locates those by testing the system and by careful hand digging.
+California law requires anyone excavating to [notify the regional notification center](https://california.public.law/codes/government_code_section_4216.2) at least **two working days** before digging. San Diego Gas & Electric explains that the [811 service is free](https://www.sdge.com/more-information/safety/gas-safety/dial-811-you-dig) and that only hand tools may be used close to the marks. Private lines are not covered by that service. Irrigation pipe, low-voltage lighting cable and drain lines belong to the property owner, so those are located by testing the system and by careful hand digging.
 
 ### Rebates, stormwater and dust
 
@@ -205,7 +205,7 @@ Weeds in paver joints germinate from windblown seed that lodges in the sand, not
 
 ### Lifting and relaying a settled area
 
-Paver repair is the main advantage of the system. A dip over a settled trench or a section lifted by a tree root is repaired by removing the units, correcting the base and relaying the same pavers. An experienced crew can reinstate them with little or no cutting, CMHA notes. Polymeric or stabilized sand makes units harder to separate cleanly, which is worth knowing before that product is chosen for an area above a drain line.
+Paver repair is the main advantage of the system. A dip over a settled trench or a section lifted by a tree root is repaired by removing the units, correcting the base and relaying the same pavers. A crew can reinstate them with little or no cutting, CMHA notes. Polymeric or stabilized sand makes units harder to separate cleanly, which is worth knowing before that product is chosen for an area above a drain line.
 
 ### Limits and common misunderstandings
 
@@ -217,12 +217,12 @@ Paver repair is the main advantage of the system. A dip over a settled trench or
 
 **Thicker pavers do not rescue a thin base.** Settlement starts in the soil and the base rock, which is why the scope should state both depths.
 
-**Quailstone does not build pools, run gas lines or wire line-voltage circuits.** Those belong to other license classes, and lighting beside a patio is covered under [landscape lighting](/services/landscape-lighting/).
+**Paver work does not cover pools, gas lines or line-voltage circuits.** Those belong to other license classes, and lighting beside a patio is covered under [landscape lighting](/services/landscape-lighting/).
 
 ## How a paver installation runs
 
 <ol class="steps">
-<li><span class="step-label">Step 1</span><span class="step-title">Measure, mark and check utilities</span><p>Quailstone measures the area, sets the finished grades, checks the mapped soil and requests utility marking before any digging starts.</p></li>
+<li><span class="step-label">Step 1</span><span class="step-title">Measure, mark and check utilities</span><p>The area is measured, the finished grades are set, the mapped soil is checked and utility marking is requested before any digging starts.</p></li>
 <li><span class="step-label">Step 2</span><span class="step-title">Excavate and compact the base</span><p>Existing surface and soil are removed to depth, the subgrade is compacted, and base rock is placed and compacted in layers with the slope built in.</p></li>
 <li><span class="step-label">Step 3</span><span class="step-title">Restrain, bed and lay</span><p>Edge restraints are fixed to the base, bedding sand is screeded, and the pavers are laid to string lines with cut pieces at the edges.</p></li>
 <li><span class="step-label">Step 4</span><span class="step-title">Compact, sand and inspect</span><p>The surface is compacted, joint sand is swept and compacted in until the joints are full, and the finished levels are checked with a straightedge.</p></li>

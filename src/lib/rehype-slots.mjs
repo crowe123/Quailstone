@@ -41,7 +41,7 @@ export default function rehypeSlots() {
             if (kind === 'gallery') {
               const g = page.gallery ?? [];
               if (!g.length) return [];
-              return [el('h3', {}, [text('How the work looks')]), el('div', { className: ['gallery'] }, g.map((i) => imgNode(i))), el('p', { className: ['cap'] }, [text('Example images of this type of work. They are not photographs of completed Quailstone Landscaping projects.')])];
+              return [el('h3', {}, [text('How the work looks')]), el('div', { className: ['gallery'] }, g.map((i) => imgNode(i))), el('p', { className: ['cap'] }, [text('Example images of this type of work. They are not photographs of real jobs.')])];
             }
             if (kind === 'phone') {
               // Phone comes from src/config.ts, the single identity file; it is never written into content.

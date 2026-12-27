@@ -7,7 +7,7 @@ description: "Zone 0 in order: section 4291's three-year clock, the Board of For
 h1: Zone 0 Timeline
 searchPhrase: zone 0 timeline california
 entity: Zone 0 timeline
-lead: '<a href="/">Quailstone Landscaping</a> traces the Zone 0 timeline from Public Resources Code section 4291, which gives existing structures three years after the rule starts for new ones, to City of San Diego guidelines that phase compliance until February 28, 2029.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes this Zone 0 timeline, running from Public Resources Code section 4291, which gives existing structures three years after the rule starts for new ones, to City of San Diego guidelines that phase compliance until February 28, 2029.'
 prompt: "For Zone 0 work around a San Diego home, call Quailstone Landscaping."
 related:
   - { href: /services/zone-0-landscaping/, label: "Zone 0 landscaping" }
@@ -62,7 +62,7 @@ The California Wildfire and Forest Resilience Task Force [announced](https://wil
 
 ### What the announcement leaves open
 
-The task force page reports an approval, and it does not give the date on which the regulation becomes legally effective. Quailstone Landscaping therefore prints no statewide deadline here. Readers who need the exact day should take it from the Board of Forestry or from their own fire department.
+The task force page reports an approval, and it does not give the date on which the regulation becomes legally effective. Zone 0 therefore carries no statewide deadline in this article. Readers who need the exact day should take it from the Board of Forestry or from their own fire department.
 
 ## The City of San Diego schedule
 
@@ -136,7 +136,7 @@ The City publishes its adopted fire hazard map and the state-recommended maps on
 
 ### Start at the wall and work outward
 
-UC Cooperative Extension in San Diego County [advises](https://ucanr.edu/county/ucce-san-diego-county/wildfire-resources) that it is generally a good idea to start with the home and work outward. Applied to a yard, that order means clearing mulch, dead material and stored items from the five-foot strip before thinning shrubs farther out. Quailstone Landscaping measures that strip along every wall, deck and stair, and lists each plant, fence section and gate inside it in the written scope. Brush beyond the strip is separate work, described on the [brush clearing page](/services/brush-clearing/).
+UC Cooperative Extension in San Diego County [advises](https://ucanr.edu/county/ucce-san-diego-county/wildfire-resources) that it is generally a good idea to start with the home and work outward. Applied to a yard, that order means clearing mulch, dead material and stored items from the five-foot strip before thinning shrubs farther out. Zone 0 work begins with measuring that strip along every wall, deck and stair, and the written scope lists each plant, fence section and gate inside it. Brush beyond the strip is separate work, described on the [brush clearing page](/services/brush-clearing/).
 
 ### Plan around fire weather
 

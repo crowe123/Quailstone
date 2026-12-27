@@ -8,7 +8,7 @@ h1: Retaining Walls
 searchPhrase: retaining wall san diego
 entity: retaining walls
 blurb: Segmental block, concrete block, poured concrete and boulder retaining walls, with drainage, permits and repair of failing walls.
-lead: '<a href="/">Quailstone Landscaping</a> builds and repairs retaining walls across San Diego County, where the City of San Diego requires a permit for any wall more than 3 feet above its footing and Information Bulletin 221 specifies a 4-inch perforated drain behind standard masonry walls.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges retaining walls and wall repairs across San Diego County, where the City of San Diego requires a permit for any wall more than 3 feet above its footing and Information Bulletin 221 specifies a 4-inch perforated drain behind standard masonry walls.'
 prompt: "Retaining walls in San Diego, from a garden terrace to an engineered slope wall: call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 standards:
@@ -108,7 +108,7 @@ Boulder walls are gravity walls built from large stones set into the slope, each
 
 ### Timber
 
-Timber walls are built from pressure-treated posts and boards or stacked landscape timbers. Wood is the least expensive material to start with, and it has the shortest life, because timber in contact with damp soil eventually decays. Quailstone builds timber only for low garden walls where a limited service life is accepted, and recommends masonry for anything that protects a structure.
+Timber walls are built from pressure-treated posts and boards or stacked landscape timbers. Wood is the least expensive material to start with, and it has the shortest life, because timber in contact with damp soil eventually decays. Timber suits only low garden walls where a limited service life is accepted, and masonry is the choice for anything that protects a structure.
 
 ### Which type fits which site
 
@@ -148,7 +148,7 @@ Surface water should never reach the backfill in the first place. The ground abo
 
 ### Compaction of the backfill
 
-Soil behind a wall is placed in layers and compacted, because loose fill settles and carries the drain and any paving down with it. CMHA calls for backfill in lifts of eight inches or less. The association also restricts compaction close to the face to hand-operated equipment, since a heavy roller beside a new wall can push it out of line. Quailstone therefore compacts in thin layers with a plate compactor near the wall.
+Soil behind a wall is placed in layers and compacted, because loose fill settles and carries the drain and any paving down with it. CMHA calls for backfill in lifts of eight inches or less. The association also restricts compaction close to the face to hand-operated equipment, since a heavy roller beside a new wall can push it out of line. Soil near the wall is therefore compacted in thin layers with a plate compactor.
 
 ## Retaining wall San Diego permit rules
 
@@ -188,7 +188,7 @@ Walls near a boundary raise questions that permits do not settle. The City requi
 
 ## Retaining wall prices from published sources
 
-Walls are priced by the square foot of face, which is length multiplied by height. Each range below names its source, and none of them is a Quailstone price.
+Walls are priced by the square foot of face, which is length multiplied by height. Each range below names its source, and none of them is a quote.
 
 ### Published price ranges
 
@@ -207,7 +207,7 @@ Design fees sit on top of construction for taller walls. Install-It-Direct state
 
 Height is the main driver, since footing size, steel, excavation and drainage all grow with it. Access comes next, because block, gravel and concrete reach many backyard slopes only by wheelbarrow or a small tracked machine. Soil export, the distance to a drainage outlet, a veneer finish and any surcharge above the wall add to the total. The [cost calculator](/tools/cost-calculator/) gives a range from the length and height of a planned wall.
 
-### What a Quailstone wall scope lists
+### What a wall scope lists
 
 - Length, exposed height and footing-to-top height of each wall
 - Wall type, block or concrete specification and finish
@@ -244,18 +244,18 @@ Minor problems can be repaired in place. Cleaning out weep holes, adding a drain
 
 **A fence on top of a wall is a load.** The City's standard designs do not allow a fence on the wall, so a fenced wall needs its own design.
 
-**Quailstone does not stamp plans or issue soil reports.** Licensed engineers and geologists do, and their status can be checked on the [state board's license lookup](https://www.bpelsg.ca.gov/consumers/lic_lookup.shtml).
+**Wall builders do not stamp plans or issue soil reports.** Licensed engineers and geologists do, and their status can be checked on the [state board's license lookup](https://www.bpelsg.ca.gov/consumers/lic_lookup.shtml).
 
 ## How a retaining wall project runs
 
 <ol class="steps">
-<li><span class="step-label">Step 1</span><span class="step-title">Measure the slope and check the rules</span><p>Quailstone measures the grade change, notes any surcharge, checks the mapped soil and identifies the jurisdiction's permit threshold for the address.</p></li>
+<li><span class="step-label">Step 1</span><span class="step-title">Measure the slope and check the rules</span><p>The grade change is measured, any surcharge is noted, the mapped soil is checked and the jurisdiction's permit threshold for the address is identified.</p></li>
 <li><span class="step-label">Step 2</span><span class="step-title">Design, engineering and permit</span><p>The wall type is chosen, an engineer designs any wall outside the standard plans, and the permit application is submitted where one is required.</p></li>
 <li><span class="step-label">Step 3</span><span class="step-title">Excavate, found and build</span><p>The cut is made, the footing or leveling pad is built and inspected where required, and the wall is raised with its reinforcement.</p></li>
 <li><span class="step-label">Step 4</span><span class="step-title">Drain, backfill and finish</span><p>Gravel and drain pipe go in, backfill is compacted in thin layers, the cap or veneer is completed and the ground above is graded.</p></li>
 </ol>
 
-Timing depends far more on permits than on construction, and a low garden wall with no permit is short work. Engineered walls wait on design, plan review and staged City inspections. California law requires [notice to the regional notification center](https://california.public.law/codes/government_code_section_4216.2) at least two working days before excavation, so buried utilities are marked first. Quailstone checks the mapped soil on the [USDA Web Soil Survey](https://websoilsurvey.nrcs.usda.gov/app/) before the cut is made. Planting on the finished terraces is covered under [slope landscaping](/services/slope-landscaping/), and paving above or below the wall under [pavers](/services/pavers/) and [hardscaping](/services/hardscaping/).
+Timing depends far more on permits than on construction, and a low garden wall with no permit is short work. Engineered walls wait on design, plan review and staged City inspections. California law requires [notice to the regional notification center](https://california.public.law/codes/government_code_section_4216.2) at least two working days before excavation, so buried utilities are marked first. Soil mapping is checked on the [USDA Web Soil Survey](https://websoilsurvey.nrcs.usda.gov/app/) before the cut is made. Planting on the finished terraces is covered under [slope landscaping](/services/slope-landscaping/), and paving above or below the wall under [pavers](/services/pavers/) and [hardscaping](/services/hardscaping/).
 
 [[embed]]
 

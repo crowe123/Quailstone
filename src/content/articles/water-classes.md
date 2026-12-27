@@ -7,7 +7,7 @@ description: "Free landscape classes in San Diego County: WaterSmart classes of 
 h1: Free Landscape Classes
 searchPhrase: free landscape classes san diego
 entity: free landscape classes
-lead: '<a href="/">Quailstone Landscaping</a> lists free landscape classes from the organizers'' own pages, among them the San Diego County Water Authority''s WaterSmart classes of 60 to 75 minutes and The Water Conservation Garden, which hosts County rain barrel workshops at no charge.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes this list of free landscape classes, drawn from the organizers'' own pages, among them the San Diego County Water Authority''s WaterSmart classes of 60 to 75 minutes and The Water Conservation Garden, which hosts County rain barrel workshops at no charge.'
 prompt: "For help building a low-water garden in San Diego County, call Quailstone Landscaping."
 related:
   - { href: /services/drought-tolerant/, label: "Drought-tolerant landscaping" }
@@ -113,6 +113,6 @@ Every class teaches principles, and a 75-minute session cannot survey a slope, t
 
 ### When to bring in a contractor
 
-A class can prepare an owner to do the planting personally and to hire out only the heavier work. Quailstone Landscaping builds the parts that classes cannot, such as grading for a rain feature, drip conversion and soil preparation, and the [drought-tolerant landscaping page](/services/drought-tolerant/) sets out that scope. The [turf conversion walkthrough](/articles/turf-conversion/) shows where each class topic appears in a typical sequence of work.
+A class can prepare an owner to do the planting personally and to hire out only the heavier work. Drip conversion, soil preparation and grading for a rain feature are parts of the work that a class cannot do, and the [drought-tolerant landscaping page](/services/drought-tolerant/) sets out that scope. The [turf conversion walkthrough](/articles/turf-conversion/) shows where each class topic appears in a typical sequence of work.
 
 [[embed]]

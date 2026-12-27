@@ -8,7 +8,7 @@ h1: Hardscaping
 searchPhrase: hardscaping san diego
 entity: hardscaping
 blurb: Concrete flatwork, flagstone, decomposed granite, seat walls, steps, outdoor kitchens, fire features and patio covers for San Diego County yards.
-lead: '<a href="/">Quailstone Landscaping</a> builds hardscaping across San Diego County, from concrete patios and flagstone paths to seat walls, fire features and pergolas, where City code exempts a patio cover of 300 square feet or less and caps front-yard paving at 60 percent.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges hardscaping across San Diego County, from concrete patios and flagstone paths to seat walls, fire features and pergolas, where City code exempts a patio cover of 300 square feet or less and caps front-yard paving at 60 percent.'
 prompt: "Hardscaping in San Diego, from a concrete path to an outdoor kitchen: call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 standards:
@@ -68,7 +68,7 @@ sources:
 
 ## What hardscaping covers
 
-Hardscaping is the built, non-living part of a landscape: the floors people walk on, the walls they sit on and the structures that give an outdoor space its shade, fire and cooking. Quailstone treats it as the frame that planting and irrigation are fitted around.
+Hardscaping is the built, non-living part of a landscape: the floors people walk on, the walls they sit on and the structures that give an outdoor space its shade, fire and cooking. Hardscape works as the frame that planting and irrigation are fitted around.
 
 ### Surfaces, structures and features
 
@@ -88,7 +88,7 @@ Concrete is usually the least expensive solid surface per square foot, and it su
 
 ### Broom finish
 
-Broom-finished concrete is the plain gray surface with fine parallel lines dragged across it for grip. Concrete of this kind is the practical choice for side yards, trash enclosures, equipment pads and any path that is used more than it is looked at. Quailstone slopes every slab away from the house and toward a drain or a planted area, since water left standing against a foundation is a larger problem than any surface crack.
+Broom-finished concrete is the plain gray surface with fine parallel lines dragged across it for grip. Concrete of this kind is the practical choice for side yards, trash enclosures, equipment pads and any path that is used more than it is looked at. Concrete slabs are sloped away from the house and toward a drain or a planted area, since water left standing against a foundation is a larger problem than any surface crack.
 
 ### Stamped and colored concrete
 
@@ -112,7 +112,7 @@ Flagstone is natural stone split into flat pieces, and it is laid in one of two 
 
 ### Decomposed granite
 
-Decomposed granite is weathered granitic rock, screened to a fine gravel that packs firm underfoot. The material is local in origin, and the USDA describes the county's [Vista series](https://soilseries.sc.egov.usda.gov/OSD_Docs/V/VISTA.html) soils as formed from decomposed granitic rock. Decomposed granite suits garden paths, seating areas under trees and informal patios, and a stabilizer blended into it reduces dust and washout. Loose fines track indoors on shoes, the surface erodes on slopes, and a solid edging is needed to keep it in place. Quailstone specifies it where the grade is gentle and a doorway is not directly adjacent.
+Decomposed granite is weathered granitic rock, screened to a fine gravel that packs firm underfoot. The material is local in origin, and the USDA describes the county's [Vista series](https://soilseries.sc.egov.usda.gov/OSD_Docs/V/VISTA.html) soils as formed from decomposed granitic rock. Decomposed granite suits garden paths, seating areas under trees and informal patios, and a stabilizer blended into it reduces dust and washout. Loose fines track indoors on shoes, the surface erodes on slopes, and a solid edging is needed to keep it in place. Decomposed granite is specified where the grade is gentle and a doorway is not directly adjacent.
 
 ### Gravel
 
@@ -155,7 +155,7 @@ Steps solve a grade change that a slope cannot, and consistent riser heights fro
 
 ### Outdoor kitchens
 
-Outdoor kitchens are built as a masonry or framed island with a counter, a grill and often a sink or refrigerator. Staples Landscaping describes its kitchen price as covering the island and counter plus the gas, water and electrical runs, and those runs are where much of the cost sits. Install-It-Direct notes on its [pricing page](https://www.installitdirect.com/pricing/) that a high-output outdoor kitchen can exceed the capacity of a home's existing gas meter and trigger a utility upgrade. Quailstone sets the island location early in the design process, because the trench routes decide where paving can be laid and a custom island is hard to move later.
+Outdoor kitchens are built as a masonry or framed island with a counter, a grill and often a sink or refrigerator. Staples Landscaping describes its kitchen price as covering the island and counter plus the gas, water and electrical runs, and those runs are where much of the cost sits. Install-It-Direct notes on its [pricing page](https://www.installitdirect.com/pricing/) that a high-output outdoor kitchen can exceed the capacity of a home's existing gas meter and trigger a utility upgrade. The island location is set early in the design process, because the trench routes decide where paving can be laid and a custom island is hard to move later.
 
 ### Fire pits and fireplaces
 
@@ -167,11 +167,11 @@ Pergolas, lattice covers and solid-roofed patio covers all give shade. The City'
 
 ### Gas and electrical belong to other trades
 
-Quailstone builds the island, the fire pit body and the pergola, and licensed specialty trades connect them. California's [plumbing classification](https://www.law.cornell.edu/regulations/california/16-CCR-832.36) covers gas piping, gas appliances and gas connections, and the [electrical classification](https://www.law.cornell.edu/regulations/california/16-CCR-832.10) covers wires, fixtures and appliances. Low-voltage lighting is a separate matter and is described under [landscape lighting](/services/landscape-lighting/). Swimming pools and spas are likewise outside this service.
+The island, the fire pit body and the pergola are built under the hardscape scope, and licensed specialty trades connect them. California's [plumbing classification](https://www.law.cornell.edu/regulations/california/16-CCR-832.36) covers gas piping, gas appliances and gas connections, and the [electrical classification](https://www.law.cornell.edu/regulations/california/16-CCR-832.10) covers wires, fixtures and appliances. Low-voltage lighting is a separate matter and is described under [landscape lighting](/services/landscape-lighting/). Swimming pools and spas are likewise outside this service.
 
 ## Published prices for hardscaping San Diego projects
 
-Hardscape pricing in San Diego County is published by only a few contractors, and each source below is named beside its figure. None of these is a Quailstone price.
+Hardscape pricing in San Diego County is published by only a few contractors, and each source below is named beside its figure. None of these is a quote.
 
 ### Price ranges by item
 
@@ -193,7 +193,7 @@ Staples Landscaping is one San Diego design-build firm, so its calculator shows 
 
 Access decides a great deal. Stone, block and base rock travel by wheelbarrow when the only route to a backyard is a side gate, which slows the crew on every part of the installation. Demolition of an old slab, the length of the gas and electrical trenches, and any wall tall enough to need engineering come next. Finish level is the last factor, and the Staples figures show it: the same fire feature or shade structure costs several times more at the top of its range than at the bottom. The [cost calculator](/tools/cost-calculator/) gives a range for a chosen set of items.
 
-### What a Quailstone hardscape scope lists
+### What a hardscape scope lists
 
 - Square feet of each surface, with thickness, finish and joint layout for concrete
 - Stone type, setting method and joint material for flagstone
@@ -238,12 +238,12 @@ California requires a license for any project of $1,000 or more in combined labo
 
 **Sealer changes how a surface behaves.** Sealed stamped concrete has to be resealed on a cycle, and it can be slippery when wet.
 
-**Quailstone does not connect gas, wire line-voltage circuits or build pools.** Licensed plumbing, electrical and pool contractors do that work, and the scope names them.
+**Hardscaping does not include gas connections, line-voltage wiring or pools.** Licensed plumbing, electrical and pool contractors do that work, and the scope names them.
 
 ## How a hardscaping project runs
 
 <ol class="steps">
-<li><span class="step-label">Step 1</span><span class="step-title">Measure, plan and check the rules</span><p>Quailstone measures the site, sets finished grades, marks utility routes and identifies the permits that apply at the address.</p></li>
+<li><span class="step-label">Step 1</span><span class="step-title">Measure, plan and check the rules</span><p>The site is measured, finished grades are set, utility routes are marked and the permits that apply at the address are identified.</p></li>
 <li><span class="step-label">Step 2</span><span class="step-title">Demolish, excavate and run utilities</span><p>Old surfaces come out, the subgrade is shaped and compacted, and drains, sleeves, gas trenches and conduit are installed and inspected where required.</p></li>
 <li><span class="step-label">Step 3</span><span class="step-title">Build walls, footings and structures</span><p>Footings are poured, walls and islands are built, and posts for pergolas or covers are set before any finished floor goes down.</p></li>
 <li><span class="step-label">Step 4</span><span class="step-title">Pour, set and finish the surfaces</span><p>Concrete is placed, jointed and cured, stone is set, loose surfaces are edged and compacted, and the work is checked against the scope.</p></li>

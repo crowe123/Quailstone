@@ -8,7 +8,7 @@ h1: Artificial Turf
 searchPhrase: artificial turf san diego
 entity: artificial turf
 blurb: Synthetic lawns, pet turf and putting greens for San Diego County yards, built on a compacted, free-draining base.
-lead: '<a href="/">Quailstone Landscaping</a> installs artificial turf on a compacted, free-draining base across San Diego County, where Civil Code section 4735 stops homeowner associations from prohibiting it and the regional turf replacement rebate lists synthetic turf as not approved.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges artificial turf installation on a compacted, free-draining base across San Diego County, where Civil Code section 4735 stops homeowner associations from prohibiting it and the regional turf replacement rebate lists synthetic turf as not approved.'
 prompt: "Artificial turf in San Diego, from a pet run to a full lawn: call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 standards:
@@ -69,7 +69,7 @@ Artificial turf, also sold as artificial grass or synthetic grass, is a layered 
 
 ### Removal and excavation
 
-Quailstone Landscaping starts a turf installation by removing the existing natural grass, its roots and enough soil to make room for the base. Sprinkler heads in the area are capped at the lateral, and any line that still feeds planting beds is rerouted around the turf. Soil type is checked against the [USDA Web Soil Survey](https://websoilsurvey.nrcs.usda.gov/app/), because clay that drains slowly needs more attention to slope than sandy ground does. Excavated soil is hauled away, which is why access for a wheelbarrow or a small loader affects the price of even a small backyard lawn.
+Turf installation starts with removal of the existing natural grass, its roots and enough soil to make room for the base. Sprinkler heads in the area are capped at the lateral, and any line that still feeds planting beds is rerouted around the turf. Soil type is checked against the [USDA Web Soil Survey](https://websoilsurvey.nrcs.usda.gov/app/), because clay that drains slowly needs more attention to slope than sandy ground does. Excavated soil is hauled away, which is why access for a wheelbarrow or a small loader affects the price of even a small backyard lawn.
 
 ### Base rock and compaction
 
@@ -89,7 +89,7 @@ Turf infill is the granular material brushed down between the blades after the c
 
 ### Gopher wire
 
-Pocket gophers are common across San Diego County, and a mound pushed up under turf leaves a lump that cannot be raked flat. [UC Integrated Pest Management](https://ipm.ucanr.edu/home-and-landscape/pocket-gophers/) describes mesh wire laid under beds as a way to exclude gophers, and it notes that gophers also gnaw irrigation lines. Wire mesh under turf applies the same exclusion method, although the university's guidance is written for beds and not for synthetic lawns. Quailstone lays galvanized mesh over the subgrade and under the base rock where gopher activity is visible in the yard or next door.
+Pocket gophers are common across San Diego County, and a mound pushed up under turf leaves a lump that cannot be raked flat. [UC Integrated Pest Management](https://ipm.ucanr.edu/home-and-landscape/pocket-gophers/) describes mesh wire laid under beds as a way to exclude gophers, and it notes that gophers also gnaw irrigation lines. Wire mesh under turf applies the same exclusion method, although the university's guidance is written for beds and not for synthetic lawns. Galvanized mesh is laid over the subgrade and under the base rock where gopher activity is visible in the yard or next door.
 
 ### What a written turf scope includes
 
@@ -236,7 +236,7 @@ Natural grass laid as sod is far cheaper to install than artificial grass, and [
 ## How an artificial turf project runs
 
 <ol class="steps">
-<li><span class="step-label">Step 1</span><span class="step-title">Site visit and measurements</span><p>Quailstone measures the area, checks soil, slope, drainage and gopher activity, and asks how the lawn will be used.</p></li>
+<li><span class="step-label">Step 1</span><span class="step-title">Site visit and measurements</span><p>The area is measured, soil, slope, drainage and gopher activity are checked, and the lawn's intended use is noted.</p></li>
 <li><span class="step-label">Step 2</span><span class="step-title">Written scope and product choice</span><p>The scope states the base depth, turf product, infill, seams, edges and drainage, with the association or city rules that apply to the address.</p></li>
 <li><span class="step-label">Step 3</span><span class="step-title">Excavation, base and turf</span><p>The old lawn is removed, mesh and base rock are placed and compacted, and the turf is seamed, fixed at the edges and infilled.</p></li>
 <li><span class="step-label">Step 4</span><span class="step-title">Walk-through and care instructions</span><p>The surface is checked for drainage and seam quality, and the owner receives written cleaning instructions for the product installed.</p></li>

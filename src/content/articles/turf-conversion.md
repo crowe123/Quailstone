@@ -7,7 +7,7 @@ description: "A typical front yard turf conversion in order: rebate reservation,
 h1: Front Yard Turf Conversion
 searchPhrase: front yard turf conversion steps
 entity: front yard turf conversion
-lead: '<a href="/">Quailstone Landscaping</a> walks through a typical front yard turf conversion under the SoCal Water$mart program, which requires 3 plants per 100 square feet and a rebate reservation before work starts, and under the state ordinance that sets mulch at 3 inches.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes this walkthrough of a typical front yard turf conversion under the SoCal Water$mart program, which requires 3 plants per 100 square feet and a rebate reservation before work starts, and under the state ordinance that sets mulch at 3 inches.'
 prompt: "For lawn removal and replanting in San Diego County, call Quailstone Landscaping."
 related:
   - { href: /services/turf-removal/, label: "Turf removal" }
@@ -34,7 +34,7 @@ Replacing a front lawn with low-water planting is a sequence of small jobs, and 
 
 ### An illustrative job, not a customer story
 
-Quailstone Landscaping describes a typical job on this page, and no real address, client or date lies behind it. The yard imagined here is an ordinary flat front lawn with overhead spray irrigation, served by a water agency that takes part in the regional rebate. Rules quoted below come from the agencies that publish them, and the method for removing grass comes from University of California Master Gardeners.
+Quailstone Landscaping publishes this page as a description of a typical job, and no real address, client or date lies behind it. The yard imagined here is an ordinary flat front lawn with overhead spray irrigation, served by a water agency that takes part in the regional rebate. Rules quoted below come from the agencies that publish them, and the method for removing grass comes from University of California Master Gardeners.
 
 ### What the rebate asks for
 
@@ -89,7 +89,7 @@ UC Master Gardeners of San Luis Obispo County sort lawns into three types in the
 
 ### What the method does to the schedule
 
-Sheet mulching on a warm-season lawn can take more of the 180-day window than the planting does, so the method has to be chosen with the deadline in view. Cardboard overlaps by 6 inches in the UC instructions, and the lawn edge is dug out 3 inches deep beside walks and driveways so that water does not run off the mulched area. Physical removal is the fastest route on a fescue lawn, which suits a tight schedule. Utility lines are marked before a sod cutter or trencher is used, and the national [811 service](https://811beforeyoudig.com/) asks for contact a few business days before digging. The [turf removal page](/services/turf-removal/) explains how Quailstone Landscaping matches the method to the grass.
+Sheet mulching on a warm-season lawn can take more of the 180-day window than the planting does, so the method has to be chosen with the deadline in view. Cardboard overlaps by 6 inches in the UC instructions, and the lawn edge is dug out 3 inches deep beside walks and driveways so that water does not run off the mulched area. Physical removal is the fastest route on a fescue lawn, which suits a tight schedule. Utility lines are marked before a sod cutter or trencher is used, and the national [811 service](https://811beforeyoudig.com/) asks for contact a few business days before digging. The [turf removal page](/services/turf-removal/) explains how the removal method is matched to the grass.
 
 ## Irrigation, planting and mulch
 
@@ -113,7 +113,7 @@ No published San Diego figure covers a turf conversion as a single line, so the 
 
 ### What the parts cost in published ranges
 
-Staples Landscaping's [cost calculator](https://stapleslandscaping.com/cost-calculator) lists San Diego County ranges of $8 to $20 per square foot for planting and mulch, including soil preparation and initial establishment. The same calculator lists drip irrigation at $3 to $6 per square foot covered and demolition at $3 to $9 per square foot removed. Those are one contractor's published ranges, not Quailstone prices, and the rebate of $2.00 per square foot offsets only part of them.
+Staples Landscaping's [cost calculator](https://stapleslandscaping.com/cost-calculator) lists San Diego County ranges of $8 to $20 per square foot for planting and mulch, including soil preparation and initial establishment. The same calculator lists drip irrigation at $3 to $6 per square foot covered and demolition at $3 to $9 per square foot removed. Those are one contractor's published ranges, not a quote for any particular yard, and the rebate of $2.00 per square foot offsets only part of them.
 
 ### Where the rules differ
 

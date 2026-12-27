@@ -7,7 +7,7 @@ description: "Recurring San Diego garden tours, plant sales and talks from UC Ma
 h1: San Diego Garden Tours and Plant Sales
 searchPhrase: san diego garden tours and plant sales
 entity: San Diego garden tours and plant sales
-lead: '<a href="/">Quailstone Landscaping</a> lists recurring San Diego garden tours and plant sales from the organizers'' own pages, including the UC Master Gardeners'' Fall Plant Sale at Balboa Park and the Spring Garden Tour of the San Diego Horticultural Society, founded in 1994.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes this list of San Diego garden tours and plant sales from the organizers'' own pages, including the UC Master Gardeners'' Fall Plant Sale at Balboa Park and the Spring Garden Tour of the San Diego Horticultural Society, founded in 1994.'
 prompt: "For a native or low-water garden in San Diego County, call Quailstone Landscaping."
 related:
   - { href: /services/native-gardens/, label: "Native plant gardens" }
@@ -39,7 +39,7 @@ San Diego garden events change every year, so this page describes patterns and l
 
 ### Organizers' pages only
 
-Quailstone Landscaping took every statement below from a page published by the organization that runs the event. Each entry describes what recurs, such as a fall sale or a monthly tour, and links to the page where the current date, price and registration terms appear. Specific dates are left out on purpose, because a date printed here would be wrong within a year. Organizations whose websites could not be opened are not described at all.
+Quailstone Landscaping publishes below only what appears on a page of the organization that runs the event. Each entry describes what recurs, such as a fall sale or a monthly tour, and links to the page where the current date, price and registration terms appear. Specific dates are left out on purpose, because a date printed here would be wrong within a year. Organizations whose websites could not be opened are not described at all.
 
 ### What the events are good for
 
@@ -107,6 +107,6 @@ San Diego's fall sales suit the regional planting calendar, because plants bough
 
 ### From ideas to a plan
 
-Ideas gathered on a tour still have to fit one site's sun, soil and water supply. Quailstone Landscaping turns a plant list into a planting plan by grouping plants with similar water needs, and the [landscape design page](/services/landscape-design/) describes that work. Classes are the natural next step for owners who want to do part of the work themselves, and the [landscape classes article](/articles/water-classes/) lists those that carry no fee. The [drought-tolerant landscaping page](/services/drought-tolerant/) covers plant choices beyond natives.
+Ideas gathered on a tour still have to fit one site's sun, soil and water supply. Landscape design turns a plant list into a planting plan by grouping plants with similar water needs, and the [landscape design page](/services/landscape-design/) describes that work. Classes are the natural next step for owners who want to do part of the work themselves, and the [landscape classes article](/articles/water-classes/) lists those that carry no fee. The [drought-tolerant landscaping page](/services/drought-tolerant/) covers plant choices beyond natives.
 
 [[embed]]

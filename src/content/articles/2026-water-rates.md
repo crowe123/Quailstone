@@ -7,7 +7,7 @@ description: "City of San Diego water rates for 2026: $8.51, $9.50 and $11.89 pe
 h1: San Diego Water Rates 2026
 searchPhrase: san diego water rates 2026
 entity: San Diego water rates 2026
-lead: '<a href="/">Quailstone Landscaping</a> explains San Diego water rates 2026 for garden irrigation, using the three single-family tiers the City bills per 748.05-gallon unit and its Landscape Standards table, which sets yearly water demand between 40 and 57 inches by community.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes this account of San Diego water rates 2026 for garden irrigation, using the three single-family tiers the City bills per 748.05-gallon unit and its Landscape Standards table, which sets yearly water demand between 40 and 57 inches by community.'
 prompt: "To cut irrigation water use at a San Diego home, call Quailstone Landscaping."
 related:
   - { href: /services/sprinkler-repair/, label: "Sprinkler and irrigation repair" }
@@ -98,7 +98,7 @@ The City's [water-use restrictions](https://www.sandiego.gov/public-utilities/su
 
 ### Repair before upgrading
 
-Valves that weep, cracked pipe and tilted or broken heads waste water at the full tier price every cycle. Quailstone Landscaping runs each zone and records leaks, pressure problems and mismatched heads before recommending any new equipment, and the [sprinkler repair page](/services/sprinkler-repair/) describes that inspection. The City also conducts [water-use surveys](https://www.sandiego.gov/public-utilities/customer-support/water-survey) for residential properties to show how water is being used. SDCWA describes its [water use survey](https://www.sdcwa.org/your-water/water-use-efficiency/resources/) as a way to receive site-specific recommendations at no charge.
+Valves that weep, cracked pipe and tilted or broken heads waste water at the full tier price every cycle. Sprinkler repair starts with an inspection that runs each zone and records leaks, pressure problems and mismatched heads before any new equipment is specified, and the [sprinkler repair page](/services/sprinkler-repair/) describes that inspection. The City also conducts [water-use surveys](https://www.sandiego.gov/public-utilities/customer-support/water-survey) for residential properties to show how water is being used. SDCWA describes its [water use survey](https://www.sdcwa.org/your-water/water-use-efficiency/resources/) as a way to receive site-specific recommendations at no charge.
 
 ### Controllers and nozzles
 

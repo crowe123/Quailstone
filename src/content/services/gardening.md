@@ -8,7 +8,7 @@ h1: Gardening
 searchPhrase: gardener san diego
 entity: gardening
 blurb: Recurring garden and lawn maintenance for San Diego County yards, covering mowing, pruning, weeding, feeding and irrigation checks on a set schedule.
-lead: '<a href="/">Quailstone Landscaping</a> provides gardening across San Diego County, from mowing and pruning to irrigation checks, where UC advises removing no more than one-third of the grass blade at each mowing and CARB requires newly manufactured leaf blowers to be zero-emission from model year 2024.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges gardening across San Diego County, from mowing and pruning to irrigation checks, where UC advises removing no more than one-third of the grass blade at each mowing and CARB requires newly manufactured leaf blowers to be zero-emission from model year 2024.'
 prompt: "A gardener in San Diego for mowing, pruning and irrigation checks: call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 standards:
@@ -68,7 +68,7 @@ sources:
 
 ## What recurring garden care starts with
 
-Quailstone Landscaping begins a gardening service with a walk through the whole property, because a visit schedule only works when it is written for the plants that are actually there. The walk records the lawn, the beds, the hedges and trees, and the irrigation.
+A gardening service begins with a walk through the whole property, because a visit schedule only works when it is written for the plants that are actually there. The walk records the lawn, the beds, the hedges and trees, and the irrigation.
 
 ### Identifying the lawn
 
@@ -84,7 +84,7 @@ Every irrigation zone is run and watched, and the controller schedule is read ag
 
 ### The written scope
 
-Quailstone writes the service as a list of tasks with a frequency beside each: mowing, edging, weeding, pruning, feeding, irrigation checks and cleanup. A homeowner can compare that list with another quote task by task, which a single monthly figure does not allow. Work outside the list, such as a new planting or a large tree, is priced as a separate project.
+The service is written as a list of tasks with a frequency beside each: mowing, edging, weeding, pruning, feeding, irrigation checks and cleanup. A homeowner can compare that list with another quote task by task, which a single monthly figure does not allow. Work outside the list, such as a new planting or a large tree, is priced as a separate project.
 
 ## What a gardener San Diego homeowners hire should do on each visit
 
@@ -243,7 +243,7 @@ LawnStarter's mowing guide notes that steep slopes, garden beds and hard-to-reac
 ## How recurring service runs
 
 <ol class="steps">
-<li><span class="step-label">Step 1</span><span class="step-title">Property walk and plant list</span><p>Quailstone identifies the lawn species, lists beds, hedges and trees, runs the irrigation and notes anything overgrown or failing.</p></li>
+<li><span class="step-label">Step 1</span><span class="step-title">Property walk and plant list</span><p>The lawn species is identified, beds, hedges and trees are listed, the irrigation is run and anything overgrown or failing is noted.</p></li>
 <li><span class="step-label">Step 2</span><span class="step-title">Written scope and schedule</span><p>The tasks are listed with a frequency for each, and one-time work such as a cleanup or a repair is priced separately.</p></li>
 <li><span class="step-label">Step 3</span><span class="step-title">Regular visits</span><p>Each visit follows the task list for that week, with mowing height, pruning and irrigation settings adjusted to the season.</p></li>
 <li><span class="step-label">Step 4</span><span class="step-title">Seasonal review</span><p>The schedule is reviewed as the seasons turn, and the homeowner receives a note of plants, leaks or pests that need a decision.</p></li>

@@ -7,7 +7,7 @@ description: "Why fall is planting season on the Southern California coast: 83% 
 h1: Fall Planting Season
 searchPhrase: fall planting season southern california
 entity: fall planting season
-lead: '<a href="/">Quailstone Landscaping</a> explains the fall planting season with federal climate normals, which place 83 percent of San Diego''s 9.79 inches of yearly rain between November and March, and with UC Master Gardener advice that spring planting requires more irrigation.'
+lead: '<a href="/">Quailstone Landscaping</a> publishes this account of the fall planting season, built on federal climate normals, which place 83 percent of San Diego''s 9.79 inches of yearly rain between November and March, and with UC Master Gardener advice that spring planting requires more irrigation.'
 prompt: "For low-water planting in San Diego County, call Quailstone Landscaping."
 related:
   - { href: /services/drought-tolerant/, label: "Drought-tolerant landscaping" }
@@ -106,7 +106,7 @@ Santa Ana wind is a separate hazard for new plants, covered in the [wind prepara
 
 ### Rain and the City's watering rules
 
-The City of San Diego prohibits irrigation during measurable rainfall and for [48 hours afterward](https://www.sandiego.gov/public-utilities/sustainability/water-conservation/water-use-restrictions), and it allows watering only before 10 a.m. or after 6 p.m. Controllers left on a summer schedule break the first rule in the first storm. Quailstone Landscaping sets establishment watering by checking soil moisture at the root ball, and the schedule is cut back as the rains take over.
+The City of San Diego prohibits irrigation during measurable rainfall and for [48 hours afterward](https://www.sandiego.gov/public-utilities/sustainability/water-conservation/water-use-restrictions), and it allows watering only before 10 a.m. or after 6 p.m. Controllers left on a summer schedule break the first rule in the first storm. Establishment watering is set by checking soil moisture at the root ball, and the schedule is cut back as the rains take over.
 
 ### Timing a lawn conversion
 
