@@ -18,7 +18,7 @@ A lead-generation site for landscaping in San Diego County. Quailstone Landscapi
 | Email | `site.email` | none yet; optional, empty renders nowhere |
 | Hours | `site.hours` | confirmed by the owner: Monday to Saturday, 7 a.m. to 6 p.m. |
 
-By the owner's decision the site has no analytics script and shows no contractor license number (the site arranges work and does not carry it out); both fields were removed from `config.ts`.
+Visits are counted by Cloudflare Web Analytics, which is switched on for the zone in Cloudflare and added to pages by Cloudflare, not by this code (the owner chose to keep it; the privacy page says so). No other analytics is installed. By the owner's decision the site shows no contractor license number (the site arranges work and does not carry it out); the analytics and license fields were removed from `config.ts`.
 
 The form endpoint is set (`https://formspree.io/f/xvkrddkq`).
 
