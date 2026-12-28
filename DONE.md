@@ -57,4 +57,6 @@ Cloudflare Pages project `quailstone-landscaping`, production branch `main`, liv
 - `quailstonelandscaping.com` is attached and live (the owner approved it). All 507 files return 200 on the domain; the 84 HTML pages carry no noindex header or tag, the 84 markdown copies stay noindex, and the preview address stays noindex.
 - DNS: the Namecheap parking A record and `www` parking CNAME were replaced by proxied CNAMEs to `quailstone-landscaping.pages.dev`. The email-forwarding MX and SPF records were left as they were.
 - `www` and `http` both redirect (301) to `https://quailstonelandscaping.com`; "Always Use HTTPS" is on.
-- Not done: Google Search Console and Bing Webmaster verification and sitemap submission (they need the owner's accounts).
+- Google Search Console: domain property verified by a DNS TXT record; the owner submitted `sitemap-index.xml`.
+- Bing Webmaster Tools: imported from Search Console by the owner.
+- IndexNow: key file live at the site root; all 84 sitemap URLs submitted, accepted with HTTP 202.

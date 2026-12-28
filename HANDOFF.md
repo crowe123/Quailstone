@@ -91,6 +91,10 @@ It is live at https://quailstone-landscaping.pages.dev, which is set to noindex.
 - On any computer, with a Cloudflare API token (Account > Cloudflare Pages > Edit): `npm run build`, then `CLOUDFLARE_API_TOKEN=<token> python3 scripts/deploy-cloudflare.py`. Wrangler does the same: `npx wrangler pages deploy dist --project-name=quailstone-landscaping`.
 - In a Claude cloud session where that token is saved on the environment, the file-upload step is refused (the saved token replaces the short-lived upload token). The comments at the top of `scripts/deploy-cloudflare.py` explain the two-step route.
 
+### IndexNow (Bing and partner engines)
+
+The site's IndexNow key is the 32-character `.txt` file in `public/`, served at the site root. After a deploy that changes pages, run `node scripts/indexnow.mjs` to submit every page in the sitemap, or `node scripts/indexnow.mjs /contact/ /about/` for specific paths.
+
 `public/_headers` (Cloudflare) and `public/.htaccess` (Apache or LiteSpeed, for example Hostinger) ship in every build with the same rules, so the site can move hosts. On Apache, upload the contents of `dist/` to `public_html`.
 
 Attaching the domain: add `quailstonelandscaping.com` as a custom domain on the Pages project, wait for the certificate, then confirm `https://quailstonelandscaping.com/` loads and that `curl -sI https://quailstonelandscaping.com/ | grep -i x-robots` prints nothing.
