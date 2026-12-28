@@ -23,7 +23,6 @@ Format: URL | order | searchPhrase | entity (H1) | notes. Link only to URLs list
 /services/yard-drainage/ | 16 | yard drainage san diego | Yard Drainage | French, area and channel drains
 /services/turf-cleaning/ | 17 | turf cleaning san diego | Artificial Turf Cleaning | existing synthetic lawns: cleaning, repair
 /services/landscape-lighting/ | 18 | landscape lighting san diego | Landscape Lighting | low-voltage
-/services/landscapers/ | 19 | landscaper san diego | Landscaper | the person or company hired: license classes, pricing, hiring checks, central San Diego; written at core length (2,500–3,500 words) although tier is longtail
 
 ## Areas (H1 is always "Landscaping"; entity: landscaping)
 /areas/la-jolla/ | 1 | landscaping la jolla | primary | BUILT

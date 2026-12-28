@@ -3,263 +3,252 @@ name: Landscaping
 tier: core
 order: 1
 title: "Landscaping San Diego: Design, Install and Yard Care, Priced by Job"
-description: "Landscaping in San Diego County, with published local price ranges, the $2.00 per sq ft turf rebate and City permit rules explained. {phone}"
+description: "Landscaping in San Diego County: published price ranges by job, who may legally do the work, and what to check before signing. {phone}"
 h1: Landscaping
 searchPhrase: landscaping san diego
 entity: landscaping
 blurb: Design, hardscape, planting, irrigation, lawns and upkeep for San Diego County yards, with published price ranges.
-lead: '<a href="/">Quailstone Landscaping</a> arranges landscaping across San Diego County, from custom hardscaping and backyard renovations to artificial turf, drainage on sloped yards and lawn maintenance, where City Landscape Standards put yearly water demand at 40 inches on the coast and 57 inches inland.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges landscaping across San Diego County, where the Contractors State License Board requires a license for projects of $1,000 or more and state law caps down payments at that sum or ten percent, whichever is less.'
 prompt: "Landscaping in San Diego, from one sprinkler zone to a full backyard: call Quailstone Landscaping."
 mapQuery: San Diego County, CA
 standards:
-  - California MWELO water budget
+  - California home improvement contract law
+  - City of San Diego brush management regulations
+  - City of San Diego water-use restrictions
   - City of San Diego Landscape Standards
-  - CMHA paver installation guides
-  - EPA WaterSense controllers
+  - EPA WaterSense irrigation guidance
+  - 811 utility marking before digging
 sidebar:
-  - { href: /guide/landscaping-cost/, label: San Diego landscaping cost guide }
+  - { href: /guide/hiring-a-landscaper/, label: How to choose a landscaper }
+  - { href: /guide/landscaper-license/, label: Landscaping license rules }
+  - { href: /guide/landscaper-rates/, label: Landscaper hourly rates }
+  - { href: /guide/contractor-deposit/, label: Contractor deposit limit }
   - { href: /tools/cost-calculator/, label: Landscaping cost calculator }
-  - { href: /guide/turf-rebate/, label: Turf replacement rebate steps }
-  - { href: /guide/landscaper-license/, label: How to check a C-27 license }
-  - { href: /areas/, label: Service areas }
 related:
-  - { href: /guide/landscaping-cost/, label: "How much landscaping costs in San Diego" }
-  - { href: /guide/hiring-a-landscaper/, label: "Choosing a landscaper: a checklist" }
+  - { href: /tools/cost-calculator/, label: "Landscaping cost calculator" }
   - { href: /guide/who-to-hire/, label: "Designer, landscape architect, contractor or gardener" }
-  - { href: /guide/turf-rebate/, label: "Turf replacement rebate, step by step" }
-  - { href: /guide/contractor-deposit/, label: "California deposit limits for home improvement work" }
-  - { href: /tools/yard-quiz/, label: "Yard assessment quiz" }
+  - { href: /guide/hiring-a-landscaper/, label: "Choosing a landscaper: the checks in full" }
+  - { href: /guide/landscaper-ghosted/, label: "What to do when a landscaper abandons a job" }
+  - { href: /guide/landscaping-cost/, label: "Landscaping cost in San Diego" }
+  - { href: /areas/, label: "Service areas" }
 sources:
-  - { name: "City of San Diego Landscape Standards", url: "https://www.sandiego.gov/sites/default/files/dsdldc_landscapestandards_2016-04-05.pdf", fact: "reference evapotranspiration by community (40, 47 and 57 inches a year) and the 3-inch mulch minimum" }
-  - { name: "San Diego Municipal Code, Landscape Regulations", url: "https://docs.sandiego.gov/municode/MuniCodeChapter14/Ch14Art02Division04.pdf", fact: "water budget formula, hydrozones and brush management Zone One and Zone Two widths" }
-  - { name: "California Code of Regulations, Title 23, section 491", url: "https://www.law.cornell.edu/regulations/california/23-CCR-491", fact: "MWELO applies at 500 square feet of new landscape or 2,500 square feet of rehabilitated landscape" }
-  - { name: "California Code of Regulations, Title 23, section 492", url: "https://www.law.cornell.edu/regulations/california/23-CCR-492", fact: "prescriptive compliance rules for compost, mulch, controllers and turf area" }
-  - { name: "City of San Diego, When is a Permit Required?", url: "https://www.sandiego.gov/sites/default/files/2025-02/when-is-a-permit-required.pdf", fact: "permit thresholds for retaining walls, fences, decks and patio covers" }
-  - { name: "San Diego Municipal Code, Grading Regulations", url: "https://docs.sandiego.gov/municode/MuniCodeChapter12/Ch12Art09Division06.pdf", fact: "grading permit triggers for cut, fill and slope" }
-  - { name: "City of San Diego water-use restrictions", url: "https://www.sandiego.gov/public-utilities/sustainability/water-conservation/water-use-restrictions", fact: "permanent watering hours, the rain delay and the leak repair deadline" }
-  - { name: "City of San Diego water rates", url: "https://www.sandiego.gov/public-utilities/customer-support/water-billing-rates", fact: "tiered single-family water rates" }
-  - { name: "SoCal Water$mart turf replacement program", url: "https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/", fact: "rebate amount, project conditions and the exclusion of synthetic turf" }
-  - { name: "San Diego County Water Authority rebate flyer", url: "https://www.sdcwa.org/wp-content/uploads/2026/04/Turf-Removal-Rebate-Process-Flyer-Spring-2026-1.pdf", fact: "local rebate process and eligible project sizes" }
-  - { name: "SoCal Water$mart irrigation controller rebate", url: "https://socalwatersmart.com/en/residential/rebates/available-rebates/irrigation-controllers/", fact: "rebate for weather-based irrigation controllers" }
-  - { name: "City of San Diego water conservation rebates", url: "https://www.sandiego.gov/public-utilities/sustainability/water-conservation/rebates", fact: "free mulch for City residents at the Miramar Greenery" }
-  - { name: "CSLB Fast Facts: Landscaping", url: "https://www.cslb.ca.gov/Resources/GuidesAndPublications/Fast_Facts-Landscaping_2025.pdf", fact: "license threshold, down payment limit and which work needs other license classes" }
-  - { name: "California Code of Regulations, Title 16, section 832.27", url: "https://www.law.cornell.edu/regulations/california/16-CCR-832.27", fact: "legal definition of the C-27 landscaping contractor classification" }
-  - { name: "California Civil Code section 4735", url: "https://california.public.law/codes/civil_code_section_4735", fact: "homeowner associations cannot prohibit low-water plants or artificial turf" }
-  - { name: "City of San Diego brush management", url: "https://www.sandiego.gov/fire/community-risk-reduction/wildfire-prevention", fact: "owner responsibility for defensible space and the Zone Zero schedule" }
-  - { name: "City of San Diego Zone Zero announcement", url: "https://www.sandiego.gov/sites/default/files/2026-05/2026-2-12-state-mandated-zone-zero-requirements-set-to-go-into-effect-to-build-wildfire-resilience.pdf", fact: "what is allowed within five feet of a structure in Very High Fire Hazard Severity Zones" }
-  - { name: "USDA Web Soil Survey", url: "https://websoilsurvey.nrcs.usda.gov/app/", fact: "address-level soil mapping" }
-  - { name: "USDA official soil series description, Diablo", url: "https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DIABLO.html", fact: "Diablo is a mapped clay soil series" }
-  - { name: "USDA official soil series description, Vista", url: "https://soilseries.sc.egov.usda.gov/OSD_Docs/V/VISTA.html", fact: "Vista soils formed from weathered decomposed granite" }
-  - { name: "UC IPM, pocket gophers", url: "https://ipm.ucanr.edu/home-and-landscape/pocket-gophers/", fact: "wire baskets and mesh underlay protect plantings; repellents do not" }
-  - { name: "UC IPM, turfgrass species", url: "https://ipm.ucanr.edu/agriculture/turfgrass/turfgrass-species/", fact: "tall fescue tolerates heat and partial shade; kikuyugrass is adapted to the coast and spreads aggressively" }
-  - { name: "UC Master Gardeners of San Diego County", url: "https://ucanr.edu/site/uc-master-gardener-program-san-diego-county", fact: "free plant and pest help desk for county residents" }
-  - { name: "EPA WaterSense labeled controllers", url: "https://www.epa.gov/watersense/watersense-labeled-controllers", fact: "certification program for weather-based irrigation controllers" }
-  - { name: "Concrete Masonry and Hardscapes Association", url: "https://www.cmha.org/", fact: "industry installation guidance for interlocking concrete pavers" }
+  - { name: "California Code of Regulations, Title 16, section 832.27", url: "https://www.law.cornell.edu/regulations/california/16-CCR-832.27", fact: "the landscaping contractor classification covers constructing, maintaining, repairing and installing landscape systems and grading land for them" }
+  - { name: "CSLB Fast Facts: Choosing the Right Landscaper", url: "https://www.cslb.ca.gov/Resources/GuidesAndPublications/Fast_Facts-Landscaping_2025.pdf", fact: "the license threshold, the gardener exception, the list of licensed landscaping projects, the pool and tree notes and the hiring checklist" }
+  - { name: "CSLB industry bulletin on AB 2622", url: "https://www.cslb.ca.gov/Resources/IndustryBulletins/2024/AB%202622%20Implementation.FINAL.pdf", fact: "the minor work exemption does not apply to work that needs a permit or to an unlicensed person who employs anyone" }
+  - { name: "California Business and Professions Code section 7048", url: "https://california.public.law/codes/business_and_professions_code_section_7048", fact: "the exemption does not apply where a job is divided into smaller contracts to evade the law" }
+  - { name: "Landscape Architects Technical Committee, consumer questions", url: "https://www.latc.ca.gov/consumers/faq.shtml", fact: "landscape designers are not licensed or regulated by the State, and landscape architects need six years of combined training and education plus examinations" }
+  - { name: "California Business and Professions Code section 5641", url: "https://california.public.law/codes/business_and_professions_code_section_5641", fact: "what an unlicensed person may draw for a single family dwelling and what must be prepared by a licensed professional" }
+  - { name: "California Business and Professions Code section 5615", url: "https://california.public.law/codes/business_and_professions_code_section_5615", fact: "the definition of a landscape architect and of the practice of landscape architecture" }
+  - { name: "California Business and Professions Code section 5640", url: "https://california.public.law/codes/business_and_professions_code_section_5640", fact: "using the title landscape architect without a license is a misdemeanor" }
+  - { name: "California Business and Professions Code section 5641.4", url: "https://california.public.law/codes/business_and_professions_code_section_5641.4", fact: "a licensed landscape contractor may design systems and facilities for work that contractor performs and supervises, but may not use the title landscape architect" }
+  - { name: "LATC, permitted practices in California", url: "https://www.latc.ca.gov/docs/misc/permitted_practices_in_california.pdf", fact: "summary of what landscape contractors holding the landscaping license may design" }
+  - { name: "City of San Diego, when is a permit required", url: "https://www.sandiego.gov/sites/default/files/2025-02/when-is-a-permit-required.pdf", fact: "a permit is needed for retaining walls more than three feet above the footing or supporting a surcharge" }
+  - { name: "EPA WaterSense, irrigation professionals", url: "https://www.epa.gov/watersense/irrigation-pro", fact: "irrigation professionals certified by a WaterSense labeled program can design, install, maintain and audit irrigation systems, and the advice to confirm a contractor's license before asking about certifications" }
+  - { name: "San Diego County Water Authority, water use efficiency", url: "https://www.sdcwa.org/your-water/water-use-efficiency/", fact: "the Nifty 50 and Happy 100 plant lists and free classes on WaterSmart landscapes" }
+  - { name: "UC Master Gardeners of San Diego County", url: "https://ucanr.edu/site/uc-master-gardener-program-san-diego-county", fact: "volunteers answer gardening questions through a free help desk" }
+  - { name: "California Department of Pesticide Regulation, maintenance gardener license packet", url: "https://www.cdpr.ca.gov/wp-content/uploads/2025/01/mgardener.pdf", fact: "a maintenance gardener pest control business license exists for gardeners who do pest control for hire" }
+  - { name: "CSLB license check", url: "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx", fact: "a license can be looked up by license number or by business name" }
+  - { name: "CSLB, finding the right licensed contractor", url: "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Finding_The_Right_Contractor.aspx", fact: "license numbers on bids and contracts, the pocket license, what the record shows, three written bids, reference sources, insurance and the limits of the bond" }
+  - { name: "CSLB bond requirements", url: "https://www.cslb.ca.gov/Contractors/Maintain_License/Bond_Information/Bond_Requirements.aspx", fact: "the amount of the contractor license bond" }
+  - { name: "CSLB bond basics", url: "https://www.cslb.ca.gov/Contractors/Bond_Basics.aspx", fact: "bond claims are filed with the surety company, which the bond history link on the license detail page identifies" }
+  - { name: "California Department of Industrial Relations, workers' compensation questions", url: "https://www.dir.ca.gov/dwc/faqs.html", fact: "a business with one or more employees must provide workers' compensation" }
+  - { name: "Staples Landscaping cost calculator", url: "https://stapleslandscaping.com/cost-calculator/", fact: "published installed ranges for San Diego County, the three budget factors and the effect of a standard gate on labor" }
+  - { name: "LawnStarter San Diego lawn care data", url: "https://www.lawnstarter.com/san-diego-ca-lawn-care", fact: "average booked mowing price on that platform in San Diego" }
+  - { name: "Install-It-Direct pricing", url: "https://www.installitdirect.com/pricing/", fact: "one design-build contractor's minimum project size and the spread of its finished project prices" }
+  - { name: "Fixr landscaping cost guide", url: "https://www.fixr.com/costs/landscaping", fact: "national hourly range for the physical labor of landscaping" }
+  - { name: "LawnStarter landscape design price guide", url: "https://www.lawnstarter.com/blog/cost/landscape-design-price/", fact: "national hourly range of $50 to $150 for landscape designers" }
+  - { name: "California Business and Professions Code section 7159.5", url: "https://california.public.law/codes/business_and_professions_code_section_7159.5", fact: "the down payment cap, the rule that payments may not exceed work performed or material delivered, and lien releases on request" }
+  - { name: "California Business and Professions Code section 7151", url: "https://california.public.law/codes/business_and_professions_code_section_7151", fact: "the definition of home improvement names landscaping, patios, driveways and fences" }
+  - { name: "CSLB, what is a contract", url: "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Home_Improvement_Contracts/What_Is_A_Contract.aspx", fact: "no down payment exception for special-order materials, the written payment schedule and written change orders" }
+  - { name: "CSLB, contracts and binding agreements", url: "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx", fact: "the blanket performance and payment bond exception and how rare it is" }
+  - { name: "SoCal Water$mart turf replacement program", url: "https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/", fact: "rebate funds must be reserved before a project starts" }
+  - { name: "City of San Diego, Uptown community", url: "https://www.sandiego.gov/planning/community-plans/uptown", fact: "Uptown includes Hillcrest, Mission Hills and Bankers Hill and sits on a level mesa with views of canyons" }
+  - { name: "City of San Diego, North Park community", url: "https://www.sandiego.gov/planning/community-plans/north-park", fact: "North Park lies on a broad mesa top with hillsides and canyons at its edges, and Balboa Park abuts it" }
+  - { name: "City of San Diego, Balboa Park", url: "https://www.sandiego.gov/park-and-recreation/parks/regional/balboa", fact: "the park covers more than a thousand acres and includes canyon trails" }
+  - { name: "San Diego Municipal Code, Landscape Regulations", url: "https://docs.sandiego.gov/municode/MuniCodeChapter14/Ch14Art02Division04.pdf", fact: "brush management within 100 feet of a structure, what Zone One and Zone Two consist of, the March 1 to August 15 restriction in named habitats and the Right-of-Entry rule" }
+  - { name: "City of San Diego, Very High Fire Hazard Severity Zones", url: "https://www.sandiego.gov/fire/community-risk-reduction/fire-hazard-severity-zones", fact: "the City publishes the map of very high fire hazard severity zones" }
+  - { name: "City of San Diego wildfire prevention", url: "https://www.sandiego.gov/fire/community-risk-reduction/wildfire-prevention", fact: "owners are responsible for creating and maintaining defensible space in the City's very high fire hazard zones" }
+  - { name: "City of San Diego, Golden Hill Community Plan, Historic Preservation element", url: "https://www.sandiego.gov/sites/default/files/10_golden_hill_-_historic_preservation_element_0.pdf", fact: "early South Park homes were mostly single-family houses of Craftsman or Spanish Colonial Revival design in a streetcar suburb, and Golden Hill's western slope holds Victorian homes" }
+  - { name: "City of San Diego, historic districts", url: "https://www.sandiego.gov/planning/work/historic-preservation-planning/historic-districts", fact: "the South Park Historic District was designated in 2017, and what owners in a historic district are responsible for" }
+  - { name: "City of San Diego, Southeastern San Diego Community Plan, Historic Preservation chapter", url: "https://www.sandiego.gov/sites/default/files/legacy/planning/community/cpu/southeastern/pdf/sesd_ch09_historic_011515.pdf", fact: "the City's Historical Resources Board designated the Sherman Heights Historic District in 1987" }
+  - { name: "City of San Diego water-use restrictions", url: "https://www.sandiego.gov/public-utilities/sustainability/water-conservation/water-use-restrictions", fact: "permanent watering hours, the ban on runoff and the rule that leaks are repaired on discovery or within 72 hours of a City notice" }
+  - { name: "City of San Diego water billing rates", url: "https://www.sandiego.gov/public-utilities/customer-support/water-billing-rates", fact: "tiered single-family water rates per hundred cubic feet" }
+  - { name: "City of San Diego water conservation rebates", url: "https://www.sandiego.gov/public-utilities/sustainability/water-conservation/rebates", fact: "free mulch for City residents with proof of residency" }
   - { name: "National Weather Service San Diego climate data", url: "https://www.weather.gov/source/sgx/climate/LAXWRKPCP", fact: "normal annual rainfall at San Diego International Airport" }
-  - { name: "Install-It-Direct published project pricing", url: "https://www.installitdirect.com/pricing/", fact: "per-unit prices from one San Diego County design-build contractor's signed contracts" }
-  - { name: "Staples Landscaping cost calculator", url: "https://stapleslandscaping.com/cost-calculator/", fact: "published installed price ranges per square foot for San Diego County" }
-  - { name: "LawnStarter San Diego lawn care data", url: "https://www.lawnstarter.com/san-diego-ca-lawn-care", fact: "average booked mowing price in San Diego" }
-  - { name: "Cal-IPC invasive plant inventory", url: "https://www.cal-ipc.org/plants/inventory/", fact: "plants rated invasive in California" }
-  - { name: "The Water Conservation Garden", url: "https://thegarden.org/", fact: "public demonstration garden for low-water landscapes in El Cajon" }
-  - { name: "California Water Code section 10608.14", url: "https://california.public.law/codes/water_code_section_10608.14", fact: "which properties the phased potable-water ban on non-functional turf covers" }
+  - { name: "City of San Diego Landscape Standards", url: "https://www.sandiego.gov/sites/default/files/dsdldc_landscapestandards_2016-04-05.pdf", fact: "reference evapotranspiration for Centre City, Uptown, Greater North Park and Greater Golden Hill" }
+  - { name: "811 Before You Dig", url: "https://811beforeyoudig.com/", fact: "free national service that arranges for buried utility lines to be marked" }
+  - { name: "California Government Code section 4216.2", url: "https://california.public.law/codes/government_code_section_4216.2", fact: "an excavator must notify the regional notification center at least two working days before digging" }
+  - { name: "California Business and Professions Code section 7159", url: "https://california.public.law/codes/business_and_professions_code_section_7159", fact: "required contents of a home improvement contract, including the subcontractor statement" }
 ---
 
-## What happens on the first visit
+## Who does landscaping work under California law
 
-San Diego landscaping projects start with a site walk, because a yard's soil, slope, water pressure and sun exposure decide more of the price than the plant list does. The visit ends with the measurements that the written scope is built on.
+California has no license called "landscaper", and the word is used in San Diego for four different kinds of professional. State law licenses two of them and leaves the other two largely alone, so the first job for a homeowner is to work out which one is standing in the yard.
 
-### Measuring the site
+### The licensed landscape contractor
 
-Each planting bed, lawn and paved surface is measured in square feet, since California's water rules and most contractor pricing are both set by area. Property lines, easements, utility meters and the roof drip line are marked on the same sketch, so that later choices about walls, trees and drainage start from the real boundaries.
+California's [landscaping classification](https://www.law.cornell.edu/regulations/california/16-CCR-832.27), known as C-27, describes a contractor who constructs, maintains, repairs and installs landscape systems and facilities, and who prepares and grades land for them. The Contractors State License Board, or CSLB, states in its sheet [Choosing the Right Landscaper](https://www.cslb.ca.gov/Resources/GuidesAndPublications/Fast_Facts-Landscaping_2025.pdf) that **any landscaping project valued at $1,000 or more in combined labor and materials requires a state contractor license**. Licensed work on that sheet includes patios, walkways, retaining walls, irrigation and drainage systems, plants and sod, and landscape lighting. A landscaper who builds or plants for a price above the threshold is therefore a landscape contractor in law, whatever name is painted on the truck.
 
-### Reading the soil and the slope
+### The gardener
 
-Soil is checked by hand and against the [USDA Web Soil Survey](https://websoilsurvey.nrcs.usda.gov/app/), which shows the mapped soil series for any address. San Diego County yards commonly sit on clay such as the [Diablo series](https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DIABLO.html), which drains slowly and swells when wet, or on [Vista series](https://soilseries.sc.egov.usda.gov/OSD_Docs/V/VISTA.html) soils that formed from decomposed granite and drain fast. Slope is measured as rise over run, because the grade decides whether a planting bank needs erosion netting, a terrace or an engineered wall.
+Gardeners who maintain landscaping and are paid on a regular basis generally do not need the landscaping license, according to the same CSLB sheet. The exception ends where construction begins, because a gardener who installs construction-related extras or does repairs of that value or more needs a license as well. CSLB also treats tree pruning above fifteen feet as licensed work. The [gardening page](/services/gardening/) describes what recurring maintenance consists of.
 
-### Testing the existing irrigation
+### The landscape designer
 
-Static water pressure is read at a hose bib with a gauge before any design work begins. Each existing valve is then run so that broken heads, mixed nozzle types and overspray onto paving show up. An older controller is noted as well, because a [WaterSense labeled controller](https://www.epa.gov/watersense/watersense-labeled-controllers) adjusts run times to the weather and qualifies for a [rebate through SoCal Water$mart](https://socalwatersmart.com/en/residential/rebates/available-rebates/irrigation-controllers/).
+The Landscape Architects Technical Committee, the state body known as LATC, states that [landscape designers are not licensed or regulated](https://www.latc.ca.gov/consumers/faq.shtml) by the State of California. California law, in [Business and Professions Code section 5641](https://california.public.law/codes/business_and_professions_code_section_5641), still lets any person draw conceptual designs, and planting plans for a single family dwelling. Construction documents, and grading and drainage plans, are reserved by the same section for a licensed professional. A designer can therefore show where a patio or a wall belongs, but cannot issue the drawings a crew builds it from.
 
-### The written scope
+### The landscape architect
 
-The scope is then written as line items with quantities: square feet of pavers, linear feet of drain, number of irrigation zones, plant counts by container size. A homeowner can compare that document against another bid line by line, which a lump-sum figure never allows.
+California law [defines a landscape architect](https://california.public.law/codes/business_and_professions_code_section_5615) as a person who holds a license to practice landscape architecture, a practice that includes design, construction documents and specifications. LATC says candidates need six years of combined training and educational credit, and must pass a national examination and a California supplemental examination. Using the title without that license is [a misdemeanor](https://california.public.law/codes/business_and_professions_code_section_5640). A landscape architect is therefore one of the licensed professionals who may prepare the grading and drainage plans that an unlicensed designer may not.
 
-## How landscaping San Diego yards changes from the coast to the inland valleys
+### Design by the contractor
 
-San Diego County is not one growing climate, and a planting plan that thrives in Ocean Beach can scorch in Poway. The City of San Diego publishes the difference in its own [Landscape Standards](https://www.sandiego.gov/sites/default/files/dsdldc_landscapestandards_2016-04-05.pdf), which assign each community a reference evapotranspiration figure. Evapotranspiration is the depth of water a well-watered lawn loses to sun and wind in a year.
+A licensed landscape contractor [may design systems and facilities](https://california.public.law/codes/business_and_professions_code_section_5641.4) for work that the same contractor will perform and supervise, under a separate section of the same code, which also bars that contractor from using the title landscape architect. LATC's summary of [permitted practices](https://www.latc.ca.gov/docs/misc/permitted_practices_in_california.pdf) repeats the allowance for holders of the landscaping license. Design-build landscapers operate under this rule, which is why one company can both draw and install a residential yard. The [who-to-hire guide](/guide/who-to-hire/) sets the four professionals side by side, and the [landscape design page](/services/landscape-design/) explains when separate drawings are worth paying for.
 
-### Coastal communities
-
-La Jolla, Pacific Beach, Ocean Beach and the other coastal communities are assigned **40 inches a year**, the lowest figure in the city. Marine layer cloud keeps summer afternoons cool, so lawns and shrubs need less water here than in any other community in the City's table. Coastal bluff lots carry extra rules on plant choice and drainage, which the [La Jolla service area page](/areas/la-jolla/) explains.
-
-### The mesas
-
-Clairemont, Mira Mesa, Carmel Valley, North Park and most mesa communities are assigned **47 inches a year**. Mesa tracts are often cut by canyons, so the same street can have flat front yards and steep rear slopes that fall under the City's brush management rules.
-
-### Inland valleys
-
-Rancho Bernardo is assigned **57 inches a year**, which means the same lawn needs over forty percent more water there than in La Jolla. Inland heat also narrows the plant palette, and it makes drip irrigation under mulch far more efficient than overhead spray. [Read more](/areas/rancho-bernardo/) about inland yards on the Rancho Bernardo page.
-
-### Plants that suit each zone
-
-Coastal yards suit plants that tolerate salt air and cool summers, so succulents such as aeonium and Shaw's agave, along with lemonade berry and coyote brush, hold up well within sight of the ocean. Mesa and canyon-rim gardens are the natural home of the county's chaparral and coastal sage scrub plants, which is why toyon, Cleveland sage, California buckwheat and manzanita establish there with little summer water once their roots are down. Inland valleys ask for plants that take reflected heat and occasional frost, and deer grass, palo verde and California fuchsia are reliable choices where a coastal succulent would burn. Plants are grouped by water need rather than by appearance, because a thirsty shrub placed among dry-climate natives forces the whole bed to be overwatered.
-
-### Rain, soil and gophers
-
-San Diego International Airport averages [9.79 inches of rain a year](https://www.weather.gov/source/sgx/climate/LAXWRKPCP), and summers are dry, so every landscape here depends on irrigation for part of the year. Pocket gophers are common across the county, and [UC Integrated Pest Management](https://ipm.ucanr.edu/home-and-landscape/pocket-gophers/) advises wire baskets at planting and mesh under beds, because no repellent has been shown to protect plants.
-
-## The work a landscaping project covers
-
-Landscaping is a group of trades, and a single yard often needs several of them in a fixed order: demolition, grading and drainage, hardscape, irrigation, soil preparation, planting, mulch and lighting. Each of the following is part of the service, and each has its own page with prices and limits.
-
-### Design and plans
-
-A [landscape design](/services/landscape-design/) sets the layout, grades, materials and plant list before anything is built. Projects above the state's size thresholds also need a water budget calculation, which the designer prepares.
-
-### Hardscape
-
-[Pavers](/services/pavers/), concrete, flagstone and decomposed granite form the patios, paths and driveways. Paver installation follows guidance from the [Concrete Masonry and Hardscapes Association](https://www.cmha.org/), which covers the compacted base, bedding sand and edge restraint that keep a surface flat. Walls, steps and outdoor structures are covered under [hardscaping](/services/hardscaping/) and [retaining walls](/services/retaining-walls/).
-
-### Planting and soil
-
-California's model ordinance sets the soil preparation standard: compost tilled into the top six inches and a mulch layer over every planting bed. Plant choice follows the water-use ratings the [state ordinance](https://www.law.cornell.edu/regulations/california/23-CCR-492) refers to, and ornamental grasses are checked against the [Cal-IPC inventory](https://www.cal-ipc.org/plants/inventory/), so that an invasive species is not planted beside a canyon. A [drought-tolerant landscape](/services/drought-tolerant/) uses the same method with a low-water palette.
-
-### Irrigation
-
-Drip tubing waters shrubs and trees at the root, and rotating nozzles water any remaining lawn. Plants with similar needs are grouped on one valve, a layout the City's code calls a hydrozone. Repairs to an existing system are a separate job, described under [sprinkler repair](/services/sprinkler-repair/).
-
-### Lawns, sod and artificial turf
-
-[UC IPM](https://ipm.ucanr.edu/agriculture/turfgrass/turfgrass-species/) describes tall fescue as tolerant of heat and partial shade, and it notes that kikuyugrass is well adapted within fifty miles of the ocean. Kikuyugrass also spreads aggressively by rhizomes and appears on the Cal-IPC invasive inventory, so it is managed as a weed in most planted beds. [Sod installation](/services/sod-installation/) gives an instant natural lawn, while [artificial turf](/services/artificial-turf/) removes mowing and watering but carries its own trade-offs.
-
-### Drainage, lighting and upkeep
-
-[Yard drainage](/services/yard-drainage/) moves water away from foundations and slopes. Low-voltage lighting extends the hours a patio is used. [Gardening and maintenance](/services/gardening/) keeps the finished landscape pruned, fed and watered on a schedule.
-
-### Why the order of work matters
-
-Landscape trades have to follow one another in a fixed sequence, and work done out of order usually has to be done twice. Drainage pipe and irrigation sleeves go under a patio before the base rock is compacted, since cutting into finished paving later costs several times as much as laying a spare sleeve at the start. Soil is amended before planting and after heavy equipment has left, because compaction from a loaded wheelbarrow or a skid steer undoes the work of tilling. Mulch goes down last, after the irrigation has been run and checked, so that a leaking fitting is found while it can still be seen.
-
-### What a landscaping scope includes
-
-- A measured site plan with property lines and utilities marked
-- A soil check against the USDA survey for the address
-- A pressure reading and a valve-by-valve irrigation test
-- Line-item quantities for every material
-- A plant list with botanical names and container sizes
-- The permit and water budget requirements that apply to the address
-- A payment schedule tied to completed stages of work
-- A written watering schedule for the establishment period
-
-## Landscaping costs and rebates in San Diego County
-
-Landscaping prices in San Diego County are set by area, access and materials, and published local figures are scarce. The ranges below come from the sources named beside them, and the [landscaping cost guide](/guide/landscaping-cost/) breaks each one down further.
-
-### Typical price ranges
-
-<dl class="specs">
-<div><dt>Planting and mulch</dt><dd><strong>$8 to $20 per square foot</strong>, covering soil preparation, plants and mulch, from <a href="https://stapleslandscaping.com/cost-calculator/">Staples Landscaping's published cost calculator</a></dd></div>
-<div><dt>Backyard remodel with hardscape</dt><dd>$40,000 to $71,000 for the middle half of backyard projects in Install-It-Direct's published contract data, from a firm with a high project minimum</dd></div>
-<div><dt>Interlocking pavers</dt><dd>$20 to $35 per square foot installed, from <a href="https://www.installitdirect.com/pricing/">Install-It-Direct's published contract data</a>, which skews toward larger projects</dd></div>
-<div><dt>Artificial turf</dt><dd><strong>$7 to $23 per square foot</strong> installed, from the same contract data</dd></div>
-<div><dt>Mowing visit</dt><dd>About $49, the average booked price <a href="https://www.lawnstarter.com/san-diego-ca-lawn-care">LawnStarter reports for San Diego</a></dd></div>
-</dl>
-
-### Which lawn option fits which yard
-
-Natural lawn, artificial turf and low-water planting each suit a different household, and the choice is easier when the trade-offs are stated plainly. Tall fescue sod gives a cool, soft surface for children and dogs at the lowest installed price, but it carries the highest water bill and needs weekly mowing through the warm months. Artificial turf removes mowing and irrigation and stays green all year, although the surface runs hot in direct summer sun. Turf infill needs periodic cleaning where pets use it, and the product is excluded from the turf rebate. Low-water planting earns the rebate, uses the least water once established, and suits front yards that are looked at more than they are walked on. Many San Diego households settle on a small lawn or turf panel for play, with planting beds and gravel paths around it.
-
-### What changes the price
-
-Access is the largest hidden cost, because a backyard reached only through a narrow side gate means every yard of soil and base rock moves by wheelbarrow. Demolition and haul-off of an old lawn or patio, the slope of the lot, and the distance from the water meter to the planting areas all move a bid. Plant choice changes the total far less than any of those. The [cost calculator](/tools/cost-calculator/) gives a range for a specific yard size and job type without a phone call.
-
-### Rebates that offset the cost
-
-The regional [turf replacement program](https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/) pays a rebate that starts at **$2.00 per square foot** for removing living grass and replacing it with low-water planting, up to a yearly cap on area. SoCal Water$mart requires applicants to reserve rebate funds before starting the project, so the application has to come before any grass is removed. The [San Diego County Water Authority](https://www.sdcwa.org/wp-content/uploads/2026/04/Turf-Removal-Rebate-Process-Flyer-Spring-2026-1.pdf) publishes the local process. [Turf removal](/services/turf-removal/) is the service that handles that sequence.
-
-### What the rebate requires
-
-Rebate rules shape the design, so they are worth knowing before a plan is drawn. The program requires a minimum density of plants across the converted area and a feature that holds stormwater on site, such as a swale or a dry creek bed. Overhead spray must also be converted to drip or other efficient irrigation. Paving that sheds water does not count toward the converted area, which means a yard replaced mostly with concrete earns little. Projects have a fixed window of roughly six months from approval to completion, and the rebate guide covers the photographs and receipts the application asks for; [read more](/guide/turf-rebate/).
-
-### Where it makes sense to phase a project
-
-Phasing spreads the cost of a large yard across more than one season without paying twice for the same work. Hardscape, drainage and the irrigation mainline belong in the first phase, because they sit under or beside everything that follows. Planting, lighting and furnishings can wait for a second phase, provided that sleeves and spare valves were installed for them at the start. Splitting a project the other way round, with planting first and paving later, usually means that new plants are trampled or removed when the equipment returns.
-
-## Permits, water rules and licensing
-
-Most planting and irrigation work needs no permit, but walls, grading, large projects and fire-zone lots are regulated, and the rules differ between the City of San Diego, the county's other cities and unincorporated land.
-
-### The state water budget
-
-California's Model Water Efficient Landscape Ordinance applies to [new landscapes of 500 square feet or more and rehabilitated landscapes of 2,500 square feet or more](https://www.law.cornell.edu/regulations/california/23-CCR-491) when the project needs a permit or plan check. The [prescriptive option](https://www.law.cornell.edu/regulations/california/23-CCR-492) for smaller projects limits lawn to a quarter of a residential landscape and requires a **3-inch mulch layer**. The City applies the same triggers through its own [landscape regulations](https://docs.sandiego.gov/municode/MuniCodeChapter14/Ch14Art02Division04.pdf).
-
-### Walls, grading and fences
-
-The City of San Diego requires a permit for a [retaining wall more than 3 feet above its footing](https://www.sandiego.gov/sites/default/files/2025-02/when-is-a-permit-required.pdf), or for any wall that supports a surcharge such as a driveway or a slope above it. A [grading permit](https://docs.sandiego.gov/municode/MuniCodeChapter12/Ch12Art09Division06.pdf) is triggered by deep cut or fill, by steep new slopes and by grading that redirects drainage onto a neighboring lot. Other cities and the county set their own thresholds, so the address decides which rule applies. When a wall or a graded slope is close to a threshold, the safest course is to design below it or to budget for the permit from the start, because an unpermitted wall can have to be engineered after the fact or removed.
-
-### Watering hours
-
-City of San Diego customers may [water landscapes only before 10 a.m. or after 6 p.m.](https://www.sandiego.gov/public-utilities/sustainability/water-conservation/water-use-restrictions), all year, and irrigation must stay off for two days after measurable rain. The City's top residential tier is [$11.89 per hundred cubic feet](https://www.sandiego.gov/public-utilities/customer-support/water-billing-rates), which is why an efficient system pays for itself fastest on large inland lots.
-
-### Brush management and Zone Zero
-
-City code sets two brush management zones on lots that border native vegetation: [Zone One is the first 35 feet from the structure and Zone Two is the next 65 feet](https://docs.sandiego.gov/municode/MuniCodeChapter14/Ch14Art02Division04.pdf) beyond it. The City is also applying the state-mandated [Zone Zero](https://www.sandiego.gov/sites/default/files/2026-05/2026-2-12-state-mandated-zone-zero-requirements-set-to-go-into-effect-to-build-wildfire-resilience.pdf) rules, which cover the first five feet around buildings in Very High Fire Hazard Severity Zones. Mulch, dead plants and other combustible material are removed from that strip, hard surfaces such as gravel, pavers or concrete are used in their place, and maintained trees may remain if their branches are kept clear of the building. The [City's brush management page](https://www.sandiego.gov/fire/community-risk-reduction/wildfire-prevention) gives the compliance schedule for existing homes. [Zone Zero landscaping](/services/zone-0-landscaping/) and [brush clearing](/services/brush-clearing/) cover that work.
-
-### Contractor licensing and deposits
-
-California defines the [C-27 landscaping classification](https://www.law.cornell.edu/regulations/california/16-CCR-832.27) as the license for constructing, maintaining and repairing landscape systems. The Contractors State License Board states that [any landscaping project of $1,000 or more](https://www.cslb.ca.gov/Resources/GuidesAndPublications/Fast_Facts-Landscaping_2025.pdf) in combined labor and materials needs a licensed contractor. California also caps a down payment at **10 percent of the contract or $1,000**, whichever is less. The [license guide](/guide/landscaper-license/) shows how to look a number up on the board's website.
-
-### Homeowner associations and other license classes
-
-Homeowner associations in master-planned communities such as Carmel Valley and Rancho Bernardo commonly require design approval before front-yard work begins, and an approval letter is worth having in hand before materials are ordered. Landscape work also has edges where another trade takes over. Swimming pools fall under a separate pool contractor classification, and the license board treats pruning of tall trees as licensed work that many landscaping scopes leave to a tree service. Gas lines for fire features and line-voltage electrical work are likewise subcontracted to the plumbing and electrical trades.
-
-## DIY, a low-bid operator, or a licensed contractor
-
-The right choice depends on the size of the job, the trades involved and who carries the risk if something fails.
+### Which professional fits which job
 
 <div class="compare">
-<div class="col"><p class="col-title">Doing it yourself</p><dl>
-<dt>Fits</dt><dd>Planting, mulching, simple drip lines and small gravel paths on flat ground</dd>
-<dt>Cost</dt><dd>Materials and tool rental only; the City gives residents <a href="https://www.sandiego.gov/public-utilities/sustainability/water-conservation/rebates">free mulch</a> at the Miramar Greenery</dd>
-<dt>Risk</dt><dd>Base preparation under paving and pressure regulation on irrigation are the usual failure points</dd>
-<dt>Rebate</dt><dd>Eligible, provided the application is approved before the grass is removed</dd>
+<div class="col"><p class="col-title">A gardener</p><dl>
+<dt>Fits</dt><dd>Mowing, weeding, hedge trimming and light pruning on a regular schedule</dd>
+<dt>License</dt><dd>Generally none for regular maintenance, according to the state license board</dd>
+<dt>Limit</dt><dd>No construction extras or repairs at or above the dollar threshold, and no pruning of tall trees</dd>
 </dl></div>
-<div class="col"><p class="col-title">A low-bid unlicensed operator</p><dl>
-<dt>Fits</dt><dd>Legally, only jobs under the state's dollar threshold that need no permit</dd>
-<dt>Cost</dt><dd>Lowest quoted price, often as a lump sum with no quantities</dd>
-<dt>Risk</dt><dd>No contractor bond and no workers' compensation cover if someone is hurt or the job is abandoned</dd>
-<dt>Rebate</dt><dd>Eligible, but the paperwork is left to the homeowner</dd>
+<div class="col"><p class="col-title">A landscape contractor</p><dl>
+<dt>Fits</dt><dd>Paving, walls, irrigation, drainage, lighting, planting and sod, plus design of the work that contractor installs</dd>
+<dt>License</dt><dd>The landscaping classification, which anyone can check on the board's website</dd>
+<dt>Limit</dt><dd>Pools and some other trades fall under separate license classifications</dd>
 </dl></div>
-<div class="col"><p class="col-title">A licensed landscape contractor</p><dl>
-<dt>Fits</dt><dd>Hardscape, walls, drainage, full irrigation systems and any project that needs a permit</dd>
-<dt>Cost</dt><dd>Higher, with line-item quantities and a deposit capped by state law</dd>
-<dt>Risk</dt><dd>License, bond and insurance can be checked on the board's website before signing</dd>
-<dt>Rebate</dt><dd>Eligible, and the scope can be written to meet the program's plant and irrigation rules</dd>
+<div class="col"><p class="col-title">A designer or landscape architect</p><dl>
+<dt>Fits</dt><dd>Plans drawn before a contractor is chosen, so that several bids price the same design</dd>
+<dt>License</dt><dd>None for a designer; a state license for a landscape architect</dd>
+<dt>Limit</dt><dd>A designer may not prepare construction documents or grading and drainage plans</dd>
 </dl></div>
 </div>
 
-### Limits and common misunderstandings
+## What landscaping San Diego homeowners can hire out
 
-**Artificial turf does not qualify for the turf rebate.** The program lists synthetic turf as not approved, so a homeowner who wants both the rebate and a play surface has to split the yard between planted area and turf.
+California's landscaping classification reaches well beyond planting, and that breadth explains why two quotes for "landscaping" can describe entirely different jobs. [Hardscaping](/services/hardscaping/), [artificial turf](/services/artificial-turf/), [yard drainage](/services/yard-drainage/) and [drought-tolerant planting](/services/drought-tolerant/) each have a page of their own.
 
-**Drought-tolerant does not mean no irrigation.** Low-water plants need regular watering for their first one to two summers, and most still need occasional deep watering afterwards.
+### Building: paving, walls and outdoor structures
 
-**A gardener is not a landscape contractor.** The license board notes that someone paid for routine upkeep generally needs no license, but the same person cannot legally build a patio or install an irrigation system above the dollar threshold.
+Arbors, trellises, outdoor cooking centers and outdoor fireplaces sit beside patios and walls on CSLB's list of projects a landscape contractor builds. The [paver page](/services/pavers/) and the [retaining wall page](/services/retaining-walls/) show how each is built. The City of San Diego requires a permit for a [retaining wall more than three feet above its footing](https://www.sandiego.gov/sites/default/files/2025-02/when-is-a-permit-required.pdf), or for one that supports a surcharge. A CSLB [bulletin on the small-job exemption](https://www.cslb.ca.gov/Resources/IndustryBulletins/2024/AB%202622%20Implementation.FINAL.pdf) adds that work needing a permit of any kind requires a licensed contractor, even when the price is below the threshold.
 
-**Homeowner associations cannot ban low-water plants.** [California's Civil Code](https://california.public.law/codes/civil_code_section_4735) voids any rule that prohibits them as a replacement for lawn, although an association may still review the design.
+### Planting, soil and irrigation
 
-**Decorative lawn rules are aimed at commercial property.** The state's ban on watering [non-functional turf](https://california.public.law/codes/water_code_section_10608.14) with drinking water is being phased in for government, commercial, institutional and association common areas, and it does not apply to single-family yards.
+Soil preparation, plants, sod, mulch and the irrigation that keeps them alive are the core of the trade. EPA's WaterSense program explains that [irrigation professionals certified by a WaterSense labeled program](https://www.epa.gov/watersense/irrigation-pro) can design, install, maintain and audit an irrigation system for efficiency. EPA's page advises **confirming that a contractor is licensed first and asking about certifications second**, so a certificate adds to the state license without replacing it. The San Diego County Water Authority publishes [lists of water-wise plants](https://www.sdcwa.org/your-water/water-use-efficiency/) that local nurseries stock, which gives a homeowner something to compare a planting plan against. Volunteers of the [UC Master Gardeners of San Diego County](https://ucanr.edu/site/uc-master-gardener-program-san-diego-county) run a free help desk for gardening questions.
 
-## How a landscaping project runs
+### Maintenance after the build
+
+California's regulation uses the word "maintains" in the landscaping classification, so a licensed landscape contractor may look after a garden as well as build it. Pest control is the exception that catches people out. The California Department of Pesticide Regulation issues a [Maintenance Gardener Pest Control Business License](https://www.cdpr.ca.gov/wp-content/uploads/2025/01/mgardener.pdf) for maintenance gardeners who do pest control for hire. A homeowner whose landscaper or gardener sprays for weeds or insects can reasonably ask to see that license.
+
+### Work handed to another trade
+
+CSLB notes that swimming pools and spas need a separate swimming pool license, which a landscape contractor must either hold or bring in through a subcontractor. Tree removal, stump removal and the pruning of tall trees may also go to a tree service contractor.
+
+## License, bond and insurance: what to check before hiring
+
+Nothing on this page states that any particular contractor is licensed, bonded or insured. The checks below can be run on any landscaper, using the state's own records, before a contract is signed.
+
+### The license threshold and its catch
+
+CSLB's bulletin describes a catch in the small-job exemption: **the work cannot require a permit, and the unlicensed person cannot employ anyone for the project**. An unlicensed operator who arrives with a helper has therefore left the exemption, whatever the price. California law also [closes the obvious loophole](https://california.public.law/codes/business_and_professions_code_section_7048), because the exemption does not apply where one operation is divided into smaller contracts to evade the law.
+
+### Looking up a license record
+
+CSLB's [license check](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx) accepts a license number or a business name and returns the record. Contractors must print the number on business cards, bids and contracts, according to the board's page on [finding the right licensed contractor](https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Finding_The_Right_Contractor.aspx). The board advises reading the status and disciplinary history on the record, along with the workers' compensation entry. CSLB also advises asking for the pocket license and a picture identification at the bid visit, so that the person at the door can be matched to the license. **Seeing a license number does not necessarily mean the license is valid**, in the board's own words, and the classification line should name the trade the project needs.
+
+### What the bond does and does not cover
+
+CSLB's [bond requirements page](https://www.cslb.ca.gov/Contractors/Maintain_License/Bond_Information/Bond_Requirements.aspx) sets the contractor license bond at **$25,000**. That one sum has to answer every complaint against the contractor, and CSLB cautions that it often falls short when there are several claims or when a single project is worth more. "Bonded" in an advertisement therefore describes a modest shared fund and not a guarantee of the job. A claim goes to the surety company and not to the board, and CSLB's [bond basics page](https://www.cslb.ca.gov/Contractors/Bond_Basics.aspx) says the bond history link on the license detail page names that surety. The [license guide](/guide/landscaper-license/) sets out the bond rules in more detail.
+
+### Workers' compensation and liability insurance
+
+Any business that [employs one or more employees](https://www.dir.ca.gov/dwc/faqs.html) must provide workers' compensation in California. An injury to a worker on an uninsured job can leave the homeowner paying for treatment and rehabilitation, and CSLB says the importance of this check cannot be overstated. Commercial general liability insurance, the policy that covers damage to the property, **is not required by the state**. CSLB advises that a contractor without it should be able to explain how damage or losses would be covered. CSLB's landscaping sheet recommends asking for certificates of both kinds of insurance before the work begins.
+
+### A short checklist
+
+- The license number appears on the bid and matches an active record in the landscaping classification.
+- The record shows workers' compensation coverage for any contractor who has employees.
+- Certificates of liability and workers' compensation insurance arrive before any work starts.
+- At least three written bids price identical plans and the same scope of work, as CSLB recommends.
+- References include recently completed jobs that the homeowner can go and look at.
+- The contract lists plant varieties and quantities, fixtures and equipment by brand, and start and completion dates.
+
+Each of these checks is explained at length in the guide to choosing a landscaper. [Read more](/guide/hiring-a-landscaper/) there.
+
+## What landscaping costs and how contractors quote it
+
+Landscaping in San Diego is priced by the unit for construction and by the visit for maintenance, and few contractors publish their numbers. Quailstone Landscaping publishes the figures below with the source of each one named; all of them are other companies' published prices, and none is a quotation.
+
+### Published San Diego prices
+
+<dl class="specs">
+<div><dt>Planting and mulch</dt><dd><strong>$8 to $20 per square foot</strong>, covering soil preparation, plants and mulch, from the <a href="https://stapleslandscaping.com/cost-calculator/">Staples Landscaping cost calculator</a> for San Diego County</dd></div>
+<div><dt>Paver patio or driveway</dt><dd><strong>$18 to $34 per square foot</strong> installed, including excavation, compacted base and edge restraint (Staples Landscaping)</dd></div>
+<div><dt>New drip irrigation</dt><dd>Three to six dollars per square foot covered, including valves and a smart controller (Staples Landscaping)</dd></div>
+<div><dt>Lawn mowing visit</dt><dd>$48.59 on average for mowing booked through <a href="https://www.lawnstarter.com/san-diego-ca-lawn-care">LawnStarter</a> in San Diego, which is one platform's own data</dd></div>
+</dl>
+
+### Whole-project figures from one contractor
+
+Install-It-Direct, a San Diego County design-build company, publishes [what its own finished projects cost](https://www.installitdirect.com/pricing/). Install-It-Direct states a minimum project of **$25,000**, reports that the project in the middle of its list came to about forty-five thousand dollars, and says six in ten came in under fifty thousand. Those totals describe full remodels from a firm with that minimum, so they say little about what a planting and irrigation job costs. Staples Landscaping's unit ranges are the better guide for ordinary work, and the [landscaping cost guide](/guide/landscaping-cost/) sets out more of them by job type.
+
+### Hourly figures are national, not local
+
+Fixr puts the [physical labor of landscaping at $50 to $100 an hour](https://www.fixr.com/costs/landscaping), and that range is a national one. Landscape designers charge fifty to one hundred fifty dollars an hour nationally, according to LawnStarter's [design price guide](https://www.lawnstarter.com/blog/cost/landscape-design-price/). **No published survey was found that gives an hourly rate for landscape labor in San Diego alone**, so this page prints none. The [hourly rates guide](/guide/landscaper-rates/) explains what a billed hour has to cover and when hourly pricing is fair.
+
+### How a quote is built
+
+Staples Landscaping names access, soil and finish level as the three things that move a landscape budget most. Material moves by wheelbarrow through a standard three-foot gate, the company adds, and that raises labor on every phase of a job. A sound quote therefore states quantities, such as square feet of paving and linear feet of drain, so that two bids can be compared line by line. CSLB advises getting at least three written bids and warns against any bid that is substantially lower than the others.
+
+### Deposits and progress payments
+
+California's [section 7159.5](https://california.public.law/codes/business_and_professions_code_section_7159.5) limits the down payment on a home improvement contract to **one thousand dollars or ten percent of the contract amount, whichever is less**. Landscaping, patios, driveways and fences are all named in the state's [definition of home improvement](https://california.public.law/codes/business_and_professions_code_section_7151), so the cap applies to landscape work. CSLB states that [there are no exceptions for special-order materials](https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Home_Improvement_Contracts/What_Is_A_Contract.aspx), which rules out the common request for a third up front to order pavers or plants. Later payments may not exceed the value of the work performed or the material delivered, under the same section. CSLB describes [one rare exception](https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx), a blanket performance and payment bond that appears on the license record. The [deposit guide](/guide/contractor-deposit/) works through examples.
+
+### What published prices leave out
+
+Published ranges describe typical sites, and Staples Landscaping says of its own calculator that a real number requires a site visit. The price of a job arranged through Quailstone Landscaping is set in a written scope by the contractor who carries the work out. SoCal Water$mart's [turf replacement program](https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/) requires rebate funds to be reserved before a project starts, so a landscaper who removes a lawn first can cost the homeowner the rebate.
+
+## What shapes landscaping in central San Diego
+
+Central San Diego here means Downtown and the older neighborhoods around Balboa Park: Mission Hills, Hillcrest, Bankers Hill, North Park, South Park, Golden Hill and Sherman Heights. The City describes [Uptown](https://www.sandiego.gov/planning/community-plans/uptown), which includes Hillcrest, Mission Hills and Bankers Hill, as a level mesa with views of canyons, and [North Park](https://www.sandiego.gov/planning/community-plans/north-park) as a broad mesa top with hillsides and canyons at its edges. Balboa Park itself covers [more than a thousand acres](https://www.sandiego.gov/park-and-recreation/parks/regional/balboa) and has canyon trails of its own.
+
+### Canyon rims and brush management
+
+City code requires [brush management](https://docs.sandiego.gov/municode/MuniCodeChapter14/Ch14Art02Division04.pdf) on premises that lie within one hundred feet of a structure and contain native or naturalized vegetation. Zone One is the area next to the structure, which the code says typically consists of pavement and permanently irrigated ornamental planting. Zone Two is the band beyond it, made up of thinned native or naturalized vegetation without irrigation. Brush work is prohibited in coastal sage scrub and two related habitats from the start of March to the middle of August, unless the City accepts documentation that the thinning fits its habitat plan. Zone Two work on City-owned land needs a signed Right-of-Entry first. The City publishes a [map of its Very High Fire Hazard Severity Zones](https://www.sandiego.gov/fire/community-risk-reduction/fire-hazard-severity-zones), and its [wildfire prevention page](https://www.sandiego.gov/fire/community-risk-reduction/wildfire-prevention) holds owners inside them responsible for defensible space. A landscaper bidding on a rim lot should therefore know which zone each planting bed falls in; the [brush management guide](/guide/brush-management/) and the [brush clearing page](/services/brush-clearing/) cover the detail.
+
+### Older houses and tight access
+
+South Park's early houses were almost all single-family homes, many of [Craftsman design and others Spanish Colonial Revival](https://www.sandiego.gov/sites/default/files/10_golden_hill_-_historic_preservation_element_0.pdf), according to the City's Golden Hill Community Plan, which describes the neighborhood as a twentieth-century streetcar suburb. Golden Hill's western slope, in the same plan, was built up with more modest Victorian homes around the turn of the twentieth century. On an established lot of that age, the route from the street to the back yard decides how material arrives. Staples Landscaping's access tiers show the effect on price, since wheelbarrow access adds labor to demolition, base work and planting alike.
+
+### Historic districts
+
+The City designated the [South Park Historic District](https://www.sandiego.gov/planning/work/historic-preservation-planning/historic-districts) in 2017, and its work program lists further districts in North Park and Golden Hill. The City's Historical Resources Board designated the [Sherman Heights Historic District](https://www.sandiego.gov/sites/default/files/legacy/planning/community/cpu/southeastern/pdf/sesd_ch09_historic_011515.pdf) in 1987, according to the Southeastern San Diego Community Plan. Owners in a district, the City says, are responsible for obtaining approval for maintenance, restoration or alteration before purchasing materials or undertaking work. City staff advise on planned improvements by appointment, and historic review runs alongside other approvals and not as a separate step. Whether a given fence, wall or front-yard change needs that review is a question for the City, and it was not verified for this page.
+
+### Water rules and rates
+
+City of San Diego customers may water landscapes [only before ten in the morning or after six in the evening](https://www.sandiego.gov/public-utilities/sustainability/water-conservation/water-use-restrictions), and irrigation that runs off onto paving or a neighboring property is prohibited. The City also requires leaks to be repaired or stopped on discovery, or within seventy-two hours of its notice, which makes a broken valve an urgent repair and not a seasonal one. The City bills a typical single-family customer [by the hundred cubic feet](https://www.sandiego.gov/public-utilities/customer-support/water-billing-rates) in tiers, from **$8.51** in the first tier to $11.89 in the highest. Irrigation that pushes a household into the top tier therefore costs about forty percent more per unit than the first units used. City residents can collect [free mulch](https://www.sandiego.gov/public-utilities/sustainability/water-conservation/rebates) with proof of residency, which lowers the cost of covering bare soil. The [watering restrictions guide](/guide/watering-rules/) lists the rest of the City's rules, and [sprinkler repair](/services/sprinkler-repair/) covers leaks and overspray.
+
+### Climate and water demand
+
+San Diego International Airport receives a normal [9.79 inches of rain a year](https://www.weather.gov/source/sgx/climate/LAXWRKPCP), according to the National Weather Service. The City's [Landscape Standards](https://www.sandiego.gov/sites/default/files/dsdldc_landscapestandards_2016-04-05.pdf) assign a reference evapotranspiration of 40 inches a year to Centre City and 47 to Uptown, Greater North Park and Greater Golden Hill. Plants on the mesas therefore need more water than the same plants Downtown, and far more than the rain supplies in either place.
+
+### Phone hours and address
+
+Quailstone Landscaping takes inquiries by phone Monday to Saturday, 7 a.m. to 6 p.m., and its address is Industrious, Downtown, 401 West A Street, Suite 200, San Diego, CA 92101. Landscaping work is arranged across San Diego County, and an independent local landscape contractor carries the work out. The [area pages](/areas/) cover the rest of the county, including canyon-rim [Clairemont](/areas/clairemont/).
+
+## How a landscaping job runs
 
 <ol class="steps">
-<li><span class="step-label">Step 1</span><span class="step-title">Site visit and measurements</span><p>The yard is walked, every area is measured, the irrigation is tested and the soil survey is checked for the address.</p></li>
-<li><span class="step-label">Step 2</span><span class="step-title">Written scope and price</span><p>The scope lists each material with its quantity, names the permits that apply and sets a payment schedule tied to completed stages.</p></li>
-<li><span class="step-label">Step 3</span><span class="step-title">Construction in sequence</span><p>Demolition, grading and drainage come first, followed by hardscape, irrigation, soil preparation, planting and mulch.</p></li>
-<li><span class="step-label">Step 4</span><span class="step-title">Walk-through and watering plan</span><p>The finished work is checked against the scope, the controller is programmed, and the homeowner receives a watering schedule for the establishment period.</p></li>
+<li><span class="step-label">Step 1</span><span class="step-title">Site visit and measurement</span><p>The contractor measures the areas to be worked, checks access, slope and drainage, and runs the existing irrigation before any price is written.</p></li>
+<li><span class="step-label">Step 2</span><span class="step-title">Written scope and contract</span><p>The scope lists quantities, materials and plants, and the contract states the price, the payment schedule and approximate start and completion dates.</p></li>
+<li><span class="step-label">Step 3</span><span class="step-title">Utility marking, permits and rebates</span><p>Buried lines are marked, any permit is obtained and any rebate is reserved before demolition or digging begins.</p></li>
+<li><span class="step-label">Step 4</span><span class="step-title">Construction and progress payments</span><p>Work proceeds in stages, each payment follows completed work or delivered material, and changes are agreed in writing before they are built.</p></li>
 </ol>
 
-Timing depends on scope and on permit review, and establishment matters as much as construction. New plants in San Diego County need frequent, shallow watering for the first few weeks and progressively deeper, less frequent watering through their first summer. Irrigation can be cut back for good once the roots reach well below the mulch. Controllers are reprogrammed at the end of that period, since a schedule left on its establishment setting keeps a low-water garden using far more water than it needs. A planting and irrigation refresh on a small front yard is short work, while a backyard with walls and paving runs for several weeks once permits are issued. The [UC Master Gardeners of San Diego County](https://ucanr.edu/site/uc-master-gardener-program-san-diego-county) run a free help desk for plant questions after the crew has left. [The Water Conservation Garden](https://thegarden.org/) in El Cajon shows mature low-water plantings that are worth seeing before a plant list is settled.
+Underground utilities are an easy step to overlook. [811](https://811beforeyoudig.com/) is the free national service that arranges for buried lines to be marked with paint or flags. California law [requires an excavator to notify](https://california.public.law/codes/government_code_section_4216.2) the regional notification center **at least two working days before digging**. A statement that underground utilities will be checked belongs in the contract, according to CSLB's landscaping sheet.
+
+A home improvement contract [must say whether a subcontractor will be used](https://california.public.law/codes/business_and_professions_code_section_7159). Changes in price or scope must be made by a written change order, signed by both sides before the change, according to CSLB. Homeowners may also ask for a lien release covering the work already paid for, and withhold further payments until it arrives. Jobs that stall are a separate subject, and the guide to an abandoned landscaping job explains the options; [read more](/guide/landscaper-ghosted/) there.
 
 [[embed]]
 
@@ -269,20 +258,20 @@ Timing depends on scope and on permit review, and establishment matters as much 
 
 ### How much does landscaping cost in San Diego?
 
-Install-It-Direct's published San Diego contracts run $20 to $35 per square foot for pavers, with planting and mulch priced well below that. Area, site access and materials set the total for a given yard.
+Staples Landscaping publishes $8 to $20 per square foot for planting and mulch in San Diego County. No San Diego-only hourly survey was found, and every figure on this page is a third party's.
 
-### Do I need a permit for landscaping in San Diego?
+### Does landscaping require a license in California?
 
-Planting and irrigation usually need no permit. In the City of San Diego, a retaining wall more than 3 feet above its footing does, and so does grading with deep cut or fill.
+Yes for most work. CSLB requires a contractor license for any landscaping project of $1,000 or more in combined labor and materials. Gardeners paid regularly for maintenance generally do not need one.
 
-### Does a landscaper need a license in California?
+### How much deposit is legal for landscaping work?
 
-Yes, for any job of $1,000 or more in combined labor and materials. The landscaping classification covers this work, and a license number can be checked on the Contractors State License Board website.
+California law caps the down payment on a home improvement contract at $1,000 or ten percent of the contract amount, whichever is less, with no exception for special-order materials.
 
-### When is the best time to landscape in San Diego?
+### What is the difference between a landscaper and a gardener?
 
-Planting is best from late autumn into winter, when the 9.79 inches of average annual rain falls and roots establish before summer. Hardscape can be built in any season.
+A gardener maintains what is already planted, and a landscape contractor may also build. Repairs at the license threshold, and tree pruning above 15 feet, are licensed work under CSLB's rules.
 
-### How long does a landscaping project take?
+### When is the phone answered?
 
-Length depends on scope. Planting and irrigation on one small yard is days of work, while paving, walls and new irrigation run for several weeks, and a permit adds review time before construction can start on day 1.
+The phone is answered Monday to Saturday, 7 a.m. to 6 p.m. Landscaping work is arranged by phone, and an independent local landscape contractor carries it out.

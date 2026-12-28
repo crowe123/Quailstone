@@ -323,7 +323,7 @@ Scale ratio about 1.4–1.5 between levels. One heading weight; hierarchy comes 
 
 Head term "landscaping san diego": 11 ranking pages, 80 weighted terms. Scoring script and weights: `research/semantic/`.
 
-Method note: the 11 pages are positions 2–20 of the non-located capture, not the San Diego-located top 10, because that was the capture available when the corpus was fetched. An independent recomputation on the located page-one set put the average near 122, so the target barely moves. The built `/services/landscaping/` page scores 146.3.
+Method note: the 11 pages are positions 2–20 of the non-located capture, not the San Diego-located top 10, because that was the capture available when the corpus was fetched. An independent recomputation on the located page-one set put the average near 122, so the target barely moves. The built `/services/landscaping/` page scored 146.3 with its first text and 150.5 after its text was replaced (hiring, licensing, pricing and central San Diego focus).
 
 | Page | Score |
 |---|---|
