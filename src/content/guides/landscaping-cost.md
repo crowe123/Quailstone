@@ -78,7 +78,7 @@ Consider a front yard where a homeowner removes an old lawn and replaces it with
 
 ## What published whole-project totals show
 
-Unit prices explain a bid, but most homeowners first want a total. Install-It-Direct reports that the middle half of its backyard-only projects cost **$39,000 to $77,000**, and that its front-yard projects cost somewhat less. Those totals describe design-build remodels with paving, walls and structures, and they come from a firm whose projects all start at a high minimum. San Diego yards that need planting, irrigation and a modest patio cost far less than that, which is why unit prices are the better guide for ordinary work.
+Unit prices explain a bid, but most homeowners first want a total. Install-It-Direct reports that the middle half of its backyard-only projects cost **$40,000 to $71,000**, and that its front-yard projects cost somewhat less. Those totals describe design-build remodels with paving, walls and structures, and they come from a firm whose projects all start at a high minimum. San Diego yards that need planting, irrigation and a modest patio cost far less than that, which is why unit prices are the better guide for ordinary work.
 
 ### How San Diego compares with national figures
 

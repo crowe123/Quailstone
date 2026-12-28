@@ -32,7 +32,7 @@ related:
   - { href: /services/drought-tolerant/, label: "Drought-tolerant landscaping" }
 sources:
   - { name: "Install-It-Direct artificial grass cost page", url: "https://www.installitdirect.com/artificial-grass-cost/", fact: "one San Diego contractor's base depths, cross-slope, infill types, pet and putting green specifications, package prices and lifespan claim" }
-  - { name: "Install-It-Direct published project pricing", url: "https://www.installitdirect.com/pricing/", fact: "artificial turf prices per square foot on 26 of that contractor's own jobs" }
+  - { name: "Install-It-Direct published project pricing", url: "https://www.installitdirect.com/pricing/", fact: "artificial turf prices per square foot on 24 of that contractor's own jobs" }
   - { name: "Staples Landscaping cost calculator", url: "https://stapleslandscaping.com/cost-calculator", fact: "published installed range for artificial turf in San Diego County and what the range includes" }
   - { name: "LawnStarter national artificial grass prices", url: "https://www.lawnstarter.com/blog/cost/artificial-grass-price/", fact: "national installed price, a San Diego row in its city table, yearly upkeep cost and the warning about leaf vacuums" }
   - { name: "SoCal Water$mart turf replacement program", url: "https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/", fact: "rebate amount and the statement that synthetic turf is not an approved conversion" }
@@ -178,7 +178,7 @@ Published local prices for turf come from contractors who post their own numbers
 
 <dl class="specs">
 <div><dt>Installed turf lawn</dt><dd><strong>$12 to $22 per square foot</strong>, including demolition, permeable base, seaming, nailing and infill, from the <a href="https://stapleslandscaping.com/cost-calculator">Staples Landscaping calculator</a></dd></div>
-<div><dt>One contractor's own contracts</dt><dd><strong>$7 to $23 per square foot</strong>, with the middle half at $12 to $14, across 26 jobs reported by <a href="https://www.installitdirect.com/pricing/">Install-It-Direct</a></dd></div>
+<div><dt>One contractor's own contracts</dt><dd><strong>$7 to $23 per square foot</strong>, with the middle half at $12 to $14, across 24 jobs reported by <a href="https://www.installitdirect.com/pricing/">Install-It-Direct</a></dd></div>
 <div><dt>Pet-ready package</dt><dd>$15 to $19 per square foot in the same contractor's published packages</dd></div>
 <div><dt>Putting green</dt><dd>$16 to $35 per square foot, depending on cups, fringe and contours, from the same page</dd></div>
 <div><dt>San Diego row in a national guide</dt><dd>$14 to $18 per square foot, listed by <a href="https://www.lawnstarter.com/blog/cost/artificial-grass-price/">LawnStarter</a></dd></div>

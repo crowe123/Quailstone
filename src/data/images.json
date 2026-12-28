@@ -112,8 +112,8 @@
     "srcset": "/images/services/hand-drawn-planting-plan-with-colored-plant-symbols-and-a-scale-ruler-close-640.webp 640w, /images/services/hand-drawn-planting-plan-with-colored-plant-symbols-and-a-scale-ruler-close.webp 1280w",
     "width": 1280,
     "height": 853,
-    "alt": "Hand-drawn planting plan with colored plant symbols and a scale ruler, close view, no readable lettering",
-    "caption": "Example image: hand-drawn planting plan with colored plant symbols and a scale ruler, close view, no readable lettering."
+    "alt": "Hand-drawn planting plan with colored plant symbols and a scale ruler on a table",
+    "caption": "Example image: hand-drawn planting plan with colored plant symbols and a scale ruler on a table."
    },
    {
     "src": "/images/services/row-of-nursery-plants-in-black-containers-set-out-on-bare-soil.webp",
@@ -1199,6 +1199,98 @@
   ],
   "inline": []
  },
+ "services/landscapers": {
+  "hero": {
+   "src": "/images/services/landscape-worker-seen-from-behind-raking-a-decomposed-granite-path-between.webp",
+   "srcset": "/images/services/landscape-worker-seen-from-behind-raking-a-decomposed-granite-path-between-640.webp 640w, /images/services/landscape-worker-seen-from-behind-raking-a-decomposed-granite-path-between.webp 1024w",
+   "width": 1024,
+   "height": 683,
+   "alt": "Landscape worker seen from behind raking a decomposed granite path between newly planted shrubs in a front yard",
+   "caption": "Example image: landscape worker seen from behind raking a decomposed granite path between newly planted shrubs in a front yard."
+  },
+  "card": {
+   "src": "/images/services/landscape-worker-seen-from-behind-raking-a-decomposed-granite-path-between-640.webp",
+   "srcset": "/images/services/landscape-worker-seen-from-behind-raking-a-decomposed-granite-path-between-640.webp 640w, /images/services/landscape-worker-seen-from-behind-raking-a-decomposed-granite-path-between.webp 1024w",
+   "width": 640,
+   "height": 427
+  },
+  "gallery": [
+   {
+    "src": "/images/services/gloved-hands-holding-a-tape-measure-and-clipboard-over-a-planting-bed-during.webp",
+    "srcset": "/images/services/gloved-hands-holding-a-tape-measure-and-clipboard-over-a-planting-bed-during-640.webp 640w, /images/services/gloved-hands-holding-a-tape-measure-and-clipboard-over-a-planting-bed-during.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Gloved hands holding a tape measure and clipboard over a planting bed during a site visit",
+    "caption": "Example image: gloved hands holding a tape measure and clipboard over a planting bed during a site visit."
+   },
+   {
+    "src": "/images/services/row-of-nursery-plants-in-black-containers-set-out-on-bare-soil.webp",
+    "srcset": "/images/services/row-of-nursery-plants-in-black-containers-set-out-on-bare-soil-640.webp 640w, /images/services/row-of-nursery-plants-in-black-containers-set-out-on-bare-soil.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Row of nursery plants in black containers set out on bare soil in the positions they will be planted",
+    "caption": "Example image: row of nursery plants in black containers set out on bare soil in the positions they will be planted."
+   },
+   {
+    "src": "/images/services/worker-seen-from-behind-laying-concrete-pavers-along-a-string-line-on-a-bed.webp",
+    "srcset": "/images/services/worker-seen-from-behind-laying-concrete-pavers-along-a-string-line-on-a-bed-640.webp 640w, /images/services/worker-seen-from-behind-laying-concrete-pavers-along-a-string-line-on-a-bed.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Worker seen from behind laying concrete pavers along a string line on a bed of screeded sand",
+    "caption": "Example image: worker seen from behind laying concrete pavers along a string line on a bed of screeded sand."
+   },
+   {
+    "src": "/images/services/brown-drip-irrigation-tubing-laid-in-rows-across-a-freshly-planted-bed.webp",
+    "srcset": "/images/services/brown-drip-irrigation-tubing-laid-in-rows-across-a-freshly-planted-bed-640.webp 640w, /images/services/brown-drip-irrigation-tubing-laid-in-rows-across-a-freshly-planted-bed.webp 1024w",
+    "width": 1024,
+    "height": 683,
+    "alt": "Brown drip irrigation tubing laid in rows across a freshly planted bed before mulch is spread",
+    "caption": "Example image: brown drip irrigation tubing laid in rows across a freshly planted bed before mulch is spread."
+   }
+  ],
+  "inline": [
+   {
+    "src": "/images/services/compacted-gravel-base-with-screed-rails-and-a-partly-laid-paver-patio.webp",
+    "srcset": "/images/services/compacted-gravel-base-with-screed-rails-and-a-partly-laid-paver-patio-640.webp 640w, /images/services/compacted-gravel-base-with-screed-rails-and-a-partly-laid-paver-patio.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Compacted gravel base with screed rails and a partly laid paver patio in progress behind a house",
+    "caption": "Example image: compacted gravel base with screed rails and a partly laid paver patio in progress behind a house."
+   },
+   {
+    "src": "/images/services/hand-drawn-planting-plan-with-colored-plant-symbols-and-a-scale-ruler-close.webp",
+    "srcset": "/images/services/hand-drawn-planting-plan-with-colored-plant-symbols-and-a-scale-ruler-close-640.webp 640w, /images/services/hand-drawn-planting-plan-with-colored-plant-symbols-and-a-scale-ruler-close.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Hand-drawn planting plan with colored plant symbols and a scale ruler on a table",
+    "caption": "Example image: hand-drawn planting plan with colored plant symbols and a scale ruler on a table."
+   },
+   {
+    "src": "/images/services/material-sample-board-with-paver-pieces-gravel-and-stone-swatches-laid.webp",
+    "srcset": "/images/services/material-sample-board-with-paver-pieces-gravel-and-stone-swatches-laid-640.webp 640w, /images/services/material-sample-board-with-paver-pieces-gravel-and-stone-swatches-laid.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Material sample board with paver pieces, gravel and stone swatches laid on a table outdoors",
+    "caption": "Example image: material sample board with paver pieces, gravel and stone swatches laid on a table outdoors."
+   },
+   {
+    "src": "/images/services/canyon-rim-backyard-with-a-planted-slope-dropping-toward-native-chaparral.webp",
+    "srcset": "/images/services/canyon-rim-backyard-with-a-planted-slope-dropping-toward-native-chaparral-640.webp 640w, /images/services/canyon-rim-backyard-with-a-planted-slope-dropping-toward-native-chaparral.webp 1152w",
+    "width": 1152,
+    "height": 768,
+    "alt": "Canyon-rim backyard with a planted slope dropping toward native chaparral, inland hills beyond",
+    "caption": "Example image: canyon-rim backyard with a planted slope dropping toward native chaparral, inland hills beyond."
+   },
+   {
+    "src": "/images/services/spray-paint-layout-lines-marking-a-curved-patio-edge-on-bare-graded-soil.webp",
+    "srcset": "/images/services/spray-paint-layout-lines-marking-a-curved-patio-edge-on-bare-graded-soil-640.webp 640w, /images/services/spray-paint-layout-lines-marking-a-curved-patio-edge-on-bare-graded-soil.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "alt": "Spray-paint layout lines marking a curved patio edge on bare graded soil in a backyard",
+    "caption": "Example image: spray-paint layout lines marking a curved patio edge on bare graded soil in a backyard."
+   }
+  ]
+ },
  "areas/la-jolla": {
   "hero": {
    "src": "/images/areas/bluff-top-garden-of-succulents-and-coastal-shrubs-with-the-pacific-ocean.webp",
@@ -2140,8 +2232,8 @@
     "srcset": "/images/services/hand-drawn-planting-plan-with-colored-plant-symbols-and-a-scale-ruler-close-640.webp 640w, /images/services/hand-drawn-planting-plan-with-colored-plant-symbols-and-a-scale-ruler-close.webp 1280w",
     "width": 1280,
     "height": 853,
-    "alt": "Hand-drawn planting plan with colored plant symbols and a scale ruler, close view, no readable lettering",
-    "caption": "Example image: hand-drawn planting plan with colored plant symbols and a scale ruler, close view, no readable lettering."
+    "alt": "Hand-drawn planting plan with colored plant symbols and a scale ruler on a table",
+    "caption": "Example image: hand-drawn planting plan with colored plant symbols and a scale ruler on a table."
    },
    {
     "src": "/images/services/completed-courtyard-garden-with-gravel-potted-citrus-and-a-small-water-bowl.webp",

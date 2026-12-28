@@ -193,7 +193,7 @@ Walls are priced by the square foot of face, which is length multiplied by heigh
 ### Published price ranges
 
 <dl class="specs">
-<div><dt>One contractor's finished projects</dt><dd><strong>$47 to $136 per square foot of face</strong>, half of them $54 to $87, including footing, caps and drain, from <a href="https://www.installitdirect.com/learn/retaining-wall-cost-san-diego/">Install-It-Direct's wall cost page</a>; that firm builds walls only inside projects of $25,000 or more</dd></div>
+<div><dt>One contractor's finished projects</dt><dd><strong>$47 to $136 per square foot of face</strong>, half of them $54 to $88, including footing, caps and drain, from <a href="https://www.installitdirect.com/learn/retaining-wall-cost-san-diego/">Install-It-Direct's wall cost page</a>; that firm builds walls only inside projects of $25,000 or more</dd></div>
 <div><dt>A second contractor's calculator</dt><dd><strong>$45 to $110 per face foot</strong>, with engineering, drainage and geogrid included at the higher end, from the <a href="https://stapleslandscaping.com/cost-calculator">Staples Landscaping cost calculator</a></dd></div>
 <div><dt>A modeled estimate</dt><dd>$17 to $53 per face foot depending on material, from <a href="https://www.homeblue.com/retaining-wall/san-diego-ca-retaining-wall-cost.htm">Homeblue's San Diego page</a>, which gives no date or method</dd></div>
 <div><dt>National range</dt><dd>$20 to $53 per square foot, from <a href="https://www.lawnstarter.com/blog/cost/retaining-wall-price/">LawnStarter's national cost guide</a>, which is not a local figure</dd></div>

@@ -38,7 +38,7 @@ sources:
   - { name: "CSLB Fast Facts: Landscaping", url: "https://www.cslb.ca.gov/Resources/GuidesAndPublications/Fast_Facts-Landscaping_2025.pdf", fact: "landscape lighting is listed among landscaping projects that need a contractor license at $1,000 or more" }
   - { name: "DarkSky International, lighting principles", url: "https://darksky.org/resources/guides-and-how-tos/lighting-principles/", fact: "five principles for responsible outdoor lighting" }
   - { name: "Staples Landscaping cost calculator", url: "https://stapleslandscaping.com/cost-calculator/", fact: "low-voltage lighting at $260 to $480 per fixture in San Diego County" }
-  - { name: "Install-It-Direct published project pricing", url: "https://www.installitdirect.com/pricing/", fact: "what lighting cost on 34 of the contractor's finished projects" }
+  - { name: "Install-It-Direct published project pricing", url: "https://www.installitdirect.com/pricing/", fact: "what lighting cost on 31 of the contractor's finished projects" }
   - { name: "LawnStarter landscape lighting cost guide", url: "https://www.lawnstarter.com/blog/cost/landscape-lighting-price/", fact: "national price range for professional landscape lighting" }
 ---
 
@@ -108,7 +108,7 @@ Staples, Install-It-Direct and LawnStarter each publish a figure, and each measu
 
 <dl class="specs">
 <div><dt>Per fixture, San Diego County</dt><dd><strong>$260 to $480 per fixture</strong>, including transformer, wire, trenching and brass fixtures, from <a href="https://stapleslandscaping.com/cost-calculator/">Staples Landscaping's cost calculator</a></dd></div>
-<div><dt>Lighting inside a larger project</dt><dd>$2,250 to $4,000 for the middle half of 34 projects with 5 to 31 lights, and $1,350 to $7,000 across all of them, from <a href="https://www.installitdirect.com/pricing/">Install-It-Direct's contract data</a>, which starts at a high project minimum</dd></div>
+<div><dt>Lighting inside a larger project</dt><dd>$2,250 to $3,950 for the middle half of 31 projects with 5 to 31 lights, and $1,350 to $7,000 across all of them, from <a href="https://www.installitdirect.com/pricing/">Install-It-Direct's contract data</a>, which starts at a high project minimum</dd></div>
 <div><dt>National range</dt><dd>$2,000 to $4,500 for a professional system, or $100 to $200 per fixture, from <a href="https://www.lawnstarter.com/blog/cost/landscape-lighting-price/">LawnStarter's national cost guide</a></dd></div>
 </dl>
 
@@ -137,7 +137,7 @@ Solar stake lights need no wiring and suit a rented home or a trial layout, but 
 
 ### How much does landscape lighting cost in San Diego?
 
-Staples Landscaping's calculator lists $260 to $480 per installed fixture in San Diego County. Install-It-Direct reports $2,250 to $4,000 for the lighting on the middle half of its projects.
+Staples Landscaping's calculator lists $260 to $480 per installed fixture in San Diego County. Install-It-Direct reports $2,250 to $3,950 for the lighting on the middle half of its projects.
 
 ### Do I need a permit for low-voltage lighting in San Diego?
 

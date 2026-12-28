@@ -42,7 +42,7 @@ Retaining walls are priced by the square foot of wall face, which is the length 
 
 <dl class="specs">
 <div><dt>Staples Landscaping</dt><dd><strong>$45 to $110 per face foot</strong>, with engineering, drainage and geogrid included at the higher end, from its <a href="https://stapleslandscaping.com/cost-calculator/">cost calculator</a></dd></div>
-<div><dt>Install-It-Direct</dt><dd><strong>$47 to $136 per square foot of face</strong> on 28 of the firm's own projects, with half between $54 and $87, from its <a href="https://www.installitdirect.com/learn/retaining-wall-cost-san-diego/">wall cost page</a></dd></div>
+<div><dt>Install-It-Direct</dt><dd><strong>$47 to $136 per square foot of face</strong> on 27 of the firm's own projects, with half between $54 and $88, from its <a href="https://www.installitdirect.com/learn/retaining-wall-cost-san-diego/">wall cost page</a></dd></div>
 <div><dt>Seat or planter wall</dt><dd>$130 to $280 per linear foot for a block core with veneer or stucco and a cap (Staples)</dd></div>
 </dl>
 

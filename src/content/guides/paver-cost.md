@@ -69,7 +69,7 @@ Excavation, compacted base, bedding, cuts, polymeric joints and edge restraint a
 
 ### What sits outside the paver line
 
-Demolition, drainage, walls and lighting are separate lines. On Install-It-Direct's middle job the pavers made up 45 percent of the whole price, with the rest going to removal of the old yard, drains, walls and lights. Staples prices demolition and haul-off at $3 to $9 per square foot removed, with reinforced slabs and poor access at the top. **A patio that replaces an old concrete slab therefore costs more than its paver price suggests.**
+Demolition, drainage, walls and lighting are separate lines. On Install-It-Direct's middle job the pavers made up 46 percent of the whole price, with the rest going to removal of the old yard, drains, walls and lights. Staples prices demolition and haul-off at $3 to $9 per square foot removed, with reinforced slabs and poor access at the top. **A patio that replaces an old concrete slab therefore costs more than its paver price suggests.**
 
 ### Small patios cost more per square foot
 
@@ -134,4 +134,4 @@ Not usually, on published figures. Staples prices concrete flatwork from $12 per
 
 ### Why do paver quotes vary so much?
 
-Base depth, access and demolition differ between bids. Install-It-Direct reports that pavers were 45 percent of the whole price on its middle job, with drains, walls and removal making up the rest.
+Base depth, access and demolition differ between bids. Install-It-Direct reports that pavers were 46 percent of the whole price on its middle job, with drains, walls and removal making up the rest.

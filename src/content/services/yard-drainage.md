@@ -37,7 +37,7 @@ sources:
   - { name: "San Diego Municipal Code, Storm Water Management and Discharge Control", url: "https://docs.sandiego.gov/municode/MuniCodeChapter04/Ch04Art03Division03.pdf", fact: "non-storm water discharges to the storm drain system are unlawful, including irrigation runoff and most pumped groundwater" }
   - { name: "Staples Landscaping cost calculator", url: "https://stapleslandscaping.com/cost-calculator/", fact: "drainage systems at $28 to $65 per linear foot in San Diego County" }
   - { name: "Install-It-Direct yard drainage guide", url: "https://www.installitdirect.com/learn/yard-drainage-stormwater-san-diego/", fact: "per-foot prices for area, French and channel drains inside large projects, pipe slope and right-of-way permits" }
-  - { name: "Install-It-Direct published project pricing", url: "https://www.installitdirect.com/pricing/", fact: "what the drain line cost on 57 of the contractor's finished projects" }
+  - { name: "Install-It-Direct published project pricing", url: "https://www.installitdirect.com/pricing/", fact: "what the drain line cost on 54 of the contractor's finished projects" }
   - { name: "Homeblue San Diego French drain estimate", url: "https://www.homeblue.com/french-drain/san-diego-ca-french-drain-cost.htm", fact: "a modeled estimate of $26 to $41 per linear foot" }
   - { name: "LawnStarter French drain cost guide", url: "https://www.lawnstarter.com/blog/cost/french-drain-price/", fact: "national range of $10 to $65 per linear foot for exterior French drains" }
 ---
@@ -103,7 +103,7 @@ Published local figures exist for drains, and they disagree, because each source
 <div><dt>Area drains</dt><dd>$35 to $85 per linear foot inside projects of $25,000 or more, from Install-It-Direct's drainage guide</dd></div>
 <div><dt>French drains</dt><dd><strong>$55 to $120 per linear foot</strong> on the same premium basis, from Install-It-Direct</dd></div>
 <div><dt>Channel drains</dt><dd>$120 to $280 per linear foot, from Install-It-Direct</dd></div>
-<div><dt>Drain line on a finished project</dt><dd>$1,900 to $4,200 for the middle half of 57 projects in <a href="https://www.installitdirect.com/pricing/">Install-It-Direct's contract data</a>, with a full range of $400 to $16,000</dd></div>
+<div><dt>Drain line on a finished project</dt><dd>$1,900 to $4,000 for the middle half of 54 projects in <a href="https://www.installitdirect.com/pricing/">Install-It-Direct's contract data</a>, with a full range of $400 to $16,000</dd></div>
 <div><dt>French drain, modeled</dt><dd>$26 to $41 per linear foot, a <a href="https://www.homeblue.com/french-drain/san-diego-ca-french-drain-cost.htm">Homeblue estimate for San Diego</a> with no stated method</dd></div>
 <div><dt>French drain, national</dt><dd>$10 to $65 per linear foot for exterior drains, from <a href="https://www.lawnstarter.com/blog/cost/french-drain-price/">LawnStarter's national cost guide</a></dd></div>
 </dl>

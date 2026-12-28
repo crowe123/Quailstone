@@ -24,7 +24,7 @@ related:
   - { href: /guide/landscaping-cost/, label: "How much landscaping costs in San Diego" }
 sources:
   - { name: "Staples Landscaping cost calculator", url: "https://stapleslandscaping.com/cost-calculator", fact: "published installed ranges for artificial turf, planting and demolition in San Diego County, with access and soil adjustments" }
-  - { name: "Install-It-Direct published project pricing", url: "https://www.installitdirect.com/pricing/", fact: "artificial turf prices per square foot on 26 of one San Diego County contractor's own jobs, and that contractor's project minimum" }
+  - { name: "Install-It-Direct published project pricing", url: "https://www.installitdirect.com/pricing/", fact: "artificial turf prices per square foot on 24 of one San Diego County contractor's own jobs, and that contractor's project minimum" }
   - { name: "Install-It-Direct artificial grass cost page", url: "https://www.installitdirect.com/artificial-grass-cost/", fact: "that contractor's package prices, putting green range, line-item model, base depths, lifespan claim and quote checklist" }
   - { name: "LawnStarter national artificial grass prices", url: "https://www.lawnstarter.com/blog/cost/artificial-grass-price/", fact: "national installed price, a San Diego row in its city table, the premium for nylon and yearly upkeep cost" }
   - { name: "LawnStarter national sod prices", url: "https://www.lawnstarter.com/blog/cost/sod-price/", fact: "national installed price of sod per square foot" }
@@ -68,7 +68,7 @@ Artificial turf is sold by the installed square foot, and the published San Dieg
 
 ### How to read each source
 
-Staples publishes a planning range for San Diego County and says the calculator is not a quote. Its page also states that pet systems sit at the top of the range, and that access, soil and finish level adjust the result. The [contract figures from Install-It-Direct](https://www.installitdirect.com/pricing/) cover twenty-six of its own jobs, and every project that firm takes starts at a high contract minimum. Turf in that data set was therefore installed as part of a larger remodel, which is not how most stand-alone lawns are bought. The LawnStarter table is a national guide with one San Diego row, and no method is given for the local figure.
+Staples publishes a planning range for San Diego County and says the calculator is not a quote. Its page also states that pet systems sit at the top of the range, and that access, soil and finish level adjust the result. The [contract figures from Install-It-Direct](https://www.installitdirect.com/pricing/) cover twenty-four of its own jobs, and every project that firm takes starts at a high contract minimum. Turf in that data set was therefore installed as part of a larger remodel, which is not how most stand-alone lawns are bought. The LawnStarter table is a national guide with one San Diego row, and no method is given for the local figure.
 
 ### Where the sources agree
 

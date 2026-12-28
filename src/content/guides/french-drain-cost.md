@@ -49,7 +49,7 @@ Two San Diego contractors publish drainage prices, and their numbers differ beca
 
 ### What finished jobs paid
 
-Install-It-Direct also reports what the drain line cost on [its own finished projects](https://www.installitdirect.com/pricing/). Half of those jobs paid $1,900 to $4,200 for drains, and the full range ran from $400 to $16,000 across 57 projects. The same firm estimates a side-yard French drain of 40 to 70 linear feet at roughly $3,500 to $7,500. Every one of those projects met a high minimum contract size, so the figures describe drainage built as part of a remodel and not a stand-alone repair.
+Install-It-Direct also reports what the drain line cost on [its own finished projects](https://www.installitdirect.com/pricing/). Half of those jobs paid $1,900 to $4,000 for drains, and the full range ran from $400 to $16,000 across 54 projects. The same firm estimates a side-yard French drain of 40 to 70 linear feet at roughly $3,500 to $7,500. Every one of those projects met a high minimum contract size, so the figures describe drainage built as part of a remodel and not a stand-alone repair.
 
 ### National figures, labelled as national
 
