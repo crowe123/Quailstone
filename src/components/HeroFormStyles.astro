@@ -1,0 +1,27 @@
+---
+// Styles used only by service pages with heroForm set. Kept inline so other pages are not touched.
+---
+<style is:inline>
+/* Opening section with the lead form beside the text (heroForm pages) */
+.page-head.with-form { align-items: start; }
+@media (min-width: 1000px) { .page-head.with-form { grid-template-columns: minmax(0, 1.25fr) minmax(0, .85fr); } }
+.hero-form .lead-form { max-width: none; border-top: 4px solid var(--accent); }
+.lead-form.compact fieldset { margin-bottom: 0; }
+.lead-form.compact .step2 { margin-top: 1.25rem; }
+.lead-form.compact button { width: 100%; }
+.lead-form .next[hidden] { display: none; }
+@supports selector(:has(*)) { .lead-form:not(:has(.step1 :invalid)) .next { display: none; } }
+.lead-form .form-note { font-size: .9rem; line-height: 1.45; color: var(--muted); margin: 1rem 0 0; }
+.lead-form .form-note a { color: inherit; }
+.lead-form .sent p { margin: 0 0 .75rem; }
+.lead-form .sent:focus { outline: none; }
+.hero-wide { padding-bottom: 2.5rem; }
+.hero-wide .hero-img img { aspect-ratio: 3 / 2; }
+@media (min-width: 800px) { .hero-wide .hero-img img { aspect-ratio: 3 / 1; object-position: 50% 60%; } }
+.phone-inline { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1.5rem; background: var(--sand); border-left: 3px solid var(--accent); padding: .9rem 1.25rem; margin: 1.75rem 0; }
+.phone-inline p { margin: 0; }
+.before-after { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin: 1.5rem 0 .5rem; }
+.before-after img { margin: 0; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.before-after div:last-child img { object-position: 100% 50%; }
+.before-after .ba-label { font-family: 'IBM Plex Mono', monospace; font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: .4rem 0 0; }
+</style>

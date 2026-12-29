@@ -8,9 +8,15 @@ h1: Landscaping
 searchPhrase: landscaping san diego
 entity: landscaping
 blurb: Design, hardscape, planting, irrigation, lawns and upkeep for San Diego County yards, with published price ranges.
-lead: '<a href="/">Quailstone Landscaping</a> arranges landscaping in San Diego and across the county, from landscape design, patios and retaining walls to lawns, garden planting and water-saving irrigation, and an independent local landscape contractor carries out the work.'
+lead: '<a href="/">Quailstone Landscaping</a> arranges landscaping in San Diego and across the county for homeowners who want a thirsty lawn, a cracked patio or a bare slope turned into a yard they can use, with published local prices listed by job.'
 prompt: "Landscaping in San Diego, from one sprinkler zone to a full backyard: call Quailstone Landscaping."
 mapQuery: San Diego County, CA
+heroForm: true
+facts:
+  - Published local prices, job by job
+  - Turf rebate from $2.00 per sq ft
+  - Arranged across San Diego County
+  - Phone Mon to Sat, 7 a.m. to 6 p.m.
 standards:
   - California MWELO water budget
   - City of San Diego Landscape Standards
@@ -79,6 +85,8 @@ sources:
 
 Landscaping covers everything from a single broken sprinkler zone to a complete backyard. Common starting points are a lawn that costs too much to water, an overgrown garden, a cracked patio or a slope that sheds soil. Each service below has its own page with prices and limits.
 
+[[beforeafter]]
+
 ### Landscape design and plans
 
 A [landscape design](/services/landscape-design/) sets the layout, grades, materials and plant list before anything is built. California lets a licensed landscape contractor [design the work that the same contractor will install](https://california.public.law/codes/business_and_professions_code_section_5641.4), so one company can both draw a residential yard and build it. Separate drawings are worth paying for when several contractors will bid on the same design. An unlicensed designer may draw planting plans for a single-family home, but [not grading and drainage plans](https://california.public.law/codes/business_and_professions_code_section_5641).
@@ -116,8 +124,10 @@ Landscaping in San Diego is priced by the unit for construction and by the visit
 <div><dt>Retaining wall</dt><dd>$45 to $110 per face foot (Staples Landscaping)</dd></div>
 <div><dt>New drip irrigation</dt><dd>Three to six dollars per square foot covered, including valves and a smart controller (Staples Landscaping)</dd></div>
 <div><dt>Artificial turf</dt><dd><strong>$7 to $23 per square foot</strong> installed, from <a href="https://www.installitdirect.com/pricing/">Install-It-Direct's published contract data</a>, with the middle half of its jobs between twelve and fourteen dollars</dd></div>
-<div><dt>Lawn mowing visit</dt><dd>$48.59 on average for mowing booked through <a href="https://www.lawnstarter.com/san-diego-ca-lawn-care">LawnStarter</a> in San Diego, which is one platform's own data</dd></div>
+<div><dt>Lawn mowing visit</dt><dd>Just under forty-nine dollars on average for mowing booked through <a href="https://www.lawnstarter.com/san-diego-ca-lawn-care">LawnStarter</a> in San Diego, which is one platform's own data</dd></div>
 </dl>
+
+[[phone:line]]
 
 ### What a whole backyard costs
 
@@ -147,6 +157,8 @@ California limits the down payment on home improvement work to [one thousand dol
 <li><span class="step-label">Step 3</span><span class="step-title">Utility marking, permits and rebates</span><p>Buried lines are marked, any permit is obtained and any rebate is reserved before demolition or digging begins.</p></li>
 <li><span class="step-label">Step 4</span><span class="step-title">Construction in sequence</span><p>Demolition, grading and drainage come first, followed by hardscape, irrigation, soil preparation, planting and mulch.</p></li>
 </ol>
+
+[[phone:line]]
 
 ### What the first visit checks
 
@@ -221,7 +233,7 @@ California has no license called "landscaper". The state licenses landscape cont
 
 ### The license rule in brief
 
-CSLB states that [any landscaping project of $1,000 or more](https://www.cslb.ca.gov/Resources/GuidesAndPublications/Fast_Facts-Landscaping_2025.pdf) in labor and materials needs a licensed contractor, under the [C-27 landscaping classification](https://www.law.cornell.edu/regulations/california/16-CCR-832.27). Nothing on this page states that any particular contractor is licensed, bonded or insured, so the checks below apply to every bid. Work that needs a permit, or that an unlicensed person hires helpers for, requires a licensed contractor at any price. The [license guide](/guide/landscaper-license/) covers bonds and exemptions, and the guide to [choosing a landscaper](/guide/hiring-a-landscaper/) explains each check at length.
+CSLB states that [any landscaping project of one thousand dollars or more](https://www.cslb.ca.gov/Resources/GuidesAndPublications/Fast_Facts-Landscaping_2025.pdf) in labor and materials needs a licensed contractor, under the [C-27 landscaping classification](https://www.law.cornell.edu/regulations/california/16-CCR-832.27). Nothing on this page states that any particular contractor is licensed, bonded or insured, so the checks below apply to every bid. Work that needs a permit, or that an unlicensed person hires helpers for, requires a licensed contractor at any price. The [license guide](/guide/landscaper-license/) covers bonds and exemptions, and the guide to [choosing a landscaper](/guide/hiring-a-landscaper/) explains each check at length.
 
 ### Checks before signing
 
@@ -239,7 +251,7 @@ CSLB states that [any landscaping project of $1,000 or more](https://www.cslb.ca
 
 ### How much does landscaping cost in San Diego?
 
-Staples Landscaping publishes $8 to $20 per square foot for planting and mulch, and $18 to $34 for installed pavers. Site access, soil and finish level set the total for a given yard.
+Staples Landscaping publishes $8 to $20 per square foot for planting and mulch, and more for paving and walls. Site access, soil and finish level set the total for a given yard.
 
 ### Which San Diego areas are covered?
 

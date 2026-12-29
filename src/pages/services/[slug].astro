@@ -4,6 +4,9 @@ import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import SourcesList from '../../components/SourcesList.astro';
 import SalesPrompt from '../../components/SalesPrompt.astro';
+import PhoneBand from '../../components/PhoneBand.astro';
+import HeroFormStyles from '../../components/HeroFormStyles.astro';
+import LeadForm from '../../components/LeadForm.astro';
 import { site, telHref } from '../../config';
 import { staticPages } from '../../lib/nav';
 import images from '../../data/images.json';
@@ -18,8 +21,9 @@ const { Content } = await render(entry);
 const hero = (images as any)[`services/${entry.id}`]?.hero;
 const hub = staticPages.hubs.find((l) => l.href === '/services/');
 ---
-<Base title={d.title} description={d.description} path={`/services/${entry.id}/`} preloadImage={hero?.src} preloadSrcset={hero?.srcset}>
-<div class:list={["wrap", "page-head", { "has-hero": hero }]} data-phrase={d.searchPhrase} data-entity={d.entity} data-tier={d.tier}>
+<Base title={d.title} description={d.description} path={`/services/${entry.id}/`} preloadImage={d.heroForm ? undefined : hero?.src} preloadSrcset={d.heroForm ? undefined : hero?.srcset}>
+{d.heroForm && <HeroFormStyles />}
+<div class:list={["wrap", "page-head", { "has-hero": hero || d.heroForm, "with-form": d.heroForm }]} data-phrase={d.searchPhrase} data-entity={d.entity} data-tier={d.tier}>
 <div class="head-text">
 <Breadcrumbs trail={[hub ? { href: '/services/', label: 'Services' } : { label: 'Services' }, { label: d.name }]} />
 <p class="eyebrow" style="margin-top:1.75rem">{site.county}</p>
@@ -28,9 +32,11 @@ const hub = staticPages.hubs.find((l) => l.href === '/services/');
 <a class="tel-lg" href={telHref}>{site.phone.display}</a>
 <p class="tel-note">{site.hours.display}</p>
 </div>
-{hero && <div class="hero-img"><img src={hero.src} srcset={hero.srcset} sizes="(min-width: 1000px) 560px, 100vw" alt={hero.alt} width={hero.width} height={hero.height} loading="eager" fetchpriority="high" decoding="async" /><p class="caption-tab">Example image</p></div>}
+{!d.heroForm && hero && <div class="hero-img"><img src={hero.src} srcset={hero.srcset} sizes="(min-width: 1000px) 560px, 100vw" alt={hero.alt} width={hero.width} height={hero.height} loading="eager" fetchpriority="high" decoding="async" /><p class="caption-tab">Example image</p></div>}
+{d.heroForm && <div class="hero-form" data-prompt><LeadForm heading="Describe your yard" source={`${d.name} page`} submit="Send yard details" id="yard-form" requireEmail={false} compact /></div>}
 </div>
-{d.standards.length > 0 && <div class="ticker"><div class="wrap"><ul>{d.standards.map((s) => <li>{s}</li>)}</ul></div></div>}
+{d.heroForm && hero && <div class="wrap hero-wide"><div class="hero-img"><img src={hero.src} srcset={hero.srcset} sizes="(min-width: 1280px) 1200px, 100vw" alt={hero.alt} width={hero.width} height={hero.height} loading="eager" decoding="async" /><p class="caption-tab">Example image</p></div></div>}
+{(d.facts.length > 0 || d.standards.length > 0) && <div class="ticker"><div class="wrap"><ul>{(d.facts.length > 0 ? d.facts : d.standards).map((s) => <li>{s}</li>)}</ul></div></div>}
 <div class="wrap article-cols">
 <article class="prose" data-prose>
 <Content />
@@ -45,5 +51,5 @@ const hub = staticPages.hubs.find((l) => l.href === '/services/');
 {d.sidebar.length > 0 && <div class="box"><p class="box-title">Related</p><ul>{d.sidebar.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul></div>}
 </aside>
 </div>
-<SalesPrompt line={d.prompt} />
+{d.heroForm ? <PhoneBand /> : <SalesPrompt line={d.prompt} />}
 </Base>

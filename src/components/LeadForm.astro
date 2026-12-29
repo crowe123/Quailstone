@@ -4,12 +4,12 @@
 // once the service and ZIP in step 1 are valid (CSS :has); browsers without :has show both.
 import { site } from '../config';
 import { getCollection } from 'astro:content';
-interface Props { heading: string; source: string; submit?: string; requirePhone?: boolean; hidden?: Record<string, string>; id?: string }
-const { heading, source, submit = 'Send', requirePhone = true, hidden = {}, id = 'lead' } = Astro.props;
+interface Props { heading: string; source: string; submit?: string; requirePhone?: boolean; requireEmail?: boolean; compact?: boolean; hidden?: Record<string, string>; id?: string }
+const { heading, source, submit = 'Send', requirePhone = true, requireEmail = true, compact = false, hidden = {}, id = 'lead' } = Astro.props;
 const services = (await getCollection('services')).filter((e) => e.id).sort((a, b) => a.data.order - b.data.order);
 ---
 {site.formEndpoint && (
-<form class="lead-form" id={id} action={site.formEndpoint} method="POST" data-lead-form>
+<form class:list={["lead-form", { compact }]} id={id} action={site.formEndpoint} method="POST" data-lead-form data-inline-confirm={compact ? "" : undefined} data-brand={compact ? site.brand : undefined} data-phone={compact ? site.phone.display : undefined} data-tel={compact ? site.phone.e164 : undefined} data-hours={compact ? site.hours.display : undefined}>
 <p class="form-title">{heading}</p>
 <input type="hidden" name="_subject" value={`${site.brand} website: ${source}`} />
 <input type="hidden" name="source" value={source} />
@@ -20,17 +20,46 @@ const services = (await getCollection('services')).filter((e) => e.id).sort((a, 
 <select id={`${id}-service`} name="service" required><option value="">Choose a service</option>{services.map((s) => <option value={s.data.name}>{s.data.name}</option>)}<option value="Other">Something else</option></select>
 <label for={`${id}-zip`}>ZIP code</label>
 <input id={`${id}-zip`} name="zip" type="text" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" autocomplete="postal-code" required placeholder="92103" />
+{compact && <button type="button" class="next" data-next hidden>Next step</button>}
 </fieldset>
 <fieldset class="step step2"><legend>Step 2 of 2: how to reach you</legend>
 <label for={`${id}-name`}>Name</label>
 <input id={`${id}-name`} name="name" type="text" autocomplete="name" required />
 <label for={`${id}-phone`}>Phone</label>
 <input id={`${id}-phone`} name="phone" type="tel" autocomplete="tel" required={requirePhone} />
-<label for={`${id}-email`}>Email</label>
-<input id={`${id}-email`} name="email" type="email" autocomplete="email" required />
+<label for={`${id}-email`}>Email{!requireEmail && " (optional)"}</label>
+<input id={`${id}-email`} name="email" type="email" autocomplete="email" required={requireEmail} />
 <label for={`${id}-message`}>Anything to know about the yard?</label>
-<textarea id={`${id}-message`} name="message" rows="4"></textarea>
+<textarea id={`${id}-message`} name="message" rows={compact ? 2 : 4}></textarea>
 <button type="submit">{submit}</button>
 </fieldset>
+{compact && <p class="form-note">Details go to {site.brand}, which arranges the work with an independent local contractor. <a href="/privacy/">Privacy policy</a></p>}
 </form>
+)}
+{site.formEndpoint && compact && (
+<script is:inline>
+// Progressive enhancement only: without this script the form posts normally.
+document.querySelectorAll('form[data-inline-confirm]').forEach(function (f) {
+  var next = f.querySelector('[data-next]');
+  if (next && window.CSS && CSS.supports('selector(:has(*))')) {
+    next.hidden = false;
+    next.addEventListener('click', function () {
+      var bad = f.querySelector('.step1 :invalid:not(fieldset)');
+      if (bad) bad.reportValidity();
+    });
+  }
+  f.addEventListener('submit', function (e) {
+    if (!window.fetch || f.dataset.native) return;
+    e.preventDefault();
+    var b = f.querySelector('button[type=submit]'); b.disabled = true;
+    fetch(f.action, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } })
+      .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function () {
+        f.innerHTML = '<div class="sent" role="status" tabindex="-1"><p class="form-title">Details sent</p><p>The yard details have reached ' + f.dataset.brand + '. To talk it through sooner, the phone is answered ' + f.dataset.hours.replace(/\.$/, '') + '.</p><p><a class="tel-lg" href="tel:' + f.dataset.tel + '">' + f.dataset.phone + '</a></p></div>';
+        f.querySelector('.sent').focus();
+      })
+      .catch(function () { f.dataset.native = '1'; b.disabled = false; f.submit(); });
+  });
+});
+</script>
 )}

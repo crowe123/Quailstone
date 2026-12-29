@@ -2,6 +2,8 @@
 //   [[embed]]          one lazy map (or YouTube) iframe, from frontmatter mapQuery / videoUrl
 //   [[gallery]]        "How the work looks" images for this page, from src/data/images.json
 //   [[phone]]          the phone number as a plain tel: link, read from src/config.ts
+//   [[phone:line]]     the same as a highlighted line with the opening days beside it
+//   [[beforeafter]]    the page's before and after example images side by side
 //   [[chips:field]]    a frontmatter string array as a chip list (neighborhoods, landmarks, routes)
 // A slot with no data is removed, so pages never render an empty block or a placeholder.
 import fs from 'node:fs';
@@ -49,7 +51,19 @@ export default function rehypeSlots() {
               const display = cfg.match(/display: '([^']+)', e164/)?.[1];
               const e164 = cfg.match(/e164: '([^']+)'/)?.[1];
               if (!display || !e164) return [];
-              return [el('p', {}, [el('a', { className: ['tel-lg'], href: `tel:${e164}` }, [text(display)])])];
+              const tel = el('p', {}, [el('a', { className: ['tel-lg'], href: `tel:${e164}` }, [text(display)])]);
+              if (arg !== 'line') return [tel];
+              const days = cfg.match(/hours: \{ display: '([^',]+)/)?.[1];
+              return [el('div', { className: ['phone-inline'] }, [tel, el('p', { className: ['tel-note'] }, [text(days ? `Answered ${days}` : '')])])];
+            }
+            if (kind === 'beforeafter') {
+              // The page's before and after example images side by side, taken out of the automatic placement.
+              const pick = (w) => (page.inline ?? []).find((i) => (i.caption ?? '').includes(`“${w}”`));
+              const [b, a] = [pick('before'), pick('after')];
+              if (!b || !a) return [];
+              page.inlineAuto = page.inline.filter((i) => i !== b && i !== a);
+              const side = (i, label) => el('div', {}, [imgNode({ ...i, sizes: '(min-width: 768px) 344px, 50vw' }), el('p', { className: ['ba-label'] }, [text(label)])]);
+              return [el('div', { className: ['before-after'] }, [side(b, 'Before'), side(a, 'After')]), el('p', { className: ['cap'] }, [text('Example images of a lawn replaced with low-water planting. They are not photographs of a real job.')])];
             }
             if (kind === 'chips') {
               const items = fm[arg] ?? [];

@@ -28,6 +28,11 @@ const services = defineCollection({
     tier: z.enum(['core', 'longtail']),
     blurb: z.string(),
     priceNote: z.string().optional(),
+    // heroForm puts the lead form beside the opening text. The form then counts as the page's one
+    // sales prompt, so the worded prompt at the foot becomes a plain phone band.
+    heroForm: z.boolean().default(false),
+    // Plain facts for the strip under the opening; replaces the standards ticker when set.
+    facts: z.array(z.string()).default([]),
     standards: z.array(z.string()).default([]),
     sidebar: z.array(z.object({ href: z.string(), label: z.string() })).max(5).default([]),
     mapQuery: z.string().default('San Diego, CA'),
