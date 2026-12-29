@@ -82,6 +82,10 @@ The full keyword map, one row per URL, is in `RESEARCH.md` section (a).
 - `npm run check`: the USEOU and QA rules across every built page, plus site-wide checks (sitemap matches built pages, robots.txt, mirrors, assets exist, noindex only on `*.md` and the preview host, no broken internal links). Add `--launch` to fail on placeholders. Add `--verbose` to see each page's measurements.
 - `node scripts/visual-crawl.cjs` (with `npm run preview` running): loads every page at 375, 768 and 1280px and reports horizontal overflow, broken images and errors.
 
+## Lead form on the Landscaping page (trial)
+
+`/services/landscaping/` has the lead form beside its opening text, switched on by `heroForm: true` in `src/content/services/landscaping.md`. The USEOU guide keeps forms off service pages, so this is a trial on one page. The form counts as the page's one sales prompt; the prompt at the foot becomes a plain phone band. To undo it, set `heroForm: false` and rebuild. To extend it, add the same line to another service page. Submissions carry the source "Landscaping page". Its styles are in `src/components/HeroFormStyles.astro`.
+
 ## Deploying
 
 Cloudflare Pages project: `quailstone-landscaping`. `dist/` is uploaded directly.

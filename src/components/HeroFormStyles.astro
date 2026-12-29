@@ -24,4 +24,15 @@
 .before-after img { margin: 0; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .before-after div:last-child img { object-position: 100% 50%; }
 .before-after .ba-label { font-family: 'IBM Plex Mono', monospace; font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: .4rem 0 0; }
+/* Phones: the call bar already shows the number, so drop the copy under the opening and close up the
+   space above the heading, which brings the form's first question onto the first screen. */
+@media (max-width: 767px) {
+  .page-head.with-form { padding-top: .75rem; gap: 1.1rem; }
+  .page-head.with-form .eyebrow { margin-top: .6rem !important; margin-bottom: .5rem; }
+  .page-head.with-form h1 { margin-bottom: .6rem; }
+  .page-head.with-form .lead { font-size: 1.1rem; line-height: 1.45; }
+  .page-head.with-form .head-text > .tel-lg, .page-head.with-form .head-text > .tel-note { display: none; }
+  .hero-form .lead-form { padding: 1.1rem 1.25rem 1.25rem; }
+  .hero-form .form-title { margin-bottom: .5rem; }
+}
 </style>
