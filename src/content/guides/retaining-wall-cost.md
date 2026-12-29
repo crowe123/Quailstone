@@ -112,7 +112,7 @@ Install-It-Direct lists engineering with stamped calculations, a soils report wh
 
 ### Who may build the wall
 
-CSLB's [landscaping fact sheet](https://www.cslb.ca.gov/Resources/GuidesAndPublications/Fast_Facts-Landscaping_2025.pdf) lists retaining walls among projects that require a licensed contractor at $1,000 or more in labor and materials. CSLB adds that any project needing a permit requires a licensed contractor, which covers every wall above the City's threshold. The [retaining wall page](/services/retaining-walls/) describes how a wall is scoped.
+CSLB's [landscaping fact sheet](https://www.cslb.ca.gov/Resources/GuidesAndPublications/Fast_Facts-Landscaping_2025.pdf) lists retaining walls among projects that require a licensed contractor at $1,000 or more in labor and materials. CSLB adds that any project needing a permit requires a licensed contractor, which covers every wall above the City's threshold. The [retaining wall page](/services/retaining-walls/) describes how a wall is scoped. A wall built with paving and planting is part of a larger [landscaping project](/services/landscaping/).
 
 ## Limits of these figures
 

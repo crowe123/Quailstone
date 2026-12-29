@@ -102,7 +102,7 @@ California's [C-27 classification](https://www.law.cornell.edu/regulations/calif
 
 ### The trade-off
 
-An unlicensed gardener usually costs less per visit and is the normal choice for mowing and tidying. A licensed contractor costs more and is the right choice where the work is construction or where its total passes the state threshold. Homeowners who want one firm for both should confirm that the firm holds the license for the larger work. Rates by the hour are covered in the [guide to landscaper rates](/guide/landscaper-rates/).
+An unlicensed gardener usually costs less per visit and is the normal choice for mowing and tidying. A licensed contractor costs more and is the right choice where the work is construction or where its total passes the state threshold. Homeowners who want one firm for both should confirm that the firm holds the license for the larger work. Rates by the hour are covered in the [guide to landscaper rates](/guide/landscaper-rates/). Larger work is described on the page about [landscaping in San Diego](/services/landscaping/).
 
 ## How a monthly price is set
 

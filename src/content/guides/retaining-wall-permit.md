@@ -126,7 +126,7 @@ The County of San Diego tells owners in the unincorporated area to consult Count
 
 ## Bottom line and common questions
 
-City of San Diego rules require a Building Permit for a retaining wall more than 3 feet above its footing, or of any height with a surcharge. Yard limits, grading triggers and coastal or hillside overlays apply separately. The [wall types guide](/guide/retaining-wall-types/) and the [cost guide](/guide/retaining-wall-cost/) cover the choices that follow.
+City of San Diego rules require a Building Permit for a retaining wall more than 3 feet above its footing, or of any height with a surcharge. Yard limits, grading triggers and coastal or hillside overlays apply separately. The [wall types guide](/guide/retaining-wall-types/) and the [cost guide](/guide/retaining-wall-cost/) cover the choices that follow. Permits for the rest of a yard are summarized on the [landscaping page](/services/landscaping/).
 
 [[phone]]
 

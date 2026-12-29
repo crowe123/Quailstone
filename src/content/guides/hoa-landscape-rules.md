@@ -97,7 +97,7 @@ The [definitions section](https://california.public.law/codes/water_code_section
 
 ### Rebates for associations
 
-The San Diego County Water Authority's flyer states that rebates for commercial projects, [including HOAs](https://www.sdcwa.org/wp-content/uploads/2026/04/Turf-Removal-Rebate-Process-Flyer-Spring-2026-1.pdf), start at $2.00 per square foot, for up to 50,000 square feet per meter. SDCWA adds that amounts can change and points applicants to the program's estimate tool. The [turf rebate guide](/guide/turf-rebate/) explains the residential process.
+The San Diego County Water Authority's flyer states that rebates for commercial projects, [including HOAs](https://www.sdcwa.org/wp-content/uploads/2026/04/Turf-Removal-Rebate-Process-Flyer-Spring-2026-1.pdf), start at $2.00 per square foot, for up to 50,000 square feet per meter. SDCWA adds that amounts can change and points applicants to the program's estimate tool. The [turf rebate guide](/guide/turf-rebate/) explains the residential process. Other costs of redoing a front yard are listed by job on the [landscaping page](/services/landscaping/).
 
 ## How an owner gets a conversion approved
 

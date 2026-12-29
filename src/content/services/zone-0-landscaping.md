@@ -3,7 +3,7 @@ name: Zone 0 Landscaping
 tier: longtail
 order: 12
 title: "Zone 0 San Diego: Ember-Resistant Landscaping Within 5 Feet of a Home"
-description: "Zone 0 landscaping in San Diego: what City rules allow within five feet of a structure, which lots are covered and the 2027 to 2029 schedule. {phone}"
+description: "Zone 0 landscaping in San Diego: what may stay within five feet of a structure, which lots are covered, and the state and City deadlines. {phone}"
 h1: Zone 0 Landscaping
 searchPhrase: zone 0 san diego
 entity: Zone 0 Landscaping
@@ -29,6 +29,8 @@ related:
   - { href: /services/hardscaping/, label: "Gravel, concrete and decomposed granite" }
   - { href: /services/landscaping/, label: "Landscaping across San Diego County" }
 sources:
+  - { name: "California Office of Administrative Law, recent actions on emergency regulations", url: "https://oal.ca.gov/emergency_regulations/Recent_Actions_Taken_on_Emergency_Regulations/", fact: "Zone 0 file withdrawn September 8, 2026, and the revised file approved November 30, 2026" }
+  - { name: "State Board of Forestry, defensible space guidance, revised November 2026", url: "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/projects-and-programs/defensible-space-zones-0-1-2/zonezeroguidancedocnovemberfinal-2026.pdf", fact: "the November 30, 2026 effective date, the compliance table for new and existing structures, and the plant, fence and tree rules" }
   - { name: "City of San Diego Zone Zero announcement", url: "https://www.sandiego.gov/sites/default/files/2026-05/2026-2-12-state-mandated-zone-zero-requirements-set-to-go-into-effect-to-build-wildfire-resilience.pdf", fact: "Zone Zero applied to new structures on the release date, with existing owners to comply by February 2027; 142,571 acres in Very High zones" }
   - { name: "City of San Diego Wildfire Prevention and Mitigation", url: "https://www.sandiego.gov/fire/community-risk-reduction/wildfire-prevention", fact: "the February 28 dates for new and existing structures, and the $163 Home Risk Assessment fee" }
   - { name: "City of San Diego Zone 0 Guidelines for Existing Structures", url: "https://www.sandiego.gov/sites/default/files/2026-04/zone-0-guidelines-for-existing-structures.pdf", fact: "plant, tree, fence and deck conditions within five feet, and the phased compliance plan through 2029" }
@@ -36,7 +38,6 @@ sources:
   - { name: "City of San Diego fire hazard severity zone map", url: "https://www.sandiego.gov/fire/community-risk-reduction/fire-zone-map", fact: "address lookup for Very High Fire Hazard Severity Zones" }
   - { name: "State Board of Forestry Zone 0 FAQ, hosted by the City", url: "https://www.sandiego.gov/sites/default/files/2026-01/state-board-forestry-fire-protection-zone-0-faq.pdf", fact: "embers ignite the majority of buildings lost to wildfire; Zone 0 covers State Responsibility Area and Very High local zones" }
   - { name: "California Public Resources Code section 4291", url: "https://california.public.law/codes/public_resources_code_section_4291", fact: "100 feet of defensible space, an ember-resistant zone within 5 feet, and three years for existing structures" }
-  - { name: "California Wildfire and Forest Resilience Task Force", url: "https://wildfiretaskforce.org/california-board-of-forestry-approves-first-in-the-nation-zone-0-defensible-space-regulations/", fact: "the Board of Forestry approved Zone 0 regulations with a three-year first phase and a five-year second phase" }
   - { name: "County of San Diego 2026 Wildland-Urban Interface Code", url: "https://www.sandiegocounty.gov/content/dam/sdc/sdcfa/documents/prevention/2026%20County%20of%20San%20Diego%20Wildland-Urban%20Interface%20Code.pdf", fact: "the County's own Zone 0 text for unincorporated fire districts" }
   - { name: "San Diego Municipal Code, Landscape Regulations", url: "https://docs.sandiego.gov/municode/MuniCodeChapter14/Ch14Art02Division04.pdf", fact: "brush management Zone One and Zone Two beyond the structure" }
   - { name: "Staples Landscaping cost calculator", url: "https://stapleslandscaping.com/cost-calculator/", fact: "published San Diego County ranges for pavers, concrete flatwork and demolition" }
@@ -52,11 +53,11 @@ The City of San Diego defines Zone Zero as [the area within five feet of a struc
 
 ### Where Zone 0 San Diego rules apply
 
-The City applies Zone 0 to structures in Very High Fire Hazard Severity Zones, which its announcement puts at roughly **142,571 acres**, or two-thirds of San Diego property. An address can be checked on the [City's fire hazard zone map](https://www.sandiego.gov/fire/community-risk-reduction/fire-zone-map). County land outside any city follows a separate text, the [County's Wildland-Urban Interface Code](https://www.sandiegocounty.gov/content/dam/sdc/sdcfa/documents/prevention/2026%20County%20of%20San%20Diego%20Wildland-Urban%20Interface%20Code.pdf), which calls for continuous hardscape or non-combustible material in the same strip. The county's other cities set their own schedules, which differ from the City's.
+The City applies Zone 0 to structures in Very High Fire Hazard Severity Zones, which its announcement puts at roughly **142,571 acres**, or two-thirds of San Diego property. An address can be checked on the [City's fire hazard zone map](https://www.sandiego.gov/fire/community-risk-reduction/fire-zone-map). County land outside any city also has its own text, the [County's Wildland-Urban Interface Code](https://www.sandiegocounty.gov/content/dam/sdc/sdcfa/documents/prevention/2026%20County%20of%20San%20Diego%20Wildland-Urban%20Interface%20Code.pdf), which calls for continuous hardscape or non-combustible material in the same strip. In the county's other cities, the state rule is the minimum inside Very High zones, and local fire departments enforce it.
 
 ## The compliance schedule
 
-Two different February start dates appear on the City's own pages, so both are set out here as published.
+California's rule took effect in November 2026, and the City of San Diego had already published an earlier schedule of its own.
 
 ### Two published start dates
 
@@ -72,7 +73,7 @@ The guidelines spread enforcement for existing homes over three years, with educ
 
 ### The state rule behind the schedule
 
-State law gives existing structures three years after the date the ember-resistant zone takes effect for new ones. The [California Wildfire and Forest Resilience Task Force](https://wildfiretaskforce.org/california-board-of-forestry-approves-first-in-the-nation-zone-0-defensible-space-regulations/) reports that the Board of Forestry approved statewide Zone 0 regulations in August 2026. The approved regulations set a first phase within three years and a second phase, for gates, fencing and sheds, within five. The City's guidelines also allow an individual compliance plan for a single property where a specific violation has been observed, to give that owner time to comply.
+State law gives existing structures three years after the date the ember-resistant zone takes effect for new ones. The state's [Office of Administrative Law](https://oal.ca.gov/emergency_regulations/Recent_Actions_Taken_on_Emergency_Regulations/) approved the regulations on November 30, 2026, and the Board of Forestry's [guidance document](https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/projects-and-programs/defensible-space-zones-0-1-2/zonezeroguidancedocnovemberfinal-2026.pdf) gives that day as the effective date. Clean roofs and gutters, dead-branch removal and clearance around chimneys are required now. Mulch, firewood and plants that do not comply have to go by **November 30, 2029**. The strip against the wall, attached fences and combustible sheds share that date, or one as late as November 30, 2031 where the local agency sets it. The City's guidelines also allow an individual compliance plan for a single property where a specific violation has been observed, to give that owner time to comply.
 
 ## What replaces mulch and plants
 
@@ -84,7 +85,7 @@ The City's [Guide to Defensible Space](https://www.sandiego.gov/fire/community-r
 
 ### Plants that may stay
 
-Not every plant is banned beside an existing house without ignition-resistant construction, although the City's guidelines prohibit combustible mulch outright. Plants must be fire-smart or herbaceous, irrigated, free of dead material and no taller than **18 inches**. Containers must be non-combustible and hold five gallons or less. Planting must sit at least one foot from the walls, away from windows and two feet from other openings. Lawn and artificial turf must stop two feet short of walls, decks and stairs, and the guidelines note that an insurer may set stricter terms than the City does.
+Not every plant is banned beside an existing house without ignition-resistant construction, although the City's guidelines prohibit combustible mulch outright. Plants must be fire-smart or herbaceous, irrigated, free of dead material and no taller than **18 inches**. Containers must be non-combustible and hold five gallons or less. Planting must sit at least one foot from the walls, away from windows and two feet from other openings. Lawn and artificial turf must stop two feet short of walls, decks and stairs under the City's text. The state rule is stricter near decks, where it allows no plants within five feet, and it bars planting under the eaves and woody plants anywhere in the zone.
 
 ### Trees that may stay
 
@@ -119,7 +120,7 @@ The new strip does not replace the older brush rules. City code still sets [Zone
 
 ### Is Zone 0 required in San Diego?
 
-Yes, inside Very High Fire Hazard Severity Zones. The City applied Zone 0 to new structures in February 2026 and gives existing owners until February 2027 to begin, with full compliance phased through 2029.
+Yes, inside Very High Fire Hazard Severity Zones. The state rule took effect on November 30, 2026 and gives existing homes until 2029 for most items. Roof, gutter and dead-branch clearing is due now, and City guidelines ask owners to begin in February 2027.
 
 ### Is mulch allowed in Zone 0?
 
@@ -127,4 +128,4 @@ No. The City's guidelines prohibit combustible mulch within 5 feet of a structur
 
 ### Can plants stay within five feet of the house?
 
-Some can. City guidelines allow irrigated, fire-smart or herbaceous plants up to 18 inches tall, set at least one foot from the walls and away from windows. The [Zone 0 rules guide](/guide/zone-0-rules/) lists every condition.
+Some can. Small non-woody plants up to 18 inches tall may stay outside the eaves, at least one foot from walls, two feet from openings and five feet from attached decks. The [Zone 0 rules guide](/guide/zone-0-rules/) lists every condition.

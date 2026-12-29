@@ -142,7 +142,7 @@ AB 1572 does not ban lawns, and it does not reach a private home. The law does n
 
 ## Bottom line and common questions
 
-Water Code section 10608.14 ends potable irrigation of non-functional turf on public properties in 2027, commercial, industrial and institutional properties in 2028, and association common areas in 2029. Functional turf, trees and recycled water are outside the ban, and private homes are not covered. Replacement planting is described on the [drought-tolerant landscaping page](/services/drought-tolerant/), and the [turf rebate guide](/guide/turf-rebate/) covers the application.
+Water Code section 10608.14 ends potable irrigation of non-functional turf on public properties in 2027, commercial, industrial and institutional properties in 2028, and association common areas in 2029. Functional turf, trees and recycled water are outside the ban, and private homes are not covered. Replacement planting is described on the [drought-tolerant landscaping page](/services/drought-tolerant/), and the [turf rebate guide](/guide/turf-rebate/) covers the application. Paving, drainage and irrigation for home yards are described under [landscaping services](/services/landscaping/).
 
 [[phone]]
 

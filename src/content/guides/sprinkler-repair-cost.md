@@ -136,7 +136,7 @@ LawnStarter is the single source for the repair prices above, and its figures ar
 
 ### What only a site visit shows
 
-Published prices cannot show how many faults a system has, because pressure, pipe condition and the state of the valves appear only when each zone runs. A written list of faults after a test is the honest basis for a price, and the [landscaping cost guide](/guide/landscaping-cost/) explains how irrigation fits into a larger project.
+Published prices cannot show how many faults a system has, because pressure, pipe condition and the state of the valves appear only when each zone runs. A written list of faults after a test is the honest basis for a price, and the [landscaping cost guide](/guide/landscaping-cost/) explains how irrigation fits into a larger project. The order of that work is on the [landscaping page](/services/landscaping/).
 
 ## Bottom line and common questions
 

@@ -53,7 +53,7 @@ Six kinds of retaining wall are built in residential yards, and they hold soil i
 
 ### How to read those prices
 
-Install-It-Direct's figures by wall system are planning numbers for taller, engineered walls inside large projects, so they sit above what a short garden wall costs. The same contractor reports $47 to $136 per square foot of face on 28 finished walls, most of them 1 to 3 feet tall. For San Diego County, Staples Landscaping publishes [$45 to $110 per face foot](https://stapleslandscaping.com/cost-calculator/), with engineering, drainage and geogrid at the higher end. National figures from LawnStarter run far lower and should not be read as local prices. The [retaining wall cost guide](/guide/retaining-wall-cost/) takes the local numbers apart.
+Install-It-Direct's figures by wall system are planning numbers for taller, engineered walls inside large projects, so they sit above what a short garden wall costs. The same contractor reports $47 to $136 per square foot of face on 27 finished walls, most of them 1 to 3 feet tall. For San Diego County, Staples Landscaping publishes [$45 to $110 per face foot](https://stapleslandscaping.com/cost-calculator/), with engineering, drainage and geogrid at the higher end. National figures from LawnStarter run far lower and should not be read as local prices. The [retaining wall cost guide](/guide/retaining-wall-cost/) takes the local numbers apart.
 
 ## Block and concrete walls
 
@@ -134,7 +134,7 @@ Site conditions narrow the choice quickly.
 
 ### Limits and common misunderstandings
 
-Height on a plan is not the height the rules measure, since both the code and the City count buried wall above the footing. Geogrid needs excavation behind the wall, so it cannot always be used against a property line. Drain pipe that has no outlet does nothing, and the [yard drainage page](/services/yard-drainage/) covers where the water can legally go. No lifespan figure on this page comes from a local test, and the LawnStarter ranges are national generalizations. Each wall type is described on the [retaining walls page](/services/retaining-walls/).
+Height on a plan is not the height the rules measure, since both the code and the City count buried wall above the footing. Geogrid needs excavation behind the wall, so it cannot always be used against a property line. Drain pipe that has no outlet does nothing, and the [yard drainage page](/services/yard-drainage/) covers where the water can legally go. No lifespan figure on this page comes from a local test, and the LawnStarter ranges are national generalizations. Each wall type is described on the [retaining walls page](/services/retaining-walls/). Walls usually go in before irrigation and planting, as the [landscaping page](/services/landscaping/) explains.
 
 ## Bottom line and common questions
 

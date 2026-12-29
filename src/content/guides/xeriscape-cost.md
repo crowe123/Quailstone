@@ -93,7 +93,7 @@ Smaller containers cost less than the 5- and 15-gallon sizes that the Staples ra
 
 ### Irrigation
 
-Drip tubing run from existing valves is the cheaper route, and a new mainline with new valves is the dearer one. Spray heads that stay in a planted bed fail the rebate condition and waste water on mulch. The comparison of [drip and sprinklers](/guide/drip-vs-sprinklers/) explains the parts involved.
+Drip tubing run from existing valves is the cheaper route, and a new mainline with new valves is the dearer one. Spray heads that stay in a planted bed fail the rebate condition and waste water on mulch. The comparison of [drip and sprinklers](/guide/drip-vs-sprinklers/) explains the parts involved. Whole-yard work, including paving and drainage, is set out on the [landscaping page](/services/landscaping/).
 
 ### Mulch, gravel and boulders
 

@@ -144,7 +144,7 @@ MWELO does not ban lawn at homes, and its residential turf limit of 25 percent b
 
 ## Bottom line and common questions
 
-MWELO applies to permitted new landscapes of 500 square feet and permitted renovations of 2,500 square feet, with a checklist for small projects and a water budget for large ones. The City of San Diego uses an adjustment factor of 0.55 for homes and asks applicants for a soil report. Planting that meets the checklist is described on the [drought-tolerant landscaping page](/services/drought-tolerant/).
+MWELO applies to permitted new landscapes of 500 square feet and permitted renovations of 2,500 square feet, with a checklist for small projects and a water budget for large ones. The City of San Diego uses an adjustment factor of 0.55 for homes and asks applicants for a soil report. Planting that meets the checklist is described on the [drought-tolerant landscaping page](/services/drought-tolerant/). The [landscaping page](/services/landscaping/) summarizes the other permits a yard project can need.
 
 [[phone]]
 

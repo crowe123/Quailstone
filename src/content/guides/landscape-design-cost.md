@@ -114,7 +114,7 @@ LawnStarter and Fixr report national figures, and neither publishes a San Diego 
 
 ### A percentage needs a base
 
-LawnStarter's own example applies its percentage range to a $30,000 project and arrives at $4,500 to $6,000, which shows that a percentage fee means nothing until the construction budget is known. Homeowners offered a percentage should ask whether it applies to the estimate or to the final cost, since the second grows with every change. The [landscaping cost guide](/guide/landscaping-cost/) and the [hourly rates guide](/guide/landscaper-rates/) give the construction figures a percentage would rest on.
+LawnStarter's own example applies its percentage range to a $30,000 project and arrives at $4,500 to $6,000, which shows that a percentage fee means nothing until the construction budget is known. Homeowners offered a percentage should ask whether it applies to the estimate or to the final cost, since the second grows with every change. The [landscaping cost guide](/guide/landscaping-cost/) and the [hourly rates guide](/guide/landscaper-rates/) give the construction figures a percentage would rest on. What follows the design, from grading to planting, is set out under [San Diego landscaping](/services/landscaping/).
 
 ## Bottom line and common questions
 

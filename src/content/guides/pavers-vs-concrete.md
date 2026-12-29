@@ -121,7 +121,7 @@ Color matters more than material for surface heat. The EPA describes [cool pavem
 
 ### The turf rebate
 
-SoCal Water$mart's [turf replacement program](https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/) allows no hardscape inside the converted area except permeable hardscape. A poured slab or a standard paver patio on former lawn therefore earns nothing for its own footprint. The [turf rebate guide](/guide/turf-rebate/) sets out the other conditions.
+SoCal Water$mart's [turf replacement program](https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program/) allows no hardscape inside the converted area except permeable hardscape. A poured slab or a standard paver patio on former lawn therefore earns nothing for its own footprint. The [turf rebate guide](/guide/turf-rebate/) sets out the other conditions. Paving is only one part of most yards, and the [landscaping page](/services/landscaping/) covers the rest.
 
 ## Which surface fits which yard
 

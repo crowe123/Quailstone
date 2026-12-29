@@ -139,7 +139,7 @@ Rebate amounts change with funding, and the linked agency pages outrank this gui
 
 ### Misunderstandings
 
-A barrel does not lower a water bill by much, because it holds little and fills only in the wet season. California law allows the use of roof water without a water right permit, as the Water Code section above shows, and two barrels are the most the regional program rebates at one address. Water savings on a larger scale come from the planting and irrigation changes covered in the [xeriscape cost guide](/guide/xeriscape-cost/).
+A barrel does not lower a water bill by much, because it holds little and fills only in the wet season. California law allows the use of roof water without a water right permit, as the Water Code section above shows, and two barrels are the most the regional program rebates at one address. Water savings on a larger scale come from the planting and irrigation changes covered in the [xeriscape cost guide](/guide/xeriscape-cost/). Those changes are part of wider [landscaping work](/services/landscaping/) on a yard.
 
 ## Bottom line and common questions
 

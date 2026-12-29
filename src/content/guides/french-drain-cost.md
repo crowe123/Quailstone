@@ -132,7 +132,7 @@ French drains are one of several fixes, and the cheapest working one is often so
 
 ### Trade-offs
 
-Regrading costs less than pipe where the surface can be reshaped, but it disturbs planting and paving. Infiltration on site avoids the right-of-way permit and suits sandy soil better than clay. A curb outlet is reliable in any soil and adds permit time and cost. The [yard drainage page](/services/yard-drainage/) describes each type, and slopes are covered under [slope landscaping](/services/slope-landscaping/).
+Regrading costs less than pipe where the surface can be reshaped, but it disturbs planting and paving. Infiltration on site avoids the right-of-way permit and suits sandy soil better than clay. A curb outlet is reliable in any soil and adds permit time and cost. The [yard drainage page](/services/yard-drainage/) describes each type, and slopes are covered under [slope landscaping](/services/slope-landscaping/). Drainage goes in before paving and planting, an order the [landscaping page](/services/landscaping/) explains.
 
 ## Limits of these figures
 

@@ -23,6 +23,7 @@ related:
   - { href: /guide/turf-rebate/, label: "Turf replacement rebate, step by step" }
   - { href: /guide/landscaping-cost/, label: "How much landscaping costs in San Diego" }
 sources:
+  - { name: "State Board of Forestry, defensible space guidance, revised November 2026", url: "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/projects-and-programs/defensible-space-zones-0-1-2/zonezeroguidancedocnovemberfinal-2026.pdf", fact: "synthetic lawns are listed among the fuels in Zone 0" }
   - { name: "Staples Landscaping cost calculator", url: "https://stapleslandscaping.com/cost-calculator", fact: "published installed ranges for artificial turf, planting and demolition in San Diego County, with access and soil adjustments" }
   - { name: "Install-It-Direct published project pricing", url: "https://www.installitdirect.com/pricing/", fact: "artificial turf prices per square foot on 24 of one San Diego County contractor's own jobs, and that contractor's project minimum" }
   - { name: "Install-It-Direct artificial grass cost page", url: "https://www.installitdirect.com/artificial-grass-cost/", fact: "that contractor's package prices, putting green range, line-item model, base depths, lifespan claim and quote checklist" }
@@ -36,7 +37,6 @@ sources:
   - { name: "Penn State Center for Sports Surface Research, temperature and color", url: "https://plantscience.psu.edu/research/centers/ssrc/research/infill/temperature-and-color", fact: "synthetic turf surfaces run significantly hotter than natural turfgrass in sunlight" }
   - { name: "Toxics Use Reduction Institute, PFAS in artificial turf carpet", url: "https://www.turi.org/publications/per-and-poly-fluoroalkyl-substances-pfas-in-artificial-turf-carpet/", fact: "reported testing that found PFAS or fluorine in turf backing and fibers, and the limits of that testing" }
   - { name: "EPA, federal research on recycled tire crumb", url: "https://www.epa.gov/chemical-research/federal-research-recycled-tire-crumb-used-playing-fields-and-playgrounds", fact: "federal study conclusion that exposures to chemicals in tire crumb rubber on playing fields are likely limited" }
-  - { name: "State Board of Forestry Zone 0 questions, hosted by the City of San Diego", url: "https://www.sandiego.gov/sites/default/files/2026-01/state-board-forestry-fire-protection-zone-0-faq.pdf", fact: "the state expects Zone 0 regulations to address synthetic lawns within five feet of a structure" }
   - { name: "UC IPM, pocket gophers", url: "https://ipm.ucanr.edu/home-and-landscape/pocket-gophers/", fact: "mesh wire laid under beds excludes gophers" }
   - { name: "CSLB Fast Facts: Landscaping", url: "https://www.cslb.ca.gov/Resources/GuidesAndPublications/Fast_Facts-Landscaping_2025.pdf", fact: "license threshold, down payment limit, the advice to get three bids and what a contract should specify" }
   - { name: "CSLB limited specialty classifications", url: "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/C-61_Limited_Specialty/Default.aspx", fact: "synthetic products are listed as a limited specialty classification" }
@@ -96,7 +96,7 @@ One [published model](https://www.installitdirect.com/artificial-grass-cost/) fr
 
 ### Why the unit price falls as area rises
 
-Fixed costs explain most of the difference between a small lawn's unit price and a large one's. Delivery of base rock, the use of a plate compactor and disposal of the old lawn are charged once, whatever the area. A side yard with one narrow gate can therefore cost more per square foot than a wide rear lawn three times its size. The [cost calculator](/tools/cost-calculator/) applies the published ranges to any area without a phone call.
+Fixed costs explain most of the difference between a small lawn's unit price and a large one's. Delivery of base rock, the use of a plate compactor and disposal of the old lawn are charged once, whatever the area. A side yard with one narrow gate can therefore cost more per square foot than a wide rear lawn three times its size. The [cost calculator](/tools/cost-calculator/) applies the published ranges to any area without a phone call. Turf is often one part of a [backyard landscaping project](/services/landscaping/) with paving and planting.
 
 ## What moves an artificial turf price
 
@@ -193,7 +193,7 @@ One contractor's page warns that cheap installations cut corners in the base, th
 
 ### Rules that can add cost
 
-California's [Civil Code section 4735](https://california.public.law/codes/civil_code_section_4735) stops a homeowner association from prohibiting artificial turf, and an association may still review the product and the edging. California's [Government Code](https://california.public.law/codes/government_code_section_53087.7) leaves synthetic grass out of the landscaping that cities are barred from prohibiting, so a city may set its own rules. No ban in a San Diego County city could be confirmed for this page. California's Board of Forestry expects its Zone Zero regulations to [address synthetic lawns](https://www.sandiego.gov/sites/default/files/2026-01/state-board-forestry-fire-protection-zone-0-faq.pdf) within five feet of a structure, which can mean a gravel or paver band beside the house in a mapped fire zone. The [HOA landscaping rules guide](/guide/hoa-landscape-rules/) covers the association side.
+California's [Civil Code section 4735](https://california.public.law/codes/civil_code_section_4735) stops a homeowner association from prohibiting artificial turf, and an association may still review the product and the edging. California's [Government Code](https://california.public.law/codes/government_code_section_53087.7) leaves synthetic grass out of the landscaping that cities are barred from prohibiting, so a city may set its own rules. No ban in a San Diego County city could be confirmed for this page. California's Board of Forestry lists [synthetic lawns among the fuels in Zone Zero](https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/projects-and-programs/defensible-space-zones-0-1-2/zonezeroguidancedocnovemberfinal-2026.pdf), the first five feet around a structure, which can mean a gravel or paver band beside the house in a mapped fire zone. The [HOA landscaping rules guide](/guide/hoa-landscape-rules/) covers the association side.
 
 ## Limits of these figures
 

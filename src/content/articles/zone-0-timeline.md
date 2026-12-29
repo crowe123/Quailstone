@@ -3,7 +3,7 @@ order: 5
 category: News
 moneyPage: zone-0-landscaping
 title: "Zone 0 Timeline California: The State Rule and San Diego's Dates"
-description: "Zone 0 in order: section 4291's three-year clock, the Board of Forestry's phased approval, and every date the City of San Diego has published. {phone}"
+description: "Zone 0 in order: the 2020 law, the August vote, the November 30, 2026 state approval, deadlines to 2031, and the dates San Diego has published. {phone}"
 h1: Zone 0 Timeline
 searchPhrase: zone 0 timeline california
 entity: Zone 0 timeline
@@ -16,6 +16,8 @@ related:
   - { href: /services/brush-clearing/, label: "Brush clearing" }
   - { href: /articles/santa-ana-prep/, label: "Preparing a yard for Santa Ana winds" }
 sources:
+  - { name: "California Office of Administrative Law, recent actions on emergency regulations", url: "https://oal.ca.gov/emergency_regulations/Recent_Actions_Taken_on_Emergency_Regulations/", fact: "Zone 0 file withdrawn September 8, 2026, and the revised file approved November 30, 2026" }
+  - { name: "State Board of Forestry, defensible space guidance, revised November 2026", url: "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/projects-and-programs/defensible-space-zones-0-1-2/zonezeroguidancedocnovemberfinal-2026.pdf", fact: "the November 30, 2026 effective date, the compliance table for new and existing structures, and the plant, fence and tree rules" }
   - { name: "California Public Resources Code section 4291", url: "https://california.public.law/codes/public_resources_code_section_4291", fact: "100 feet of defensible space, the ember-resistant zone, and the three-year delay for existing structures" }
   - { name: "California Wildfire and Forest Resilience Task Force announcement", url: "https://wildfiretaskforce.org/california-board-of-forestry-approves-first-in-the-nation-zone-0-defensible-space-regulations/", fact: "Board of Forestry approval of the final draft Zone 0 regulations and its two implementation phases" }
   - { name: "City of San Diego Zone Zero press release", url: "https://www.sandiego.gov/sites/default/files/2026-05/2026-2-12-state-mandated-zone-zero-requirements-set-to-go-into-effect-to-build-wildfire-resilience.pdf", fact: "the City's announcement for new structures, the February 2027 date for existing owners, the acreage in Very High zones and the list of required actions" }
@@ -45,24 +47,25 @@ Section 4291 states that the ember-resistant zone does not take effect for new s
 
 The Board's own [questions and answers](https://www.sandiego.gov/sites/default/files/2026-01/state-board-forestry-fire-protection-zone-0-faq.pdf), which the City hosts, say Zone 0 applies in the state responsibility area and in Very High Fire Hazard Severity Zones of local responsibility areas. CAL FIRE's estimate in that document is 1.25 million structures in the first category and 870,000 in the second, or about 17 percent of all structures in the state. Homes outside both categories are not covered by the state rule, although a local ordinance may ask for more.
 
-## The Board of Forestry approval
+## How the state rule was approved in 2026
 
-Board action on the regulation and its guidance document is what starts the statutory clock, so that step matters more than any other on the schedule.
+State approval came in the second attempt, and the date it took effect is the one that starts every deadline.
 
-### What the Board approved
+### From the August vote to November 30
 
-The California Wildfire and Forest Resilience Task Force [announced](https://wildfiretaskforce.org/california-board-of-forestry-approves-first-in-the-nation-zone-0-defensible-space-regulations/) that the Board approved the final draft of the Zone 0 regulations on August 19, 2026. The announcement says Zone 0 requirements apply to new construction upon adoption of the regulation. Existing homes may act in phases over a five-year period that puts education and outreach first.
+The California Wildfire and Forest Resilience Task Force [announced](https://wildfiretaskforce.org/california-board-of-forestry-approves-first-in-the-nation-zone-0-defensible-space-regulations/) that the Board approved Zone 0 regulations on August 19, 2026. The state's [Office of Administrative Law](https://oal.ca.gov/emergency_regulations/Recent_Actions_Taken_on_Emergency_Regulations/) records that file as withdrawn on September 8, and a revised one as **approved on November 30, 2026**. The Board's own [guidance document](https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/projects-and-programs/defensible-space-zones-0-1-2/zonezeroguidancedocnovemberfinal-2026.pdf) gives November 30, 2026 as the effective date.
 
-### Two phases for existing homes
+### State deadlines for existing homes
 
 <dl class="specs">
-<div><dt>Phase 1</dt><dd>Within the first 3 years: removing combustible items such as firewood, dead leaves and branches, mulch and wood chips within 5 feet of the structure, cleaning gutters, removing dead and dying plants, and trimming trees.</dd></div>
-<div><dt>Phase 2</dt><dd>Within 5 years, on a timeline each local jurisdiction assigns: creating an under-eave safety zone, replacing combustible gates, and adjusting sheds and fencing.</dd></div>
+<div><dt>November 30, 2026</dt><dd>Roofs and gutters clear of debris, dead branches removed, and branches 10 feet from chimneys, all of which state law already required.</dd></div>
+<div><dt>November 30, 2029</dt><dd>Combustible mulch, firewood and plants that do not comply removed, the space under decks cleared, and trees pruned.</dd></div>
+<div><dt>November 30, 2029, or up to November 30, 2031 where the local agency sets that timeline</dt><dd>A clear strip against the building, changes to attached fences and gates, and removal of combustible outbuildings.</dd></div>
 </dl>
 
-### What the announcement leaves open
+### New buildings
 
-The task force page reports an approval, and it does not give the date on which the regulation becomes legally effective. Zone 0 therefore carries no statewide deadline in this article. Readers who need the exact day should take it from the Board of Forestry or from their own fire department.
+Every requirement applies immediately to a building whose initial permit application was submitted after the effective date. Local agencies may adopt a higher standard, or an alternative that achieves the same result.
 
 ## The City of San Diego schedule
 
@@ -92,11 +95,11 @@ San Diego Fire-Rescue's [Zone 0 Guidelines for Existing Structures](https://www.
 - Year 2, beginning February 28, 2028: removal of vegetation that does not comply, and replacement with what the guidelines call Fire-Smart vegetation.
 - Year 3, beginning February 28, 2029: full compliance.
 
-The guidelines also state that property owners are not required to take any action now, and that the document does not require home hardening retrofits.
+The guidelines, written in April, also said owners were not required to act yet, although the state's roof, gutter and dead-branch rules now apply. They do not require home hardening retrofits.
 
 ### How the City's dates sit beside the state's
 
-City documents start the clock for existing owners one year after new structures, while section 4291 speaks of three years and the Board's announcement speaks of phases across five. The City's February dates also precede the Board approval that the task force reported in August, and the City's guidelines mention only an updated Board draft released on April 17, 2026. Those documents do not reconcile the differences. A homeowner inside the City of San Diego can reasonably treat February 28, 2027 as the day maintenance duties begin and February 28, 2029 as the City's date for full compliance. Other cities and the unincorporated county have not been checked for this article, and their schedules may differ.
+City documents start existing owners on February 28, 2027, which is well before the state's first three-year deadline of November 30, 2029. The City's dates also came before the state rule took effect, and its guidelines mention only a Board draft released on April 17, 2026. No City page read for this article explains how the two schedules fit together. A homeowner inside the City of San Diego can plan around the earlier City dates and confirm them with San Diego Fire-Rescue. Other cities and the unincorporated county have not been checked for this article, and their schedules may differ.
 
 ### Enforcement the City describes
 
@@ -116,11 +119,11 @@ Zone 0 rules are about removing things that embers can ignite, and most of the w
 
 ### Trees and planting
 
-Zone 0 does not ban trees. The City's release allows them when they are maintained and pruned, with healthy branches at least five feet from roofs and exterior walls and the mature canopy at least 10 feet from roofs and other structures. Mulch is treated differently, since both the City and the task force name it among the materials to remove, and the City's guidelines prohibit combustible mulch outright. Gravel or pavers take its place against the wall, which is the core of the [Zone 0 landscaping](/services/zone-0-landscaping/) service.
+Existing trees may stay in Zone 0, but the state guidance does not allow new ones to be planted there. The City's release allows them when they are maintained and pruned, with healthy branches at least five feet from roofs and exterior walls and the mature canopy at least 10 feet from roofs and other structures. Mulch is treated differently, since both the City and the task force name it among the materials to remove, and the City's guidelines prohibit combustible mulch outright. Gravel or pavers take its place against the wall, which is the core of the [Zone 0 landscaping](/services/zone-0-landscaping/) service.
 
 ### Plants, lawn and fences in the City's guidelines
 
-The City's guidelines do not clear every plant from the strip around an ordinary existing house. Potted and in-ground plants may stay when they are Fire-Smart or herbaceous, irrigated, free of dead material and no taller than 18 inches, in non-combustible containers of no more than 5 gallons. Artificial turf and grass lawns must stay at least 2 feet from decks, stairs and the structure walls, and grass may be no taller than 3 inches. A fence or gate attached to the house needs a non-combustible span of at least 5 feet where it meets the structure.
+The City's guidelines do not clear every plant from the strip around an ordinary existing house. Potted and in-ground plants may stay when they are Fire-Smart or herbaceous, irrigated, free of dead material and no taller than 18 inches, in non-combustible containers of no more than 5 gallons. Artificial turf and grass lawns must stay at least 2 feet from decks, stairs and the structure walls, and grass may be no taller than 3 inches. A fence or gate attached to the house needs a non-combustible span of at least 5 feet where it meets the structure. The state rule is stricter in places, with no plants under the eaves or within 5 feet of an attached deck.
 
 ### How Zone 0 fits with the older zones
 

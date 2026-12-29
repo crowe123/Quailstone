@@ -132,7 +132,7 @@ Depth is not the only test, since drainage, debris in the fill and sensitive lan
 
 ## Bottom line and common questions
 
-City of San Diego code requires a Grading Permit for cut or fill over 5 feet, for new slopes of 25 percent over 5 feet high, and for any grading that worsens drainage onto a neighbor. Each of those is measured on site before slope, wall or [drainage work](/services/yard-drainage/) is priced. The [retaining wall permit guide](/guide/retaining-wall-permit/) covers the wall itself.
+City of San Diego code requires a Grading Permit for cut or fill over 5 feet, for new slopes of 25 percent over 5 feet high, and for any grading that worsens drainage onto a neighbor. Each of those is measured on site before slope, wall or [drainage work](/services/yard-drainage/) is priced. The [retaining wall permit guide](/guide/retaining-wall-permit/) covers the wall itself. The [landscaping page](/services/landscaping/) shows where grading falls in the order of a full yard project.
 
 [[phone]]
 

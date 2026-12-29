@@ -130,7 +130,7 @@ No published local source prices brush clearing, so this page cannot give a rang
 
 ### Mistakes that raise the cost
 
-City guidance does not ask for bare soil, and it says some plant cover must remain to protect the ground. Slopes stripped of cover are exposed to erosion, which the [slope landscaping page](/services/slope-landscaping/) covers. County fuel modification zones stop at the property line, and the state statute measures its 100 feet only as far as the property line unless another law requires more. One clearing does not last, since the City expects the work every year, so an annual price matters more than a first-year price.
+City guidance does not ask for bare soil, and it says some plant cover must remain to protect the ground. Slopes stripped of cover are exposed to erosion, which the [slope landscaping page](/services/slope-landscaping/) covers. County fuel modification zones stop at the property line, and the state statute measures its 100 feet only as far as the property line unless another law requires more. One clearing does not last, since the City expects the work every year, so an annual price matters more than a first-year price. Where cleared ground is replanted, the work becomes part of a wider [landscaping project](/services/landscaping/).
 
 ### Where the risk is highest
 

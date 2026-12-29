@@ -155,7 +155,7 @@ Sourced reasons fall into three groups: heat, chemistry and disposal. CalMatters
 
 ## Bottom line and common questions
 
-Artificial turf costs far more to install, saves the lawn's whole water bill and earns no rebate. Real grass is cheap to lay, cool underfoot and thirsty for life. Quailstone Landscaping arranges both, and the [artificial turf page](/services/artificial-turf/) and the [sod installation page](/services/sod-installation/) describe each job.
+Artificial turf costs far more to install, saves the lawn's whole water bill and earns no rebate. Real grass is cheap to lay, cool underfoot and thirsty for life. Quailstone Landscaping arranges both, and the [artificial turf page](/services/artificial-turf/) and the [sod installation page](/services/sod-installation/) describe each job. Low-water planting, the third choice, is covered on the [landscaping page](/services/landscaping/).
 
 [[phone]]
 

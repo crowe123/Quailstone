@@ -113,7 +113,7 @@ Laying sod is one of four ways to cover the same ground, and the right one depen
 
 ### The trade-off that matters
 
-Natural sod is by far the cheapest of these to install and the most expensive to keep, since a lawn is irrigated through every dry month here. The comparison of [artificial turf and real grass](/guide/turf-vs-sod/) sets out the running costs, and the [kurapia guide](/guide/kurapia-vs-grass/) covers a groundcover that some owners use in place of lawn. The [sod installation page](/services/sod-installation/) explains what the service includes.
+Natural sod is by far the cheapest of these to install and the most expensive to keep, since a lawn is irrigated through every dry month here. The comparison of [artificial turf and real grass](/guide/turf-vs-sod/) sets out the running costs, and the [kurapia guide](/guide/kurapia-vs-grass/) covers a groundcover that some owners use in place of lawn. The [sod installation page](/services/sod-installation/) explains what the service includes. Sod laid with new beds and irrigation is covered under [landscaping in San Diego](/services/landscaping/).
 
 ## Limits of these figures
 

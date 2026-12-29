@@ -122,7 +122,7 @@ SoCal Water$mart's [turf replacement program](https://socalwatersmart.com/en/res
 
 ### What published prices show
 
-Staples Landscaping publishes [$3 to $6 per square foot covered](https://stapleslandscaping.com/cost-calculator/) for new drip zones in San Diego County, including valves, mainline, drip lateral and a smart controller. Retrofits cost less than new mainline runs, the same source notes. No reliable published local price for converting a single existing spray zone could be found, and the [sprinkler repair cost guide](/guide/sprinkler-repair-cost/) explains what drives that bill.
+Staples Landscaping publishes [$3 to $6 per square foot covered](https://stapleslandscaping.com/cost-calculator/) for new drip zones in San Diego County, including valves, mainline, drip lateral and a smart controller. Retrofits cost less than new mainline runs, the same source notes. No reliable published local price for converting a single existing spray zone could be found, and the [sprinkler repair cost guide](/guide/sprinkler-repair-cost/) explains what drives that bill. Drip irrigation is listed beside other yard work under [landscaping costs by job](/services/landscaping/).
 
 ## Converting a spray zone to drip
 

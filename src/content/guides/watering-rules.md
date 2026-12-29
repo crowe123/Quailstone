@@ -144,7 +144,7 @@ The City's permanent rules do not end when a drought emergency ends, because the
 
 ## Bottom line and common questions
 
-City of San Diego customers may irrigate before 10 a.m. or after 6 p.m., never within 48 hours after measurable rain, without runoff, and with leaks fixed within 72 hours of notice. Controllers are programmed to those rules as part of irrigation repair, and the price of water is covered in the [water rates article](/articles/2026-water-rates/).
+City of San Diego customers may irrigate before 10 a.m. or after 6 p.m., never within 48 hours after measurable rain, without runoff, and with leaks fixed within 72 hours of notice. Controllers are programmed to those rules as part of irrigation repair, and the price of water is covered in the [water rates article](/articles/2026-water-rates/). How water demand changes from the coast to the inland valleys is on the [San Diego landscaping page](/services/landscaping/).
 
 [[phone]]
 

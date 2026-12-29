@@ -137,7 +137,7 @@ Clearing to bare ground is not what the City code asks for, and it invites erosi
 
 ## Bottom line and common questions
 
-City of San Diego code divides the 100 feet around a structure into an irrigated Zone One of 35 feet and a thinned Zone Two of 65 feet. Zone One and Zone Two are both measured before any [brush clearing](/services/brush-clearing/) is priced, and the [cost guide](/guide/brush-clearing-cost/) explains what moves the price. Replanting ideas for the inner zone are on the [native gardens page](/services/native-gardens/).
+City of San Diego code divides the 100 feet around a structure into an irrigated Zone One of 35 feet and a thinned Zone Two of 65 feet. Zone One and Zone Two are both measured before any [brush clearing](/services/brush-clearing/) is priced, and the [cost guide](/guide/brush-clearing-cost/) explains what moves the price. Replanting ideas for the inner zone are on the [native gardens page](/services/native-gardens/). Planting, paving and irrigation on the same lot are covered on the [landscaping page](/services/landscaping/).
 
 [[phone]]
 

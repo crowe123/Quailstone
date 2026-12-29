@@ -81,7 +81,7 @@ Site conditions separate the low end of each range from the high end, and the pa
 
 ### Access
 
-Three access tiers appear in the Staples calculator: open access for equipment, a standard three-foot gate where material moves by wheelbarrow, and hand-carry sites with stairs only. Staples names La Jolla and Point Loma as places where the third tier is common. Heavy materials such as base rock and pavers make access matter more for a patio than for planting. The [La Jolla page](/areas/la-jolla/) describes those lots.
+Three access tiers appear in the Staples calculator: open access for equipment, a standard three-foot gate where material moves by wheelbarrow, and hand-carry sites with stairs only. Staples names La Jolla and Point Loma as places where the third tier is common. Heavy materials such as base rock and pavers make access matter more for a patio than for planting. The [La Jolla page](/areas/la-jolla/) describes those lots. A patio built with planting and irrigation is priced as a wider [landscaping job](/services/landscaping/).
 
 ### Soil and base depth
 

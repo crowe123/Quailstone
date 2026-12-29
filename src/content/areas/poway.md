@@ -27,6 +27,7 @@ related:
   - { href: /services/zone-0-landscaping/, label: "Zone 0 landscaping for the first five feet" }
   - { href: /guide/brush-clearing-cost/, label: "What brush clearing costs" }
 sources:
+  - { name: "State Board of Forestry, defensible space guidance, revised November 2026", url: "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/projects-and-programs/defensible-space-zones-0-1-2/zonezeroguidancedocnovemberfinal-2026.pdf", fact: "combustible mulch within 5 feet removed by November 30, 2029 in very high fire hazard zones" }
   - { name: "City of Poway, Fire Hazard Severity Zones", url: "https://www.poway.org/1162/Fire-Hazard-Severity-Zones", fact: "over 90% of the City's geography is in a Fire Hazard Severity Zone, and hazardous fire areas were first designated in November 2007 after the Cedar and Witch fires" }
   - { name: "City of Poway, Understanding Home Ignition Zones", url: "https://www.poway.org/1147/Understanding-Home-Ignition-Zones", fact: "Zone 0 to 5 feet, Zone 1 to 30 feet and Zone 2 to 100 feet, with ground cover, plant height and tree spacing guidance and the no-fee brush clearance permit" }
   - { name: "City of Poway, Water Use Efficiency Measures", url: "https://www.poway.org/735/Water-Use-Efficiency-Measures", fact: "Chapter 8.94 measures: irrigation between 6 p.m. and 10 a.m., drip at any time, once a week in winter and no more than three times a week in summer" }
@@ -52,7 +53,7 @@ The City states that the state map [designates over 90%](https://www.poway.org/1
 
 The City's guide to [home ignition zones](https://www.poway.org/1147/Understanding-Home-Ignition-Zones) covers the house and the surrounding 100 feet. The guide presents its points as best practice for existing homes and notes that homes in a hazardous fire area or a very high zone carry legal vegetation requirements.
 
-- The first 5 feet, Zone 0, uses non-combustible ground cover such as dirt, gravel or pavers, with mulch avoided, synthetic lawn not recommended and any plants kept to 18 inches.
+- The first 5 feet, Zone 0, uses non-combustible ground cover such as dirt, gravel or pavers, with mulch avoided, synthetic lawn not recommended and any plants kept to 18 inches. In very high fire hazard zones the [state rule](https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/projects-and-programs/defensible-space-zones-0-1-2/zonezeroguidancedocnovemberfinal-2026.pdf) goes further and requires combustible mulch to be gone by November 30, 2029.
 - From 5 to 30 feet, Zone 1 keeps ground cover to 4 inches and plants to 36 inches, in islands separated by irrigated or non-combustible ground.
 - From 30 to 100 feet or the property line, Zone 2 keeps grasses and weeds to 4 inches, with tree groups at least 10 feet apart.
 
@@ -107,7 +108,7 @@ One San Diego contractor's [published calculator](https://stapleslandscaping.com
 
 ### Can I use wood mulch next to my house in Poway?
 
-The City advises against it. Its guidance for Zone 0, the first 5 feet around the house, calls for non-combustible ground cover such as dirt, gravel or pavers.
+Not in a very high fire hazard zone, where the state requires it gone by November 30, 2029. The City advises against it elsewhere too. Its guidance for Zone 0, the first 5 feet around the house, calls for non-combustible ground cover such as dirt, gravel or pavers.
 
 ### How far does defensible space extend in Poway?
 

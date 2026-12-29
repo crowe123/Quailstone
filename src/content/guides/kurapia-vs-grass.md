@@ -148,7 +148,7 @@ SoCal Water$mart's [turf replacement program](https://socalwatersmart.com/en/res
 
 ### Which one fits which yard
 
-Kurapia fits sunny front yards, parkways and slopes that are looked at more than walked on. Sod fits a back lawn used for play, and the [sod installation page](/services/sod-installation/) describes that work. Shaded yards are a poor match for Kurapia, since the grower says it stays thin in heavy shade and wants five hours of direct sun. The [turf removal page](/services/turf-removal/) covers taking out the old lawn in either case.
+Kurapia fits sunny front yards, parkways and slopes that are looked at more than walked on. Sod fits a back lawn used for play, and the [sod installation page](/services/sod-installation/) describes that work. Shaded yards are a poor match for Kurapia, since the grower says it stays thin in heavy shade and wants five hours of direct sun. The [turf removal page](/services/turf-removal/) covers taking out the old lawn in either case. Sod, artificial turf and low-water planting are compared on the [San Diego landscaping page](/services/landscaping/).
 
 ## Bottom line and common questions
 

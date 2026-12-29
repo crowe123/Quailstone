@@ -27,6 +27,7 @@ related:
   - { href: /services/brush-clearing/, label: "Brush clearing and weed abatement" }
   - { href: /guide/zone-0-rules/, label: "Zone 0 rules for the first five feet" }
 sources:
+  - { name: "State Board of Forestry, defensible space guidance, revised November 2026", url: "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/projects-and-programs/defensible-space-zones-0-1-2/zonezeroguidancedocnovemberfinal-2026.pdf", fact: "no vegetation under the eaves in Zone 0" }
   - { name: "Escondido Fire Department, Hazard Reduction and Vegetation Clearance Standard", url: "https://www.escondido.gov/DocumentCenter/View/2748/Escondido-Vegetation-Management-Standards", fact: "100 feet of defensible space, the three zones, the 4-inch grass and 3-inch mulch limits, tree clearances, the one-acre rule and the orchard firebreak" }
   - { name: "City of Escondido, Water Use Efficiency", url: "https://escondido.gov/747/Water-Use-Efficiency", fact: "year-round rules: irrigation between 6 p.m. and 10 a.m., none within 48 hours of rain, and the district lookup for City water customers" }
   - { name: "Escondido Zoning Code, Article 62, Water Efficient Landscape Regulations", url: "https://ecode360.com/43268403", fact: "the 2,500 and 5,000 square foot triggers, the checklist for smaller single-family projects and the standard that discourages turf" }
@@ -71,7 +72,7 @@ An Escondido project starts with the fire standard and the frost exposure, becau
 
 The Escondido Fire Department's [vegetation clearance standard](https://www.escondido.gov/DocumentCenter/View/2748/Escondido-Vegetation-Management-Standards) requires every property owner in its jurisdiction to maintain **100 feet of defensible space** around all structures. The standard divides that distance into three zones:
 
-- Zone 0, from the wall out to 5 feet, allows no combustible mulch and no vegetation in direct contact with the structure.
+- Zone 0, from the wall out to 5 feet, allows no combustible mulch and no vegetation in direct contact with the structure. In very high fire hazard zones the [state rule](https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/projects-and-programs/defensible-space-zones-0-1-2/zonezeroguidancedocnovemberfinal-2026.pdf) goes further and bars plants under the eaves.
 - Zone 1, from 5 to 50 feet, limits grass and weeds to 4 inches in height and organic mulch to 3 inches in depth.
 - Zone 2, from 50 to 100 feet, keeps the 4-inch grass limit and calls for fire-resistant plants in new or replacement landscaping.
 
