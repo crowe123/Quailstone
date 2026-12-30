@@ -27,6 +27,7 @@ related:
   - { href: /services/brush-clearing/, label: "Brush clearing on canyon lots" }
   - { href: /guide/watering-rules/, label: "City of San Diego watering rules" }
 sources:
+  - { name: "City of San Diego, Guide to Defensible Space: Property Owners", url: "https://www.sandiego.gov/fire/community-risk-reduction/defensible-space-property-owners", fact: "no brush clearing in sensitive habitats from February 1 through August 15 without a City exception" }
   - { name: "State Board of Forestry, defensible space guidance, revised November 2026", url: "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/projects-and-programs/defensible-space-zones-0-1-2/zonezeroguidancedocnovemberfinal-2026.pdf", fact: "the November 30, 2026 effective date, the compliance table for new and existing structures, and the plant, fence and tree rules" }
   - { name: "Wikipedia, Clairemont, San Diego", url: "https://en.wikipedia.org/wiki/Clairemont,_San_Diego", fact: "area of about 13.3 square miles, freeway boundaries, the 1950 subdivision and May 1951 first residents, winding streets on canyon view lots, and sandstone mesa terrain" }
   - { name: "City of San Diego, Tecolote Canyon Natural Park", url: "https://www.sandiego.gov/park-and-recreation/parks/osp/tecolote", fact: "the canyon was dedicated as a City natural park in 1978" }
@@ -60,7 +61,7 @@ Four parts of the same section are easy to miss:
 
 - Zone One irrigation may not overspray or run off into the native vegetation beyond it.
 - Within Zone Two, half of the plants taller than 24 inches are cut to 6 inches, and non-native plants are pruned before native ones.
-- Brush work is prohibited in coastal sage scrub and related habitats from March 1 through August 15.
+- Brush work is prohibited in coastal sage scrub and related habitats from March 1 through August 15 under City code, and the City's [guide for owners](https://www.sandiego.gov/fire/community-risk-reduction/defensible-space-property-owners) starts the ban on February 1.
 - Where Zone Two falls on City-owned property, a Right-of-Entry must be signed before any thinning begins.
 
 The City's [wildfire prevention page](https://www.sandiego.gov/fire/community-risk-reduction/wildfire-prevention) adds the state's Zone 0, the first five feet around a structure. That page asks existing owners inside a Very High Fire Hazard Severity Zone to meet it by February 28, 2027, while the [state rule](https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/projects-and-programs/defensible-space-zones-0-1-2/zonezeroguidancedocnovemberfinal-2026.pdf) in force since November 30, 2026 allows until 2029 for most items. The City's fire map shows which parcels are included. The [brush management zones](/guide/brush-management/) guide covers the exceptions.
@@ -120,7 +121,7 @@ City code sets Zone One at 35 feet from the structure and Zone Two at the next 6
 
 ### Can I thin brush on City canyon land behind my fence?
 
-Only with permission. City code requires a signed Right-of-Entry before brush management on City-owned property, and it bars work in coastal sage scrub from March 1 through August 15.
+Only with permission. City code requires a signed Right-of-Entry before brush management on City-owned property, and it bars work in coastal sage scrub from March 1 through August 15. City guidance starts that ban on February 1.
 
 ### Do I need a permit for a retaining wall in Clairemont?
 

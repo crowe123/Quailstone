@@ -73,7 +73,7 @@ The City's [defensible space page](https://www.sandiego.gov/fire/community-risk-
 
 ### The bird breeding season
 
-Timing is restricted on properties within or next to the City's Multiple Habitat Planning Area or open space. The City's page gives the breeding season of sensitive birds as February 15 through August 15, and brush work in that window requires a biologist's survey for nests. No survey is needed outside the season. The practical effect is that canyon-edge owners have the autumn and early winter to thin Zone 2 without that step, and the [brush management guide](/guide/brush-management/) explains the map.
+Timing is restricted on properties within or next to the City's Multiple Habitat Planning Area or open space. The City's page gives the breeding season of sensitive birds as February 15 through August 15, and brush work in that window requires a biologist's survey for nests. No survey is needed outside the season. A stricter rule on the same page covers coastal sage scrub, coastal sage-chaparral and maritime succulent scrub, where clearing is not allowed from February 1 through August 15 unless the City grants an exception. The practical effect is that canyon-edge owners should plan Zone 2 thinning between August 16 and January 31, and the [brush management guide](/guide/brush-management/) explains the map.
 
 ### Stored fuel and the mulch pile
 
