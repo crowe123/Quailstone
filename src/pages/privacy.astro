@@ -12,6 +12,8 @@ import { site, telHref } from '../config';
 <p>Form submissions are transmitted through a third-party form service, Formspree, which delivers them to {site.brand} by email and stores a copy under its own privacy policy.</p>
 <h3>Technical data</h3>
 <p>The hosting provider records standard server logs, such as IP address, browser type and the pages requested, to keep the site secure and working. The site also uses Cloudflare Web Analytics, a script from the hosting provider that counts visits, shows which pages are read and measures how fast they load.</p>
+{site.ga4Id && <><h3>Google Analytics</h3>
+<p>This website uses Google Analytics to count page visits, taps on phone number links and form submissions. Google Analytics may set cookies in the visitor's browser and sends usage data to Google, which handles it under <a href="https://policies.google.com/privacy">its own privacy policy</a>. The names, phone numbers and messages typed into forms are not sent to Google Analytics. Visitors can block it with Google's <a href="https://tools.google.com/dlpage/gaoptout">opt-out browser add-on</a> or by turning off cookies in their browser settings.</p></>}
 <h3>Embedded maps</h3>
 <p>Some pages embed a Google map. The map loads from Google when it scrolls into view, and Google may set cookies or collect data under its own policy.</p>
 <h2>Calls and messages</h2>

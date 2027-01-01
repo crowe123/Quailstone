@@ -55,10 +55,11 @@ document.querySelectorAll('form[data-inline-confirm]').forEach(function (f) {
     fetch(f.action, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } })
       .then(function (r) { if (!r.ok) throw 0; return r.json(); })
       .then(function () {
+        f.dispatchEvent(new CustomEvent('lead:sent', { bubbles: true }));
         f.innerHTML = '<div class="sent" role="status" tabindex="-1"><p class="form-title">Details sent</p><p>The yard details have reached ' + f.dataset.brand + '. To talk it through sooner, the phone is answered ' + f.dataset.hours.replace(/\.$/, '') + '.</p><p><a class="tel-lg" href="tel:' + f.dataset.tel + '">' + f.dataset.phone + '</a></p></div>';
         f.querySelector('.sent').focus();
       })
-      .catch(function () { f.dataset.native = '1'; b.disabled = false; f.submit(); });
+      .catch(function () { f.dataset.native = '1'; b.disabled = false; f.dispatchEvent(new CustomEvent('lead:sent', { bubbles: true })); f.submit(); });
   });
 });
 </script>

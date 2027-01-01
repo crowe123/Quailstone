@@ -23,7 +23,7 @@ Research date: 2026-12-26. Guide: R&R Master Site Prompt v1.4.
 | HOST | cloudflare | set |
 | VIDEO_URLS | NONE (map embeds) | default |
 | AUTHOR | NONE | default |
-| Analytics | Cloudflare Web Analytics | kept on by the owner |
+| Analytics | Google Analytics 4 (G-4BL4NM2Y9W) and Cloudflare Web Analytics | supplied and kept on by the owner |
 
 ## How the data was gathered, and its limits
 

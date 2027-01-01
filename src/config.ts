@@ -48,6 +48,10 @@ export const site = {
   // Formspree form URL (supplied). Forms render only when set.
   formEndpoint: 'https://formspree.io/f/xvkrddkq',
 
+  // Google Analytics 4 measurement ID (G-...). Empty loads nothing and hides its privacy section, so the
+  // privacy page always matches what the site does.
+  ga4Id: 'G-4BL4NM2Y9W',
+
   // Review destination for /leave-a-review/ (Google, Facebook or Trustpilot URL).
   reviewUrl: '',
 
